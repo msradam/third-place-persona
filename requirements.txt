@@ -1,0 +1,14 @@
+osmnx
+networkx
+jupyter
+requests
+matplotlib 
+scipy
+pandas
+geopandas
+ollama
+langchain
+tqdm
+scikit-learn
+python-dotenv
+langchain-ollama
