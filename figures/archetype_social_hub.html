@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a3a4f797218592f4a000f94d87134c94 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; 
+            top: 10px; right: 10px; width: 220px; 
+            background-color: white; border:2px solid grey; z-index:9999; 
+            font-size:14px; padding: 10px">
+<p style="margin: 0 0 5px 0;"><b>Social Hub</b></p>
+<p style="margin: 0 0 10px 0; font-size:11px; line-height: 1.3;">Buzzing conversation and social energy</p>
+<p style="margin: 3px 0;"><span style="color:#FF0000">●</span> Low</p>
+<p style="margin: 3px 0;"><span style="color:#808000">●</span> Medium</p>
+<p style="margin: 3px 0;"><span style="color:#00FF00">●</span> High</p>
+</div>
+    
+            <div class="folium-map" id="map_a3a4f797218592f4a000f94d87134c94" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a3a4f797218592f4a000f94d87134c94 = L.map(
+                "map_a3a4f797218592f4a000f94d87134c94",
+                {
+                    center: [40.69033744032258, -73.94470285322579],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9f521bda32ac2d4f222f21dd80474e8f = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9f521bda32ac2d4f222f21dd80474e8f.addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+            var circle_marker_39bd466ee8d1836f15dc1aacc63d605d = L.circleMarker(
+                [40.6857118, -73.9821364],
+                {"bubblingMouseEvents": true, "color": "#5f9f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5f9f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_611b19a36896c617868b0ea1c769cfb8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6a8f4e89e1f0b047234813b65d8680fb = $(`<div id="html_6a8f4e89e1f0b047234813b65d8680fb" style="width: 100.0%; height: 100.0%;">     <b>Dar-Us-Salam Bookstore</b><br>     <b>Social Hub Score: 0.33</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_611b19a36896c617868b0ea1c769cfb8.setContent(html_6a8f4e89e1f0b047234813b65d8680fb);
+            
+        
+
+        circle_marker_39bd466ee8d1836f15dc1aacc63d605d.bindPopup(popup_611b19a36896c617868b0ea1c769cfb8)
+        ;
+
+        
+    
+    
+            var circle_marker_72812d98a7d12113664f7fb8c750fe20 = L.circleMarker(
+                [40.7290724, -73.9573175],
+                {"bubblingMouseEvents": true, "color": "#1fdf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1fdf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_986ad16dd80806d8892690e12f56c289 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bc4e6fbcd24259f5c4f91cfc8d7754fd = $(`<div id="html_bc4e6fbcd24259f5c4f91cfc8d7754fd" style="width: 100.0%; height: 100.0%;">     <b>Word Bookstore</b><br>     <b>Social Hub Score: 0.47</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_986ad16dd80806d8892690e12f56c289.setContent(html_bc4e6fbcd24259f5c4f91cfc8d7754fd);
+            
+        
+
+        circle_marker_72812d98a7d12113664f7fb8c750fe20.bindPopup(popup_986ad16dd80806d8892690e12f56c289)
+        ;
+
+        
+    
+    
+            var circle_marker_13734d3c9f6d8c5418a2249a31bb944b = L.circleMarker(
+                [40.6234583, -73.9647027],
+                {"bubblingMouseEvents": true, "color": "#bf3f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bf3f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_bb52f1bc1629914f598e4c061f0ad672 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c52bd95bdc450ec7bc1f87ec24f038b8 = $(`<div id="html_c52bd95bdc450ec7bc1f87ec24f038b8" style="width: 100.0%; height: 100.0%;">     <b>Eichler's Religious Articles</b><br>     <b>Social Hub Score: 0.13</b><br>     Reviews: 10<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_bb52f1bc1629914f598e4c061f0ad672.setContent(html_c52bd95bdc450ec7bc1f87ec24f038b8);
+            
+        
+
+        circle_marker_13734d3c9f6d8c5418a2249a31bb944b.bindPopup(popup_bb52f1bc1629914f598e4c061f0ad672)
+        ;
+
+        
+    
+    
+            var circle_marker_e00771e50805175f86d7d6874d209b15 = L.circleMarker(
+                [40.646059, -73.9719217],
+                {"bubblingMouseEvents": true, "color": "#1fdf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1fdf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_930507d5c7e628e2cb203b55be47b971 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8fcd71c8c1cb5ae1d4e2c256a9984284 = $(`<div id="html_8fcd71c8c1cb5ae1d4e2c256a9984284" style="width: 100.0%; height: 100.0%;">     <b>Lofty Pigeon Books</b><br>     <b>Social Hub Score: 0.47</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_930507d5c7e628e2cb203b55be47b971.setContent(html_8fcd71c8c1cb5ae1d4e2c256a9984284);
+            
+        
+
+        circle_marker_e00771e50805175f86d7d6874d209b15.bindPopup(popup_930507d5c7e628e2cb203b55be47b971)
+        ;
+
+        
+    
+    
+            var circle_marker_c4256eb7308f0c4ba991ab542edc1219 = L.circleMarker(
+                [40.6588083, -73.9785723],
+                {"bubblingMouseEvents": true, "color": "#bf3f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bf3f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_1f1eacb39a0404d9686da03ede42a285 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_23c53114808dbd1cffa3e31fcfa8751f = $(`<div id="html_23c53114808dbd1cffa3e31fcfa8751f" style="width: 100.0%; height: 100.0%;">     <b>Terrace Books</b><br>     <b>Social Hub Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_1f1eacb39a0404d9686da03ede42a285.setContent(html_23c53114808dbd1cffa3e31fcfa8751f);
+            
+        
+
+        circle_marker_c4256eb7308f0c4ba991ab542edc1219.bindPopup(popup_1f1eacb39a0404d9686da03ede42a285)
+        ;
+
+        
+    
+    
+            var circle_marker_b450e79ad37cc748e88199c345182fbc = L.circleMarker(
+                [40.6688713, -73.951002],
+                {"bubblingMouseEvents": true, "color": "#1fdf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1fdf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_17fbdbd0f61e5b0d2f5ce9f2f9a6ebf6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4899219d252b45c929c3f6904035b36d = $(`<div id="html_4899219d252b45c929c3f6904035b36d" style="width: 100.0%; height: 100.0%;">     <b>Anyone Comics</b><br>     <b>Social Hub Score: 0.47</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_17fbdbd0f61e5b0d2f5ce9f2f9a6ebf6.setContent(html_4899219d252b45c929c3f6904035b36d);
+            
+        
+
+        circle_marker_b450e79ad37cc748e88199c345182fbc.bindPopup(popup_17fbdbd0f61e5b0d2f5ce9f2f9a6ebf6)
+        ;
+
+        
+    
+    
+            var circle_marker_cf267f27325418b6f32c293e5a0fb383 = L.circleMarker(
+                [40.6862362, -73.9746284],
+                {"bubblingMouseEvents": true, "color": "#bf3f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bf3f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_a7201cd96fbfa691bd03b2e2f45f048c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f96541d9bd576e6015be0b5bd605155d = $(`<div id="html_f96541d9bd576e6015be0b5bd605155d" style="width: 100.0%; height: 100.0%;">     <b>Greenlight Bookstore</b><br>     <b>Social Hub Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_a7201cd96fbfa691bd03b2e2f45f048c.setContent(html_f96541d9bd576e6015be0b5bd605155d);
+            
+        
+
+        circle_marker_cf267f27325418b6f32c293e5a0fb383.bindPopup(popup_a7201cd96fbfa691bd03b2e2f45f048c)
+        ;
+
+        
+    
+    
+            var circle_marker_1c7bd5bc7b8611d53b83025626b3bf52 = L.circleMarker(
+                [40.6856374, -74.0051542],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_ae37c7693f3c6bfeeca6ed21b3301411 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9f9bb11e30e37e9b0c87540e10ee5106 = $(`<div id="html_9f9bb11e30e37e9b0c87540e10ee5106" style="width: 100.0%; height: 100.0%;">     <b>Small Editions</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 1<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_ae37c7693f3c6bfeeca6ed21b3301411.setContent(html_9f9bb11e30e37e9b0c87540e10ee5106);
+            
+        
+
+        circle_marker_1c7bd5bc7b8611d53b83025626b3bf52.bindPopup(popup_ae37c7693f3c6bfeeca6ed21b3301411)
+        ;
+
+        
+    
+    
+            var circle_marker_3603ca615503286cfbc2845220c45619 = L.circleMarker(
+                [40.7029769, -73.9887861],
+                {"bubblingMouseEvents": true, "color": "#7f7f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_964ff33a19c143a0f6e24f7b0e640885 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4c16e8b9b53dbc15e76fb4b2617498ed = $(`<div id="html_4c16e8b9b53dbc15e76fb4b2617498ed" style="width: 100.0%; height: 100.0%;">     <b>PowerHouse Arena</b><br>     <b>Social Hub Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_964ff33a19c143a0f6e24f7b0e640885.setContent(html_4c16e8b9b53dbc15e76fb4b2617498ed);
+            
+        
+
+        circle_marker_3603ca615503286cfbc2845220c45619.bindPopup(popup_964ff33a19c143a0f6e24f7b0e640885)
+        ;
+
+        
+    
+    
+            var circle_marker_44a7e45b6a485163a5bb3142bfdbc904 = L.circleMarker(
+                [40.6091025, -73.9618417],
+                {"bubblingMouseEvents": true, "color": "#9f5f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9f5f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_cb5622169031b3c5e17670413f1d70ed = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c07183f5c43e96ffd7659067d6360af8 = $(`<div id="html_c07183f5c43e96ffd7659067d6360af8" style="width: 100.0%; height: 100.0%;">     <b>Mekor Judaica</b><br>     <b>Social Hub Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_cb5622169031b3c5e17670413f1d70ed.setContent(html_c07183f5c43e96ffd7659067d6360af8);
+            
+        
+
+        circle_marker_44a7e45b6a485163a5bb3142bfdbc904.bindPopup(popup_cb5622169031b3c5e17670413f1d70ed)
+        ;
+
+        
+    
+    
+            var circle_marker_ab195945467a72451dfdc0585626cf44 = L.circleMarker(
+                [40.634475, -73.9930754],
+                {"bubblingMouseEvents": true, "color": "#bf3f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bf3f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_cabaf8d85e078fefcc6aa194dba848af = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_654908112cc32941b9bb69ab82cc9584 = $(`<div id="html_654908112cc32941b9bb69ab82cc9584" style="width: 100.0%; height: 100.0%;">     <b>Eichler's</b><br>     <b>Social Hub Score: 0.13</b><br>     Reviews: 10<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_cabaf8d85e078fefcc6aa194dba848af.setContent(html_654908112cc32941b9bb69ab82cc9584);
+            
+        
+
+        circle_marker_ab195945467a72451dfdc0585626cf44.bindPopup(popup_cabaf8d85e078fefcc6aa194dba848af)
+        ;
+
+        
+    
+    
+            var circle_marker_d6b3f6a657f9b12abe73f019fad2d5b0 = L.circleMarker(
+                [40.6187465, -73.9643925],
+                {"bubblingMouseEvents": true, "color": "#3fbf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3fbf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_bc9eb490321f1380972d9045ef8cca3e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_99591f3fd06c8a60c728566737fafe53 = $(`<div id="html_99591f3fd06c8a60c728566737fafe53" style="width: 100.0%; height: 100.0%;">     <b>Z Berman Books - Flatbush</b><br>     <b>Social Hub Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_bc9eb490321f1380972d9045ef8cca3e.setContent(html_99591f3fd06c8a60c728566737fafe53);
+            
+        
+
+        circle_marker_d6b3f6a657f9b12abe73f019fad2d5b0.bindPopup(popup_bc9eb490321f1380972d9045ef8cca3e)
+        ;
+
+        
+    
+    
+            var circle_marker_b1c86c6dd6733a924a12899fc52a0a18 = L.circleMarker(
+                [40.6727022, -73.9765278],
+                {"bubblingMouseEvents": true, "color": "#1fdf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1fdf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_455e45dd125e6712bab7ce1c7be225d0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5e989df9a07feb2ad50bbb096627aea5 = $(`<div id="html_5e989df9a07feb2ad50bbb096627aea5" style="width: 100.0%; height: 100.0%;">     <b>Community Bookstore</b><br>     <b>Social Hub Score: 0.47</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_455e45dd125e6712bab7ce1c7be225d0.setContent(html_5e989df9a07feb2ad50bbb096627aea5);
+            
+        
+
+        circle_marker_b1c86c6dd6733a924a12899fc52a0a18.bindPopup(popup_455e45dd125e6712bab7ce1c7be225d0)
+        ;
+
+        
+    
+    
+            var circle_marker_c3744fa59de598a9b9a483c45e6e8fa8 = L.circleMarker(
+                [40.6760326, -73.980893],
+                {"bubblingMouseEvents": true, "color": "#5f9f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5f9f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_16fec4c39563799d43d961fb70c76763 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_49846f4841894ba61ff70bc1d1ab5374 = $(`<div id="html_49846f4841894ba61ff70bc1d1ab5374" style="width: 100.0%; height: 100.0%;">     <b>The Ripped Bodice</b><br>     <b>Social Hub Score: 0.33</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_16fec4c39563799d43d961fb70c76763.setContent(html_49846f4841894ba61ff70bc1d1ab5374);
+            
+        
+
+        circle_marker_c3744fa59de598a9b9a483c45e6e8fa8.bindPopup(popup_16fec4c39563799d43d961fb70c76763)
+        ;
+
+        
+    
+    
+            var circle_marker_a4d3597bbf6c2c7d3cf021961d7fe3ef = L.circleMarker(
+                [40.6840334, -73.9921482],
+                {"bubblingMouseEvents": true, "color": "#00ff00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_692c53604038015da7a3c42749acb31c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d73a0e62b639a1fe83e3995721693b5f = $(`<div id="html_d73a0e62b639a1fe83e3995721693b5f" style="width: 100.0%; height: 100.0%;">     <b>Books Are Magic</b><br>     <b>Social Hub Score: 0.53</b><br>     Reviews: 10<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_692c53604038015da7a3c42749acb31c.setContent(html_d73a0e62b639a1fe83e3995721693b5f);
+            
+        
+
+        circle_marker_a4d3597bbf6c2c7d3cf021961d7fe3ef.bindPopup(popup_692c53604038015da7a3c42749acb31c)
+        ;
+
+        
+    
+    
+            var circle_marker_33c0647a44e6f7b5bd5a1e1662d8b83d = L.circleMarker(
+                [40.7165567, -73.9592585],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_eb4805cb6d1e53a2471d0efb1cf130b0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a396d393c9fc3669a4991f3d252c1269 = $(`<div id="html_a396d393c9fc3669a4991f3d252c1269" style="width: 100.0%; height: 100.0%;">     <b>Spoonbill & Sugartown Booksellers</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_eb4805cb6d1e53a2471d0efb1cf130b0.setContent(html_a396d393c9fc3669a4991f3d252c1269);
+            
+        
+
+        circle_marker_33c0647a44e6f7b5bd5a1e1662d8b83d.bindPopup(popup_eb4805cb6d1e53a2471d0efb1cf130b0)
+        ;
+
+        
+    
+    
+            var circle_marker_943cc32964da7754384215c19a020ce6 = L.circleMarker(
+                [40.6782369, -73.9759039],
+                {"bubblingMouseEvents": true, "color": "#9f5f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9f5f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_ecf76ef95914fedd1096d656d8884036 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c631e047b4594f0533d90200752919e4 = $(`<div id="html_c631e047b4594f0533d90200752919e4" style="width: 100.0%; height: 100.0%;">     <b>Troubled Sleep</b><br>     <b>Social Hub Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_ecf76ef95914fedd1096d656d8884036.setContent(html_c631e047b4594f0533d90200752919e4);
+            
+        
+
+        circle_marker_943cc32964da7754384215c19a020ce6.bindPopup(popup_ecf76ef95914fedd1096d656d8884036)
+        ;
+
+        
+    
+    
+            var circle_marker_fd7d7a9195d2480d60de89a0f40189e9 = L.circleMarker(
+                [40.6743416, -73.9525653],
+                {"bubblingMouseEvents": true, "color": "#3fbf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3fbf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_2dce6c2e1d194a4aab0a27758e3e00cb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_edca5692ead5d6bf4569879e560b98cf = $(`<div id="html_edca5692ead5d6bf4569879e560b98cf" style="width: 100.0%; height: 100.0%;">     <b>Cafe con Libros</b><br>     <b>Social Hub Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_2dce6c2e1d194a4aab0a27758e3e00cb.setContent(html_edca5692ead5d6bf4569879e560b98cf);
+            
+        
+
+        circle_marker_fd7d7a9195d2480d60de89a0f40189e9.bindPopup(popup_2dce6c2e1d194a4aab0a27758e3e00cb)
+        ;
+
+        
+    
+    
+            var circle_marker_788b21138306b4112ad29cba8cc2d38a = L.circleMarker(
+                [40.6725245, -73.9766772],
+                {"bubblingMouseEvents": true, "color": "#bf3f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bf3f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_e81c06a74fac6c030e233eecdf925f12 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_594342a7f8f8fa1cfbf4d4d8a077d22b = $(`<div id="html_594342a7f8f8fa1cfbf4d4d8a077d22b" style="width: 100.0%; height: 100.0%;">     <b>Slope Comics & Collectibles</b><br>     <b>Social Hub Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_e81c06a74fac6c030e233eecdf925f12.setContent(html_594342a7f8f8fa1cfbf4d4d8a077d22b);
+            
+        
+
+        circle_marker_788b21138306b4112ad29cba8cc2d38a.bindPopup(popup_e81c06a74fac6c030e233eecdf925f12)
+        ;
+
+        
+    
+    
+            var circle_marker_638c5580011363d7d6c1f195d97e4860 = L.circleMarker(
+                [40.6965158, -73.9303925],
+                {"bubblingMouseEvents": true, "color": "#7f7f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_0dcb6490a7d59baa7321ff5cf927a4ef = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_aaabd2bc15871eabb5a3eb395e2189e9 = $(`<div id="html_aaabd2bc15871eabb5a3eb395e2189e9" style="width: 100.0%; height: 100.0%;">     <b>All Eyes on Egipt</b><br>     <b>Social Hub Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_0dcb6490a7d59baa7321ff5cf927a4ef.setContent(html_aaabd2bc15871eabb5a3eb395e2189e9);
+            
+        
+
+        circle_marker_638c5580011363d7d6c1f195d97e4860.bindPopup(popup_0dcb6490a7d59baa7321ff5cf927a4ef)
+        ;
+
+        
+    
+    
+            var circle_marker_588d97d26619d76e8004b7f62bf06843 = L.circleMarker(
+                [40.7045125, -73.9296572],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_95282149a3295311f525a6575a5e05c1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e042bf55c6f650a8956a6f4b83582351 = $(`<div id="html_e042bf55c6f650a8956a6f4b83582351" style="width: 100.0%; height: 100.0%;">     <b>Human Relations</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_95282149a3295311f525a6575a5e05c1.setContent(html_e042bf55c6f650a8956a6f4b83582351);
+            
+        
+
+        circle_marker_588d97d26619d76e8004b7f62bf06843.bindPopup(popup_95282149a3295311f525a6575a5e05c1)
+        ;
+
+        
+    
+    
+            var circle_marker_93164f7d326131a9308a6819efd5f32b = L.circleMarker(
+                [40.6694439, -73.9858833],
+                {"bubblingMouseEvents": true, "color": "#5f9f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5f9f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_a899fc0ae1eb00e505cd9532b563e92d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_39559bb70049cfde5e0dde334fdca336 = $(`<div id="html_39559bb70049cfde5e0dde334fdca336" style="width: 100.0%; height: 100.0%;">     <b>Galaxy Comics</b><br>     <b>Social Hub Score: 0.33</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_a899fc0ae1eb00e505cd9532b563e92d.setContent(html_39559bb70049cfde5e0dde334fdca336);
+            
+        
+
+        circle_marker_93164f7d326131a9308a6819efd5f32b.bindPopup(popup_a899fc0ae1eb00e505cd9532b563e92d)
+        ;
+
+        
+    
+    
+            var circle_marker_4b09b690f4982065ad260ab17c99f23d = L.circleMarker(
+                [40.664193, -73.9802996],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_58553e4780b6e48c27ac8f3648c1deeb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1da6799bbefcb222658845d408c68b34 = $(`<div id="html_1da6799bbefcb222658845d408c68b34" style="width: 100.0%; height: 100.0%;">     <b>Powerhouse on 8th</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_58553e4780b6e48c27ac8f3648c1deeb.setContent(html_1da6799bbefcb222658845d408c68b34);
+            
+        
+
+        circle_marker_4b09b690f4982065ad260ab17c99f23d.bindPopup(popup_58553e4780b6e48c27ac8f3648c1deeb)
+        ;
+
+        
+    
+    
+            var circle_marker_1bf64766cdd3ab8996e12d44c1fbd4c9 = L.circleMarker(
+                [40.6987537, -73.9143231],
+                {"bubblingMouseEvents": true, "color": "#1fdf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1fdf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_a2479d256c7421c511be247f1742dc3e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cf0e8702dc7b7c8831ac56f3cb93f027 = $(`<div id="html_cf0e8702dc7b7c8831ac56f3cb93f027" style="width: 100.0%; height: 100.0%;">     <b>Mil Mundos Books</b><br>     <b>Social Hub Score: 0.47</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_a2479d256c7421c511be247f1742dc3e.setContent(html_cf0e8702dc7b7c8831ac56f3cb93f027);
+            
+        
+
+        circle_marker_1bf64766cdd3ab8996e12d44c1fbd4c9.bindPopup(popup_a2479d256c7421c511be247f1742dc3e)
+        ;
+
+        
+    
+    
+            var circle_marker_b3c99b90fbe67c38d588304bfedf4468 = L.circleMarker(
+                [40.6443705, -74.0249261],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_c80e805bdb7b8b217c566636ee1197fa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_980b0d121922371a4aa4e72100d049db = $(`<div id="html_980b0d121922371a4aa4e72100d049db" style="width: 100.0%; height: 100.0%;">     <b>Booklyn</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 1<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_c80e805bdb7b8b217c566636ee1197fa.setContent(html_980b0d121922371a4aa4e72100d049db);
+            
+        
+
+        circle_marker_b3c99b90fbe67c38d588304bfedf4468.bindPopup(popup_c80e805bdb7b8b217c566636ee1197fa)
+        ;
+
+        
+    
+    
+            var circle_marker_9a64f96ed47bd7ec0cf6b69b13ac2831 = L.circleMarker(
+                [40.6874413, -74.0013724],
+                {"bubblingMouseEvents": true, "color": "#7f7f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_aea04f89b96b42979a8965e83dac787b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_914353dda6393bc839220100385dc878 = $(`<div id="html_914353dda6393bc839220100385dc878" style="width: 100.0%; height: 100.0%;">     <b>Freebird Books</b><br>     <b>Social Hub Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_aea04f89b96b42979a8965e83dac787b.setContent(html_914353dda6393bc839220100385dc878);
+            
+        
+
+        circle_marker_9a64f96ed47bd7ec0cf6b69b13ac2831.bindPopup(popup_aea04f89b96b42979a8965e83dac787b)
+        ;
+
+        
+    
+    
+            var circle_marker_3c883826b6fe66ac1aedf2d0a1398481 = L.circleMarker(
+                [40.6897873, -73.9933407],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_087fdce22850f388a912804401a73cab = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_10440791eccf13ce5254f1244dc0d558 = $(`<div id="html_10440791eccf13ce5254f1244dc0d558" style="width: 100.0%; height: 100.0%;">     <b>Barnes & Noble</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_087fdce22850f388a912804401a73cab.setContent(html_10440791eccf13ce5254f1244dc0d558);
+            
+        
+
+        circle_marker_3c883826b6fe66ac1aedf2d0a1398481.bindPopup(popup_087fdce22850f388a912804401a73cab)
+        ;
+
+        
+    
+    
+            var circle_marker_f42c748115f83dd67a6229266787d94a = L.circleMarker(
+                [40.6985976, -73.9377873],
+                {"bubblingMouseEvents": true, "color": "#af4f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#af4f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_cf923088bec0e9acb4a3049c73641cbf = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3a823ba23ff021057ec84a3d5676a590 = $(`<div id="html_3a823ba23ff021057ec84a3d5676a590" style="width: 100.0%; height: 100.0%;">     <b>Better Read Than Dead</b><br>     <b>Social Hub Score: 0.17</b><br>     Reviews: 2<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_cf923088bec0e9acb4a3049c73641cbf.setContent(html_3a823ba23ff021057ec84a3d5676a590);
+            
+        
+
+        circle_marker_f42c748115f83dd67a6229266787d94a.bindPopup(popup_cf923088bec0e9acb4a3049c73641cbf)
+        ;
+
+        
+    
+    
+            var circle_marker_f01dee5643d38ec7c07a75f381292ed8 = L.circleMarker(
+                [40.6869367, -73.9784927],
+                {"bubblingMouseEvents": true, "color": "#00ff00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_7586528c368057253708b8af3326b6da = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_46c12ac13d10786e9e8b40e443f85147 = $(`<div id="html_46c12ac13d10786e9e8b40e443f85147" style="width: 100.0%; height: 100.0%;">     <b>Center for Fiction Bookstore</b><br>     <b>Social Hub Score: 0.53</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_7586528c368057253708b8af3326b6da.setContent(html_46c12ac13d10786e9e8b40e443f85147);
+            
+        
+
+        circle_marker_f01dee5643d38ec7c07a75f381292ed8.bindPopup(popup_7586528c368057253708b8af3326b6da)
+        ;
+
+        
+    
+    
+            var circle_marker_ef50f07eb8cd5d84f04070defa5634a7 = L.circleMarker(
+                [40.7005192, -73.9239183],
+                {"bubblingMouseEvents": true, "color": "#7f7f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_f7b02841415fd24b4cc17a1010fe547d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5a8ef37c61ca380bed5e6aeb7d77c4e3 = $(`<div id="html_5a8ef37c61ca380bed5e6aeb7d77c4e3" style="width: 100.0%; height: 100.0%;">     <b>Molasses Books</b><br>     <b>Social Hub Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_f7b02841415fd24b4cc17a1010fe547d.setContent(html_5a8ef37c61ca380bed5e6aeb7d77c4e3);
+            
+        
+
+        circle_marker_ef50f07eb8cd5d84f04070defa5634a7.bindPopup(popup_f7b02841415fd24b4cc17a1010fe547d)
+        ;
+
+        
+    
+    
+            var circle_marker_1c98e088c61125d16373b4f823198f48 = L.circleMarker(
+                [40.7139371, -73.9509125],
+                {"bubblingMouseEvents": true, "color": "#3fbf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3fbf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_c8c5fee116c7aff219a8c9c06713ef8a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d284f7e4726e2a0c479c21314cc96231 = $(`<div id="html_d284f7e4726e2a0c479c21314cc96231" style="width: 100.0%; height: 100.0%;">     <b>Quimby's Bookstore</b><br>     <b>Social Hub Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_c8c5fee116c7aff219a8c9c06713ef8a.setContent(html_d284f7e4726e2a0c479c21314cc96231);
+            
+        
+
+        circle_marker_1c98e088c61125d16373b4f823198f48.bindPopup(popup_c8c5fee116c7aff219a8c9c06713ef8a)
+        ;
+
+        
+    
+    
+            var circle_marker_2b05f6036d3a9a21e272bd03f7578762 = L.circleMarker(
+                [40.7297831, -73.9539506],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_97b40addffd53458e784a956baa328a8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_916760bb959c4bfbc70849b1cc32bf39 = $(`<div id="html_916760bb959c4bfbc70849b1cc32bf39" style="width: 100.0%; height: 100.0%;">     <b>Polonia Ksiegarnia</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_97b40addffd53458e784a956baa328a8.setContent(html_916760bb959c4bfbc70849b1cc32bf39);
+            
+        
+
+        circle_marker_2b05f6036d3a9a21e272bd03f7578762.bindPopup(popup_97b40addffd53458e784a956baa328a8)
+        ;
+
+        
+    
+    
+            var circle_marker_19478a952c96942324844c478a908df5 = L.circleMarker(
+                [40.734037, -73.9506228],
+                {"bubblingMouseEvents": true, "color": "#df1f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#df1f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_dbdce5751b99f99dd74567fc91fefaf1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_30b6ad548408b4534c18465e7df64052 = $(`<div id="html_30b6ad548408b4534c18465e7df64052" style="width: 100.0%; height: 100.0%;">     <b>Kingsland Print Studio</b><br>     <b>Social Hub Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_dbdce5751b99f99dd74567fc91fefaf1.setContent(html_30b6ad548408b4534c18465e7df64052);
+            
+        
+
+        circle_marker_19478a952c96942324844c478a908df5.bindPopup(popup_dbdce5751b99f99dd74567fc91fefaf1)
+        ;
+
+        
+    
+    
+            var circle_marker_e2cac934ddb517fd873b796600a8ebe1 = L.circleMarker(
+                [40.7246623, -73.9477576],
+                {"bubblingMouseEvents": true, "color": "#7f7f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_86e5261f79b1a0648549c03c126747d9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8ffbd852d4650570b92e891b1da4cb44 = $(`<div id="html_8ffbd852d4650570b92e891b1da4cb44" style="width: 100.0%; height: 100.0%;">     <b>leaves</b><br>     <b>Social Hub Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_86e5261f79b1a0648549c03c126747d9.setContent(html_8ffbd852d4650570b92e891b1da4cb44);
+            
+        
+
+        circle_marker_e2cac934ddb517fd873b796600a8ebe1.bindPopup(popup_86e5261f79b1a0648549c03c126747d9)
+        ;
+
+        
+    
+    
+            var circle_marker_56bd5ce51bcaaad4ca32586d55ebc78a = L.circleMarker(
+                [40.6788841, -73.968212],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_b4825649f257a1124f3fb459f7cab25a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7a1fda69fbd32004ff5c468a40bfb1d9 = $(`<div id="html_7a1fda69fbd32004ff5c468a40bfb1d9" style="width: 100.0%; height: 100.0%;">     <b>Unnameable Books</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_b4825649f257a1124f3fb459f7cab25a.setContent(html_7a1fda69fbd32004ff5c468a40bfb1d9);
+            
+        
+
+        circle_marker_56bd5ce51bcaaad4ca32586d55ebc78a.bindPopup(popup_b4825649f257a1124f3fb459f7cab25a)
+        ;
+
+        
+    
+    
+            var circle_marker_c9011936276da6c71e62144e33ea48f2 = L.circleMarker(
+                [40.6865776, -73.9548774],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_ed8340790fd2e8e194fff968961dd72d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2ce996ba0d15a94d56775d9ed14d2c51 = $(`<div id="html_2ce996ba0d15a94d56775d9ed14d2c51" style="width: 100.0%; height: 100.0%;">     <b>Playground Annex</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_ed8340790fd2e8e194fff968961dd72d.setContent(html_2ce996ba0d15a94d56775d9ed14d2c51);
+            
+        
+
+        circle_marker_c9011936276da6c71e62144e33ea48f2.bindPopup(popup_ed8340790fd2e8e194fff968961dd72d)
+        ;
+
+        
+    
+    
+            var circle_marker_d891d79727f39a2bb2b5f9f938ac9ffe = L.circleMarker(
+                [40.6335592, -74.0207934],
+                {"bubblingMouseEvents": true, "color": "#5f9f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5f9f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_0817b63099824cb364522267dd4ae64d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_784b81f98609161dd309797f51c34ac6 = $(`<div id="html_784b81f98609161dd309797f51c34ac6" style="width: 100.0%; height: 100.0%;">     <b>Galaxy Comics</b><br>     <b>Social Hub Score: 0.33</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_0817b63099824cb364522267dd4ae64d.setContent(html_784b81f98609161dd309797f51c34ac6);
+            
+        
+
+        circle_marker_d891d79727f39a2bb2b5f9f938ac9ffe.bindPopup(popup_0817b63099824cb364522267dd4ae64d)
+        ;
+
+        
+    
+    
+            var circle_marker_2bc527ccadf404da1bde455f416288c1 = L.circleMarker(
+                [40.6977235, -73.9709547],
+                {"bubblingMouseEvents": true, "color": "#df1f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#df1f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_0d9082ec981bb2b81894daa16c526b12 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5a2e695c0d745384a972449c6cbc6ce2 = $(`<div id="html_5a2e695c0d745384a972449c6cbc6ce2" style="width: 100.0%; height: 100.0%;">     <b>Head Hi</b><br>     <b>Social Hub Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_0d9082ec981bb2b81894daa16c526b12.setContent(html_5a2e695c0d745384a972449c6cbc6ce2);
+            
+        
+
+        circle_marker_2bc527ccadf404da1bde455f416288c1.bindPopup(popup_0d9082ec981bb2b81894daa16c526b12)
+        ;
+
+        
+    
+    
+            var circle_marker_4571e5e1b55da8881d7b4c246191e7f2 = L.circleMarker(
+                [40.7143972, -73.9594227],
+                {"bubblingMouseEvents": true, "color": "#7f7f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_66c28b36b1d39b36debca75e1d8854c9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_79edc9f81762f0666d3ef5d6e7152955 = $(`<div id="html_79edc9f81762f0666d3ef5d6e7152955" style="width: 100.0%; height: 100.0%;">     <b>Black Spring Books</b><br>     <b>Social Hub Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_66c28b36b1d39b36debca75e1d8854c9.setContent(html_79edc9f81762f0666d3ef5d6e7152955);
+            
+        
+
+        circle_marker_4571e5e1b55da8881d7b4c246191e7f2.bindPopup(popup_66c28b36b1d39b36debca75e1d8854c9)
+        ;
+
+        
+    
+    
+            var circle_marker_795036a72a0794f6a6343edf0cc85645 = L.circleMarker(
+                [40.6947216, -73.9945692],
+                {"bubblingMouseEvents": true, "color": "#00ff00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_277ace17f217233e0ec48bbbb76be254 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_64b9c33eff656518e8da7b2fc8a168d4 = $(`<div id="html_64b9c33eff656518e8da7b2fc8a168d4" style="width: 100.0%; height: 100.0%;">     <b>Books Are Magic</b><br>     <b>Social Hub Score: 0.53</b><br>     Reviews: 10<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_277ace17f217233e0ec48bbbb76be254.setContent(html_64b9c33eff656518e8da7b2fc8a168d4);
+            
+        
+
+        circle_marker_795036a72a0794f6a6343edf0cc85645.bindPopup(popup_277ace17f217233e0ec48bbbb76be254)
+        ;
+
+        
+    
+    
+            var circle_marker_c1ef1c20f09d45e837f8fccc1f7ea669 = L.circleMarker(
+                [40.6848605, -73.944379],
+                {"bubblingMouseEvents": true, "color": "#bf3f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bf3f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_dac5ea0f3c82596aca993567e455a9b8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0998eedff200e101481765de155c4c46 = $(`<div id="html_0998eedff200e101481765de155c4c46" style="width: 100.0%; height: 100.0%;">     <b>The Word Is Change</b><br>     <b>Social Hub Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_dac5ea0f3c82596aca993567e455a9b8.setContent(html_0998eedff200e101481765de155c4c46);
+            
+        
+
+        circle_marker_c1ef1c20f09d45e837f8fccc1f7ea669.bindPopup(popup_dac5ea0f3c82596aca993567e455a9b8)
+        ;
+
+        
+    
+    
+            var circle_marker_df65f290184f6e72dbda3b9a67070fcb = L.circleMarker(
+                [40.7176312, -73.9621108],
+                {"bubblingMouseEvents": true, "color": "#9f5f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9f5f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_90f35e260e6428bd563038ab4feb28f9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_970a1d34d61be1362a11596a77ed06a1 = $(`<div id="html_970a1d34d61be1362a11596a77ed06a1" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson Books</b><br>     <b>Social Hub Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_90f35e260e6428bd563038ab4feb28f9.setContent(html_970a1d34d61be1362a11596a77ed06a1);
+            
+        
+
+        circle_marker_df65f290184f6e72dbda3b9a67070fcb.bindPopup(popup_90f35e260e6428bd563038ab4feb28f9)
+        ;
+
+        
+    
+    
+            var circle_marker_c6dfe794c7c89da10c4eae5294de1dd8 = L.circleMarker(
+                [40.7329095, -73.9550336],
+                {"bubblingMouseEvents": true, "color": "#bf3f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bf3f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_44239abdb352334fd518d26056e8d2fb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1a2aa2d753f45c3b626359cdc15980a6 = $(`<div id="html_1a2aa2d753f45c3b626359cdc15980a6" style="width: 100.0%; height: 100.0%;">     <b>Archestratus Books + Foods</b><br>     <b>Social Hub Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_44239abdb352334fd518d26056e8d2fb.setContent(html_1a2aa2d753f45c3b626359cdc15980a6);
+            
+        
+
+        circle_marker_c6dfe794c7c89da10c4eae5294de1dd8.bindPopup(popup_44239abdb352334fd518d26056e8d2fb)
+        ;
+
+        
+    
+    
+            var circle_marker_d19c2042d78b5454bb4b0cac9dcf0cfa = L.circleMarker(
+                [40.6571804, -74.0071379],
+                {"bubblingMouseEvents": true, "color": "#df1f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#df1f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_a0e4f23b2b23ac91b1f3699a963a04df = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_aa3f254cda1fcd67bd3164d4ce2a9ffd = $(`<div id="html_aa3f254cda1fcd67bd3164d4ce2a9ffd" style="width: 100.0%; height: 100.0%;">     <b>St. Mark's Comics</b><br>     <b>Social Hub Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_a0e4f23b2b23ac91b1f3699a963a04df.setContent(html_aa3f254cda1fcd67bd3164d4ce2a9ffd);
+            
+        
+
+        circle_marker_d19c2042d78b5454bb4b0cac9dcf0cfa.bindPopup(popup_a0e4f23b2b23ac91b1f3699a963a04df)
+        ;
+
+        
+    
+    
+            var circle_marker_a046db14b86ee8dd78bd9c1c4c7b1340 = L.circleMarker(
+                [40.6860083, -73.9442888],
+                {"bubblingMouseEvents": true, "color": "#3fbf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3fbf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_39b65b130aee7a008b35f2c37608816f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_38534af4a99cf4e72cd8afc3c8fd4050 = $(`<div id="html_38534af4a99cf4e72cd8afc3c8fd4050" style="width: 100.0%; height: 100.0%;">     <b>Dear Friend Books</b><br>     <b>Social Hub Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_39b65b130aee7a008b35f2c37608816f.setContent(html_38534af4a99cf4e72cd8afc3c8fd4050);
+            
+        
+
+        circle_marker_a046db14b86ee8dd78bd9c1c4c7b1340.bindPopup(popup_39b65b130aee7a008b35f2c37608816f)
+        ;
+
+        
+    
+    
+            var circle_marker_1a4e004e70d14f7a547de351bb2992a8 = L.circleMarker(
+                [40.6812052, -73.9940616],
+                {"bubblingMouseEvents": true, "color": "#1fdf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1fdf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_a18ffc2c5803ecaf2850f0f509dfac54 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8b68222663639f0e91f67af883ee6838 = $(`<div id="html_8b68222663639f0e91f67af883ee6838" style="width: 100.0%; height: 100.0%;">     <b>Liz’s  Book Bar</b><br>     <b>Social Hub Score: 0.47</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_a18ffc2c5803ecaf2850f0f509dfac54.setContent(html_8b68222663639f0e91f67af883ee6838);
+            
+        
+
+        circle_marker_1a4e004e70d14f7a547de351bb2992a8.bindPopup(popup_a18ffc2c5803ecaf2850f0f509dfac54)
+        ;
+
+        
+    
+    
+            var circle_marker_8735657faffe94e59b3b2e1159eec569 = L.circleMarker(
+                [40.6395714, -73.9683871],
+                {"bubblingMouseEvents": true, "color": "#3fbf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3fbf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_01eae2bbf8479f10679e4481c6156956 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_57670e69eb30404bc64b5ba993f33df5 = $(`<div id="html_57670e69eb30404bc64b5ba993f33df5" style="width: 100.0%; height: 100.0%;">     <b>Taylor & Co.</b><br>     <b>Social Hub Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_01eae2bbf8479f10679e4481c6156956.setContent(html_57670e69eb30404bc64b5ba993f33df5);
+            
+        
+
+        circle_marker_8735657faffe94e59b3b2e1159eec569.bindPopup(popup_01eae2bbf8479f10679e4481c6156956)
+        ;
+
+        
+    
+    
+            var circle_marker_f7dab7f69a28980182b4b36e634270dd = L.circleMarker(
+                [40.6907682, -73.9830383],
+                {"bubblingMouseEvents": true, "color": "#9f5f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9f5f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_f31e09a6a47f5e92a06f0ccb91588336 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_87c5db8175ace2c6e89e72a75aac427d = $(`<div id="html_87c5db8175ace2c6e89e72a75aac427d" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson</b><br>     <b>Social Hub Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_f31e09a6a47f5e92a06f0ccb91588336.setContent(html_87c5db8175ace2c6e89e72a75aac427d);
+            
+        
+
+        circle_marker_f7dab7f69a28980182b4b36e634270dd.bindPopup(popup_f31e09a6a47f5e92a06f0ccb91588336)
+        ;
+
+        
+    
+    
+            var circle_marker_1c1b2c7628c6ccaee33d640844444cae = L.circleMarker(
+                [40.7035233, -73.9036072],
+                {"bubblingMouseEvents": true, "color": "#bf3f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bf3f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_98629d1e462d823df226f0dc3a2d8f57 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_347640ed37e89d180973d233e1d7bb30 = $(`<div id="html_347640ed37e89d180973d233e1d7bb30" style="width: 100.0%; height: 100.0%;">     <b>Topos Bookstore Cafe</b><br>     <b>Social Hub Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_98629d1e462d823df226f0dc3a2d8f57.setContent(html_347640ed37e89d180973d233e1d7bb30);
+            
+        
+
+        circle_marker_1c1b2c7628c6ccaee33d640844444cae.bindPopup(popup_98629d1e462d823df226f0dc3a2d8f57)
+        ;
+
+        
+    
+    
+            var circle_marker_4994cded3251a568f12be9e62b9914c2 = L.circleMarker(
+                [40.6606255, -73.7684448],
+                {"bubblingMouseEvents": true, "color": "#3fbf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3fbf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_56b29a543f21fd97d0d974aaad4c35a5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b43421bb82e9753bb2e75973200fc668 = $(`<div id="html_b43421bb82e9753bb2e75973200fc668" style="width: 100.0%; height: 100.0%;">     <b>Breaking Barriers Christian Bookstore and Coffee Shop</b><br>     <b>Social Hub Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_56b29a543f21fd97d0d974aaad4c35a5.setContent(html_b43421bb82e9753bb2e75973200fc668);
+            
+        
+
+        circle_marker_4994cded3251a568f12be9e62b9914c2.bindPopup(popup_56b29a543f21fd97d0d974aaad4c35a5)
+        ;
+
+        
+    
+    
+            var circle_marker_8a29a4b1a472865182acc5a803b1034c = L.circleMarker(
+                [40.7078868, -73.8308112],
+                {"bubblingMouseEvents": true, "color": "#9f5f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9f5f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_ec6873560affff48c066aa94c47d8d4d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8254a4867f99c4ffbc2ebd0a326c2534 = $(`<div id="html_8254a4867f99c4ffbc2ebd0a326c2534" style="width: 100.0%; height: 100.0%;">     <b>Kew & Willow Books</b><br>     <b>Social Hub Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_ec6873560affff48c066aa94c47d8d4d.setContent(html_8254a4867f99c4ffbc2ebd0a326c2534);
+            
+        
+
+        circle_marker_8a29a4b1a472865182acc5a803b1034c.bindPopup(popup_ec6873560affff48c066aa94c47d8d4d)
+        ;
+
+        
+    
+    
+            var circle_marker_295a5fb7f01d053bc01eebf475a03234 = L.circleMarker(
+                [40.7648491, -73.7714785],
+                {"bubblingMouseEvents": true, "color": "#9f5f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9f5f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_e689655f5a84e1b671147eeeafd8e933 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2374b54463965a2cbdc74efae55e682b = $(`<div id="html_2374b54463965a2cbdc74efae55e682b" style="width: 100.0%; height: 100.0%;">     <b>Turn the Page Again</b><br>     <b>Social Hub Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_e689655f5a84e1b671147eeeafd8e933.setContent(html_2374b54463965a2cbdc74efae55e682b);
+            
+        
+
+        circle_marker_295a5fb7f01d053bc01eebf475a03234.bindPopup(popup_e689655f5a84e1b671147eeeafd8e933)
+        ;
+
+        
+    
+    
+            var circle_marker_68a98bc47e4df333c9612bcfb710f726 = L.circleMarker(
+                [40.7474343, -73.9420028],
+                {"bubblingMouseEvents": true, "color": "#3fbf00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3fbf00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_10c3fabf511051e8701a8fd53266344f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2d96047263c56f490372d226f249e380 = $(`<div id="html_2d96047263c56f490372d226f249e380" style="width: 100.0%; height: 100.0%;">     <b>Book Culture</b><br>     <b>Social Hub Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_10c3fabf511051e8701a8fd53266344f.setContent(html_2d96047263c56f490372d226f249e380);
+            
+        
+
+        circle_marker_68a98bc47e4df333c9612bcfb710f726.bindPopup(popup_10c3fabf511051e8701a8fd53266344f)
+        ;
+
+        
+    
+    
+            var circle_marker_7ad3828728feb32a0721d6446b95844a = L.circleMarker(
+                [40.7056164, -73.9066666],
+                {"bubblingMouseEvents": true, "color": "#7f7f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_12252eb26f297dddecfddf8b1ef71432 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_15f827e1c9090922ae83007467a0c367 = $(`<div id="html_15f827e1c9090922ae83007467a0c367" style="width: 100.0%; height: 100.0%;">     <b>Left Field | Choctaw Ridge</b><br>     <b>Social Hub Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_12252eb26f297dddecfddf8b1ef71432.setContent(html_15f827e1c9090922ae83007467a0c367);
+            
+        
+
+        circle_marker_7ad3828728feb32a0721d6446b95844a.bindPopup(popup_12252eb26f297dddecfddf8b1ef71432)
+        ;
+
+        
+    
+    
+            var circle_marker_8fdeb74038d37fa0f47c3ccbb0837a56 = L.circleMarker(
+                [40.6996293, -73.8965695],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_d56153779ce30c3cf7ab24a37e0c5554 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a93d37999e90882178f29f02eea24c94 = $(`<div id="html_a93d37999e90882178f29f02eea24c94" style="width: 100.0%; height: 100.0%;">     <b>The Fix-It Shop</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 1<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_d56153779ce30c3cf7ab24a37e0c5554.setContent(html_a93d37999e90882178f29f02eea24c94);
+            
+        
+
+        circle_marker_8fdeb74038d37fa0f47c3ccbb0837a56.bindPopup(popup_d56153779ce30c3cf7ab24a37e0c5554)
+        ;
+
+        
+    
+    
+            var circle_marker_f91bf74dc1cd1b295a33fb84445c0154 = L.circleMarker(
+                [40.7611519, -73.8299939],
+                {"bubblingMouseEvents": true, "color": "#df1f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#df1f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_efe7be50dacb897a4ffc817ff52ed5ea = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7f4c1468bc260b29d74d110d79e3378b = $(`<div id="html_7f4c1468bc260b29d74d110d79e3378b" style="width: 100.0%; height: 100.0%;">     <b>世界書局</b><br>     <b>Social Hub Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_efe7be50dacb897a4ffc817ff52ed5ea.setContent(html_7f4c1468bc260b29d74d110d79e3378b);
+            
+        
+
+        circle_marker_f91bf74dc1cd1b295a33fb84445c0154.bindPopup(popup_efe7be50dacb897a4ffc817ff52ed5ea)
+        ;
+
+        
+    
+    
+            var circle_marker_484ed0a9aeb237c8e370e887901a143f = L.circleMarker(
+                [40.7736729, -73.8689688],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_f52942204c9b5204d8101766b370f034 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ea764fd591956c32e91b76cbc0da2997 = $(`<div id="html_ea764fd591956c32e91b76cbc0da2997" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 1<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_f52942204c9b5204d8101766b370f034.setContent(html_ea764fd591956c32e91b76cbc0da2997);
+            
+        
+
+        circle_marker_484ed0a9aeb237c8e370e887901a143f.bindPopup(popup_f52942204c9b5204d8101766b370f034)
+        ;
+
+        
+    
+    
+            var circle_marker_6528f61165e27aa85066b200b8dee039 = L.circleMarker(
+                [40.6393868, -73.7814608],
+                {"bubblingMouseEvents": true, "color": "#9f5f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9f5f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_5449b4323fbad9f4ce791429e87027ec = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_14f68d34463351696ae1067c80578954 = $(`<div id="html_14f68d34463351696ae1067c80578954" style="width: 100.0%; height: 100.0%;">     <b>The Stacks</b><br>     <b>Social Hub Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_5449b4323fbad9f4ce791429e87027ec.setContent(html_14f68d34463351696ae1067c80578954);
+            
+        
+
+        circle_marker_6528f61165e27aa85066b200b8dee039.bindPopup(popup_5449b4323fbad9f4ce791429e87027ec)
+        ;
+
+        
+    
+    
+            var circle_marker_50fdf49584d338a2ff18ab64d7804ce7 = L.circleMarker(
+                [40.7563904, -73.9308545],
+                {"bubblingMouseEvents": true, "color": "#5f9f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5f9f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_cddb00b28fb0cab47cbb20cff37e4988 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d086e6473bcda289772135ba6d4c934d = $(`<div id="html_d086e6473bcda289772135ba6d4c934d" style="width: 100.0%; height: 100.0%;">     <b>Astoria Bookshop</b><br>     <b>Social Hub Score: 0.33</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_cddb00b28fb0cab47cbb20cff37e4988.setContent(html_d086e6473bcda289772135ba6d4c934d);
+            
+        
+
+        circle_marker_50fdf49584d338a2ff18ab64d7804ce7.bindPopup(popup_cddb00b28fb0cab47cbb20cff37e4988)
+        ;
+
+        
+    
+    
+            var circle_marker_dff1bc56abfcbb1a0ef9b11d6745fda7 = L.circleMarker(
+                [40.7003917, -73.8989477],
+                {"bubblingMouseEvents": true, "color": "#bf3f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bf3f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_9ddbf0003b5f3ed53664f3fd305ad7ce = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d33d8cd700bd0ada0c55e7a4f7e83370 = $(`<div id="html_d33d8cd700bd0ada0c55e7a4f7e83370" style="width: 100.0%; height: 100.0%;">     <b>Topos Too</b><br>     <b>Social Hub Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_9ddbf0003b5f3ed53664f3fd305ad7ce.setContent(html_d33d8cd700bd0ada0c55e7a4f7e83370);
+            
+        
+
+        circle_marker_dff1bc56abfcbb1a0ef9b11d6745fda7.bindPopup(popup_9ddbf0003b5f3ed53664f3fd305ad7ce)
+        ;
+
+        
+    
+    
+            var circle_marker_eba756d7f5e68019fd85105ffb06ebf6 = L.circleMarker(
+                [40.7748442, -73.9119163],
+                {"bubblingMouseEvents": true, "color": "#7f7f00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_20de06c7ce1405a33f3e5d795b11b343 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_795baf21ffa9c61919d87830fe8e683b = $(`<div id="html_795baf21ffa9c61919d87830fe8e683b" style="width: 100.0%; height: 100.0%;">     <b>Silver Age Comics</b><br>     <b>Social Hub Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_20de06c7ce1405a33f3e5d795b11b343.setContent(html_795baf21ffa9c61919d87830fe8e683b);
+            
+        
+
+        circle_marker_eba756d7f5e68019fd85105ffb06ebf6.bindPopup(popup_20de06c7ce1405a33f3e5d795b11b343)
+        ;
+
+        
+    
+    
+            var circle_marker_4da0952dbf5950d0a41bc07ec292fc8b = L.circleMarker(
+                [40.6424463, -73.7914463],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_a3a4f797218592f4a000f94d87134c94);
+        
+    
+        var popup_285fab9c168c61bc3ff8ae7aced69788 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_be51b34895717e259b916dfa1b320ac0 = $(`<div id="html_be51b34895717e259b916dfa1b320ac0" style="width: 100.0%; height: 100.0%;">     <b>Hudson news</b><br>     <b>Social Hub Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Buzzing conversation and social energy</small>     </div>`)[0];
+                popup_285fab9c168c61bc3ff8ae7aced69788.setContent(html_be51b34895717e259b916dfa1b320ac0);
+            
+        
+
+        circle_marker_4da0952dbf5950d0a41bc07ec292fc8b.bindPopup(popup_285fab9c168c61bc3ff8ae7aced69788)
+        ;
+
+        
+    
+</script>
+</html>

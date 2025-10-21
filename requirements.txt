@@ -12,3 +12,5 @@ tqdm
 scikit-learn
 python-dotenv
 langchain-ollama
+seaborn
+folium

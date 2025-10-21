@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_05edae9e073c48f10808d0130e72cd3c {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; 
+            top: 10px; right: 10px; width: 220px; 
+            background-color: white; border:2px solid grey; z-index:9999; 
+            font-size:14px; padding: 10px">
+<p style="margin: 0 0 5px 0;"><b>Sanctuary</b></p>
+<p style="margin: 0 0 10px 0; font-size:11px; line-height: 1.3;">Quiet refuge for cognitive separation</p>
+<p style="margin: 3px 0;"><span style="color:#FF0000">●</span> Low</p>
+<p style="margin: 3px 0;"><span style="color:#808000">●</span> Medium</p>
+<p style="margin: 3px 0;"><span style="color:#00FF00">●</span> High</p>
+</div>
+    
+            <div class="folium-map" id="map_05edae9e073c48f10808d0130e72cd3c" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_05edae9e073c48f10808d0130e72cd3c = L.map(
+                "map_05edae9e073c48f10808d0130e72cd3c",
+                {
+                    center: [40.69033744032258, -73.94470285322579],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d13f7571e6dfe55c0126bade5ce1247d = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d13f7571e6dfe55c0126bade5ce1247d.addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+            var circle_marker_dad5b9c221754669ce1871764638d657 = L.circleMarker(
+                [40.6857118, -73.9821364],
+                {"bubblingMouseEvents": true, "color": "#c93500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c93500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_0eebbf655d32fe4f455d32cc3d6cc436 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a29ced67b77fca5d16f8086d49e0afc1 = $(`<div id="html_a29ced67b77fca5d16f8086d49e0afc1" style="width: 100.0%; height: 100.0%;">     <b>Dar-Us-Salam Bookstore</b><br>     <b>Sanctuary Score: 0.04</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_0eebbf655d32fe4f455d32cc3d6cc436.setContent(html_a29ced67b77fca5d16f8086d49e0afc1);
+            
+        
+
+        circle_marker_dad5b9c221754669ce1871764638d657.bindPopup(popup_0eebbf655d32fe4f455d32cc3d6cc436)
+        ;
+
+        
+    
+    
+            var circle_marker_5e260fa658b8be57ed26a958ac000bf9 = L.circleMarker(
+                [40.7290724, -73.9573175],
+                {"bubblingMouseEvents": true, "color": "#ae5000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ae5000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_b2f1a578dd57af1e61e68b0153d8fa1e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7a9c0705f14cd270a8dbd9249c8a4aba = $(`<div id="html_7a9c0705f14cd270a8dbd9249c8a4aba" style="width: 100.0%; height: 100.0%;">     <b>Word Bookstore</b><br>     <b>Sanctuary Score: 0.12</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_b2f1a578dd57af1e61e68b0153d8fa1e.setContent(html_7a9c0705f14cd270a8dbd9249c8a4aba);
+            
+        
+
+        circle_marker_5e260fa658b8be57ed26a958ac000bf9.bindPopup(popup_b2f1a578dd57af1e61e68b0153d8fa1e)
+        ;
+
+        
+    
+    
+            var circle_marker_6c2853ba144bca317a862b10a8764530 = L.circleMarker(
+                [40.6234583, -73.9647027],
+                {"bubblingMouseEvents": true, "color": "#35c900", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#35c900", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_586e805e6a1b1151c3a7a33aaa69d526 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c857536c7824138b67782df5998aaed6 = $(`<div id="html_c857536c7824138b67782df5998aaed6" style="width: 100.0%; height: 100.0%;">     <b>Eichler's Religious Articles</b><br>     <b>Sanctuary Score: 0.48</b><br>     Reviews: 10<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_586e805e6a1b1151c3a7a33aaa69d526.setContent(html_c857536c7824138b67782df5998aaed6);
+            
+        
+
+        circle_marker_6c2853ba144bca317a862b10a8764530.bindPopup(popup_586e805e6a1b1151c3a7a33aaa69d526)
+        ;
+
+        
+    
+    
+            var circle_marker_937965baefec56a457d39147ae2c3f35 = L.circleMarker(
+                [40.646059, -73.9719217],
+                {"bubblingMouseEvents": true, "color": "#a15d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a15d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_763bb8ba9d993e5c63e2bc19fb26c034 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c91135cfc575545f19b2caec5af43401 = $(`<div id="html_c91135cfc575545f19b2caec5af43401" style="width: 100.0%; height: 100.0%;">     <b>Lofty Pigeon Books</b><br>     <b>Sanctuary Score: 0.16</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_763bb8ba9d993e5c63e2bc19fb26c034.setContent(html_c91135cfc575545f19b2caec5af43401);
+            
+        
+
+        circle_marker_937965baefec56a457d39147ae2c3f35.bindPopup(popup_763bb8ba9d993e5c63e2bc19fb26c034)
+        ;
+
+        
+    
+    
+            var circle_marker_25ce9944433cefedffb56e04c1dc0de9 = L.circleMarker(
+                [40.6588083, -73.9785723],
+                {"bubblingMouseEvents": true, "color": "#43bb00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#43bb00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_ed082758dbe4af398f6159b0ceafa8e3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_38b8a875e21e5c4a34d3466e376a73a3 = $(`<div id="html_38b8a875e21e5c4a34d3466e376a73a3" style="width: 100.0%; height: 100.0%;">     <b>Terrace Books</b><br>     <b>Sanctuary Score: 0.44</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_ed082758dbe4af398f6159b0ceafa8e3.setContent(html_38b8a875e21e5c4a34d3466e376a73a3);
+            
+        
+
+        circle_marker_25ce9944433cefedffb56e04c1dc0de9.bindPopup(popup_ed082758dbe4af398f6159b0ceafa8e3)
+        ;
+
+        
+    
+    
+            var circle_marker_41dbc858a565692c96120346768489f8 = L.circleMarker(
+                [40.6688713, -73.951002],
+                {"bubblingMouseEvents": true, "color": "#ae5000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ae5000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_9b585b41bbebc8cf1c2e3dfa6b72aa7c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7cd459cd9aa59989456cfb8828dd7bb2 = $(`<div id="html_7cd459cd9aa59989456cfb8828dd7bb2" style="width: 100.0%; height: 100.0%;">     <b>Anyone Comics</b><br>     <b>Sanctuary Score: 0.12</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_9b585b41bbebc8cf1c2e3dfa6b72aa7c.setContent(html_7cd459cd9aa59989456cfb8828dd7bb2);
+            
+        
+
+        circle_marker_41dbc858a565692c96120346768489f8.bindPopup(popup_9b585b41bbebc8cf1c2e3dfa6b72aa7c)
+        ;
+
+        
+    
+    
+            var circle_marker_efdac87f6291fa5b0e0734947a6c4941 = L.circleMarker(
+                [40.6862362, -73.9746284],
+                {"bubblingMouseEvents": true, "color": "#28d600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#28d600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_f04d275fad7d68536c0b82095fd3983a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_50378bb35f81aa90c75c6d4dc3f79c53 = $(`<div id="html_50378bb35f81aa90c75c6d4dc3f79c53" style="width: 100.0%; height: 100.0%;">     <b>Greenlight Bookstore</b><br>     <b>Sanctuary Score: 0.52</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_f04d275fad7d68536c0b82095fd3983a.setContent(html_50378bb35f81aa90c75c6d4dc3f79c53);
+            
+        
+
+        circle_marker_efdac87f6291fa5b0e0734947a6c4941.bindPopup(popup_f04d275fad7d68536c0b82095fd3983a)
+        ;
+
+        
+    
+    
+            var circle_marker_3d26c395fce20bc12f603067f5460653 = L.circleMarker(
+                [40.6856374, -74.0051542],
+                {"bubblingMouseEvents": true, "color": "#d62800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_efb73f047d88831a32ae27ead72cf365 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d0aa29d8a3ef5d25abbc8fc1d27a4768 = $(`<div id="html_d0aa29d8a3ef5d25abbc8fc1d27a4768" style="width: 100.0%; height: 100.0%;">     <b>Small Editions</b><br>     <b>Sanctuary Score: 0.00</b><br>     Reviews: 1<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_efb73f047d88831a32ae27ead72cf365.setContent(html_d0aa29d8a3ef5d25abbc8fc1d27a4768);
+            
+        
+
+        circle_marker_3d26c395fce20bc12f603067f5460653.bindPopup(popup_efb73f047d88831a32ae27ead72cf365)
+        ;
+
+        
+    
+    
+            var circle_marker_70a2a1193940fe6bfd1530ca92b74345 = L.circleMarker(
+                [40.7029769, -73.9887861],
+                {"bubblingMouseEvents": true, "color": "#d62800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_1c737229b1bb13afcad4a2ad93e02a4c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d197c26cef96d8ec308993df5eea6e2a = $(`<div id="html_d197c26cef96d8ec308993df5eea6e2a" style="width: 100.0%; height: 100.0%;">     <b>PowerHouse Arena</b><br>     <b>Sanctuary Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_1c737229b1bb13afcad4a2ad93e02a4c.setContent(html_d197c26cef96d8ec308993df5eea6e2a);
+            
+        
+
+        circle_marker_70a2a1193940fe6bfd1530ca92b74345.bindPopup(popup_1c737229b1bb13afcad4a2ad93e02a4c)
+        ;
+
+        
+    
+    
+            var circle_marker_ae21fb2adf73378707143bfbde785884 = L.circleMarker(
+                [40.6091025, -73.9618417],
+                {"bubblingMouseEvents": true, "color": "#d62800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_4ec95253604db3ff93cf41250c1c3d21 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bcc5a579dd420e79a01a9bf7f7c890cb = $(`<div id="html_bcc5a579dd420e79a01a9bf7f7c890cb" style="width: 100.0%; height: 100.0%;">     <b>Mekor Judaica</b><br>     <b>Sanctuary Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_4ec95253604db3ff93cf41250c1c3d21.setContent(html_bcc5a579dd420e79a01a9bf7f7c890cb);
+            
+        
+
+        circle_marker_ae21fb2adf73378707143bfbde785884.bindPopup(popup_4ec95253604db3ff93cf41250c1c3d21)
+        ;
+
+        
+    
+    
+            var circle_marker_298c667c0e060bf602b838a099897da1 = L.circleMarker(
+                [40.634475, -73.9930754],
+                {"bubblingMouseEvents": true, "color": "#35c900", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#35c900", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_8cc3950f1e6b96471eea648d899bc1e0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5faf3f6302638ad15add2da3ca993a29 = $(`<div id="html_5faf3f6302638ad15add2da3ca993a29" style="width: 100.0%; height: 100.0%;">     <b>Eichler's</b><br>     <b>Sanctuary Score: 0.48</b><br>     Reviews: 10<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_8cc3950f1e6b96471eea648d899bc1e0.setContent(html_5faf3f6302638ad15add2da3ca993a29);
+            
+        
+
+        circle_marker_298c667c0e060bf602b838a099897da1.bindPopup(popup_8cc3950f1e6b96471eea648d899bc1e0)
+        ;
+
+        
+    
+    
+            var circle_marker_cf20445204c3da345dfd9c53b7aaf3e9 = L.circleMarker(
+                [40.6187465, -73.9643925],
+                {"bubblingMouseEvents": true, "color": "#e41a00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e41a00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_2409b5a9ddc710c87c67220c35075def = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e4a7bbf9824f9bd3425f07dca239e90d = $(`<div id="html_e4a7bbf9824f9bd3425f07dca239e90d" style="width: 100.0%; height: 100.0%;">     <b>Z Berman Books - Flatbush</b><br>     <b>Sanctuary Score: -0.04</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_2409b5a9ddc710c87c67220c35075def.setContent(html_e4a7bbf9824f9bd3425f07dca239e90d);
+            
+        
+
+        circle_marker_cf20445204c3da345dfd9c53b7aaf3e9.bindPopup(popup_2409b5a9ddc710c87c67220c35075def)
+        ;
+
+        
+    
+    
+            var circle_marker_4bfa01b02349e8505cee2a7c7a3249a8 = L.circleMarker(
+                [40.6727022, -73.9765278],
+                {"bubblingMouseEvents": true, "color": "#43bb00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#43bb00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_5a390a2f4158ba5e1065a33ed06b1ba8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_239c969901699548d64dfe2059ea6db9 = $(`<div id="html_239c969901699548d64dfe2059ea6db9" style="width: 100.0%; height: 100.0%;">     <b>Community Bookstore</b><br>     <b>Sanctuary Score: 0.44</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_5a390a2f4158ba5e1065a33ed06b1ba8.setContent(html_239c969901699548d64dfe2059ea6db9);
+            
+        
+
+        circle_marker_4bfa01b02349e8505cee2a7c7a3249a8.bindPopup(popup_5a390a2f4158ba5e1065a33ed06b1ba8)
+        ;
+
+        
+    
+    
+            var circle_marker_95b81e7df16401f5ee08396c8de457c8 = L.circleMarker(
+                [40.6760326, -73.980893],
+                {"bubblingMouseEvents": true, "color": "#5da100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5da100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_2261e42c866dc63e38d3d4cea2616056 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e70d69ecd96b21ddb16ef703df54a8e4 = $(`<div id="html_e70d69ecd96b21ddb16ef703df54a8e4" style="width: 100.0%; height: 100.0%;">     <b>The Ripped Bodice</b><br>     <b>Sanctuary Score: 0.36</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_2261e42c866dc63e38d3d4cea2616056.setContent(html_e70d69ecd96b21ddb16ef703df54a8e4);
+            
+        
+
+        circle_marker_95b81e7df16401f5ee08396c8de457c8.bindPopup(popup_2261e42c866dc63e38d3d4cea2616056)
+        ;
+
+        
+    
+    
+            var circle_marker_4b989c75e0d9f5a3cb48c66019de3b37 = L.circleMarker(
+                [40.6840334, -73.9921482],
+                {"bubblingMouseEvents": true, "color": "#a15d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a15d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_ad651d8eecc94226296f20aa0742bea2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cb62fb53167913157814b7d74367178b = $(`<div id="html_cb62fb53167913157814b7d74367178b" style="width: 100.0%; height: 100.0%;">     <b>Books Are Magic</b><br>     <b>Sanctuary Score: 0.16</b><br>     Reviews: 10<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_ad651d8eecc94226296f20aa0742bea2.setContent(html_cb62fb53167913157814b7d74367178b);
+            
+        
+
+        circle_marker_4b989c75e0d9f5a3cb48c66019de3b37.bindPopup(popup_ad651d8eecc94226296f20aa0742bea2)
+        ;
+
+        
+    
+    
+            var circle_marker_0bd451c68f58558bc1e528a2c38f93c4 = L.circleMarker(
+                [40.7165567, -73.9592585],
+                {"bubblingMouseEvents": true, "color": "#50ae00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#50ae00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_3efc71288b19426bf2a571083e7b1544 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_71363240597a51980a2c9ded770a5214 = $(`<div id="html_71363240597a51980a2c9ded770a5214" style="width: 100.0%; height: 100.0%;">     <b>Spoonbill & Sugartown Booksellers</b><br>     <b>Sanctuary Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_3efc71288b19426bf2a571083e7b1544.setContent(html_71363240597a51980a2c9ded770a5214);
+            
+        
+
+        circle_marker_0bd451c68f58558bc1e528a2c38f93c4.bindPopup(popup_3efc71288b19426bf2a571083e7b1544)
+        ;
+
+        
+    
+    
+            var circle_marker_3797ff0896b87f31fe49b92dde1de57e = L.circleMarker(
+                [40.6782369, -73.9759039],
+                {"bubblingMouseEvents": true, "color": "#a15d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a15d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_20e1958d4caeee1c15eacca8ecefca73 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d3c92eb50e7c2e7fb4e464f511ee970e = $(`<div id="html_d3c92eb50e7c2e7fb4e464f511ee970e" style="width: 100.0%; height: 100.0%;">     <b>Troubled Sleep</b><br>     <b>Sanctuary Score: 0.16</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_20e1958d4caeee1c15eacca8ecefca73.setContent(html_d3c92eb50e7c2e7fb4e464f511ee970e);
+            
+        
+
+        circle_marker_3797ff0896b87f31fe49b92dde1de57e.bindPopup(popup_20e1958d4caeee1c15eacca8ecefca73)
+        ;
+
+        
+    
+    
+            var circle_marker_0ff3c84e40fb6f761805fa5c092abbe8 = L.circleMarker(
+                [40.6743416, -73.9525653],
+                {"bubblingMouseEvents": true, "color": "#788600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#788600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_f64758f30df3188c190e5eec4dd031dc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ad5548c66db4ad4c1b22d6ed4feac35c = $(`<div id="html_ad5548c66db4ad4c1b22d6ed4feac35c" style="width: 100.0%; height: 100.0%;">     <b>Cafe con Libros</b><br>     <b>Sanctuary Score: 0.28</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_f64758f30df3188c190e5eec4dd031dc.setContent(html_ad5548c66db4ad4c1b22d6ed4feac35c);
+            
+        
+
+        circle_marker_0ff3c84e40fb6f761805fa5c092abbe8.bindPopup(popup_f64758f30df3188c190e5eec4dd031dc)
+        ;
+
+        
+    
+    
+            var circle_marker_75225a494a8b6b7a0ec02334467e1a0c = L.circleMarker(
+                [40.6725245, -73.9766772],
+                {"bubblingMouseEvents": true, "color": "#e41a00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e41a00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_7c78a0f1a617fe4f657655dbd97de4ff = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ca36f366e5f9267fdd53e102ac78090c = $(`<div id="html_ca36f366e5f9267fdd53e102ac78090c" style="width: 100.0%; height: 100.0%;">     <b>Slope Comics & Collectibles</b><br>     <b>Sanctuary Score: -0.04</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_7c78a0f1a617fe4f657655dbd97de4ff.setContent(html_ca36f366e5f9267fdd53e102ac78090c);
+            
+        
+
+        circle_marker_75225a494a8b6b7a0ec02334467e1a0c.bindPopup(popup_7c78a0f1a617fe4f657655dbd97de4ff)
+        ;
+
+        
+    
+    
+            var circle_marker_2d04cbd702456e821277f6c91f8233e5 = L.circleMarker(
+                [40.6965158, -73.9303925],
+                {"bubblingMouseEvents": true, "color": "#a15d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a15d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_33ce0a24eaeb1c59dfb6802a481bac28 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_91e7faca86e6ea13132476c1b936eb2b = $(`<div id="html_91e7faca86e6ea13132476c1b936eb2b" style="width: 100.0%; height: 100.0%;">     <b>All Eyes on Egipt</b><br>     <b>Sanctuary Score: 0.16</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_33ce0a24eaeb1c59dfb6802a481bac28.setContent(html_91e7faca86e6ea13132476c1b936eb2b);
+            
+        
+
+        circle_marker_2d04cbd702456e821277f6c91f8233e5.bindPopup(popup_33ce0a24eaeb1c59dfb6802a481bac28)
+        ;
+
+        
+    
+    
+            var circle_marker_a584b6f6a0358e4ea690e3845f0a5e37 = L.circleMarker(
+                [40.7045125, -73.9296572],
+                {"bubblingMouseEvents": true, "color": "#50ae00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#50ae00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_51a103aabbe8f4b80ace21a6b3121200 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4440479e0e50705703c5ece6829a3ac1 = $(`<div id="html_4440479e0e50705703c5ece6829a3ac1" style="width: 100.0%; height: 100.0%;">     <b>Human Relations</b><br>     <b>Sanctuary Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_51a103aabbe8f4b80ace21a6b3121200.setContent(html_4440479e0e50705703c5ece6829a3ac1);
+            
+        
+
+        circle_marker_a584b6f6a0358e4ea690e3845f0a5e37.bindPopup(popup_51a103aabbe8f4b80ace21a6b3121200)
+        ;
+
+        
+    
+    
+            var circle_marker_0d0157caffd2471671ef75694edb2bf5 = L.circleMarker(
+                [40.6694439, -73.9858833],
+                {"bubblingMouseEvents": true, "color": "#ae5000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ae5000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_a37fdaf1aafef1584733ee77dd9e03e1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a4fd6e64681bac77b3e5f9ce9b34cd65 = $(`<div id="html_a4fd6e64681bac77b3e5f9ce9b34cd65" style="width: 100.0%; height: 100.0%;">     <b>Galaxy Comics</b><br>     <b>Sanctuary Score: 0.12</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_a37fdaf1aafef1584733ee77dd9e03e1.setContent(html_a4fd6e64681bac77b3e5f9ce9b34cd65);
+            
+        
+
+        circle_marker_0d0157caffd2471671ef75694edb2bf5.bindPopup(popup_a37fdaf1aafef1584733ee77dd9e03e1)
+        ;
+
+        
+    
+    
+            var circle_marker_f545c94d58565bd91669ade85c8fb472 = L.circleMarker(
+                [40.664193, -73.9802996],
+                {"bubblingMouseEvents": true, "color": "#6b9300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6b9300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_34903920194532dd7e7ecc0841a66df7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_efe97671fe0a3b9de954ddf8fc770627 = $(`<div id="html_efe97671fe0a3b9de954ddf8fc770627" style="width: 100.0%; height: 100.0%;">     <b>Powerhouse on 8th</b><br>     <b>Sanctuary Score: 0.32</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_34903920194532dd7e7ecc0841a66df7.setContent(html_efe97671fe0a3b9de954ddf8fc770627);
+            
+        
+
+        circle_marker_f545c94d58565bd91669ade85c8fb472.bindPopup(popup_34903920194532dd7e7ecc0841a66df7)
+        ;
+
+        
+    
+    
+            var circle_marker_a39a8fe57dce7e391b37782875b23be9 = L.circleMarker(
+                [40.6987537, -73.9143231],
+                {"bubblingMouseEvents": true, "color": "#788600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#788600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_e5fda81f596ce561f2904521374c0475 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c5f3d4ec2d1707c9a8f646094f16ab5a = $(`<div id="html_c5f3d4ec2d1707c9a8f646094f16ab5a" style="width: 100.0%; height: 100.0%;">     <b>Mil Mundos Books</b><br>     <b>Sanctuary Score: 0.28</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_e5fda81f596ce561f2904521374c0475.setContent(html_c5f3d4ec2d1707c9a8f646094f16ab5a);
+            
+        
+
+        circle_marker_a39a8fe57dce7e391b37782875b23be9.bindPopup(popup_e5fda81f596ce561f2904521374c0475)
+        ;
+
+        
+    
+    
+            var circle_marker_4364afe3ff18287d8ff799e04638f745 = L.circleMarker(
+                [40.6443705, -74.0249261],
+                {"bubblingMouseEvents": true, "color": "#50ae00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#50ae00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_c69a0ca857150ade54c6d583af19b780 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4fbaa42d1260708172c89068e9c75d58 = $(`<div id="html_4fbaa42d1260708172c89068e9c75d58" style="width: 100.0%; height: 100.0%;">     <b>Booklyn</b><br>     <b>Sanctuary Score: 0.40</b><br>     Reviews: 1<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_c69a0ca857150ade54c6d583af19b780.setContent(html_4fbaa42d1260708172c89068e9c75d58);
+            
+        
+
+        circle_marker_4364afe3ff18287d8ff799e04638f745.bindPopup(popup_c69a0ca857150ade54c6d583af19b780)
+        ;
+
+        
+    
+    
+            var circle_marker_c00233e695348decdb3791241f6f651e = L.circleMarker(
+                [40.6874413, -74.0013724],
+                {"bubblingMouseEvents": true, "color": "#6b9300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6b9300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_6cc6d155fabf29462bcc54762e555199 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_71b8fa38a6bd1678fe099ad53c240610 = $(`<div id="html_71b8fa38a6bd1678fe099ad53c240610" style="width: 100.0%; height: 100.0%;">     <b>Freebird Books</b><br>     <b>Sanctuary Score: 0.32</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_6cc6d155fabf29462bcc54762e555199.setContent(html_71b8fa38a6bd1678fe099ad53c240610);
+            
+        
+
+        circle_marker_c00233e695348decdb3791241f6f651e.bindPopup(popup_6cc6d155fabf29462bcc54762e555199)
+        ;
+
+        
+    
+    
+            var circle_marker_ff781ef2a63be058cc0191a86a0d3e17 = L.circleMarker(
+                [40.6897873, -73.9933407],
+                {"bubblingMouseEvents": true, "color": "#6b9300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6b9300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_87aa1285ad2c7a0dfd0c9a5b4d4d9321 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2235f4c67f3a3bbed84ca9a8b18a703d = $(`<div id="html_2235f4c67f3a3bbed84ca9a8b18a703d" style="width: 100.0%; height: 100.0%;">     <b>Barnes & Noble</b><br>     <b>Sanctuary Score: 0.32</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_87aa1285ad2c7a0dfd0c9a5b4d4d9321.setContent(html_2235f4c67f3a3bbed84ca9a8b18a703d);
+            
+        
+
+        circle_marker_ff781ef2a63be058cc0191a86a0d3e17.bindPopup(popup_87aa1285ad2c7a0dfd0c9a5b4d4d9321)
+        ;
+
+        
+    
+    
+            var circle_marker_6be383e1fc27311f2761ba58bcdec797 = L.circleMarker(
+                [40.6985976, -73.9377873],
+                {"bubblingMouseEvents": true, "color": "#936b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#936b00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_80f57570b7d1e2dbd4a14baafaf44cfb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fa2d56938f789cf09cd4c2959a4f6b8d = $(`<div id="html_fa2d56938f789cf09cd4c2959a4f6b8d" style="width: 100.0%; height: 100.0%;">     <b>Better Read Than Dead</b><br>     <b>Sanctuary Score: 0.20</b><br>     Reviews: 2<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_80f57570b7d1e2dbd4a14baafaf44cfb.setContent(html_fa2d56938f789cf09cd4c2959a4f6b8d);
+            
+        
+
+        circle_marker_6be383e1fc27311f2761ba58bcdec797.bindPopup(popup_80f57570b7d1e2dbd4a14baafaf44cfb)
+        ;
+
+        
+    
+    
+            var circle_marker_48695a6bbf271668dcf4719fa6eb5625 = L.circleMarker(
+                [40.6869367, -73.9784927],
+                {"bubblingMouseEvents": true, "color": "#d62800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_64a615e3d0da80953772d66366af494d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5d157eb5265dc69158a087b6dac887f1 = $(`<div id="html_5d157eb5265dc69158a087b6dac887f1" style="width: 100.0%; height: 100.0%;">     <b>Center for Fiction Bookstore</b><br>     <b>Sanctuary Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_64a615e3d0da80953772d66366af494d.setContent(html_5d157eb5265dc69158a087b6dac887f1);
+            
+        
+
+        circle_marker_48695a6bbf271668dcf4719fa6eb5625.bindPopup(popup_64a615e3d0da80953772d66366af494d)
+        ;
+
+        
+    
+    
+            var circle_marker_8585f2ba2d74c911ed3df81a77168690 = L.circleMarker(
+                [40.7005192, -73.9239183],
+                {"bubblingMouseEvents": true, "color": "#a15d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a15d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_d696c19f5f7ab941685685aa1bd44143 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_adc92cef3e027f0ce022df9348d550b1 = $(`<div id="html_adc92cef3e027f0ce022df9348d550b1" style="width: 100.0%; height: 100.0%;">     <b>Molasses Books</b><br>     <b>Sanctuary Score: 0.16</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_d696c19f5f7ab941685685aa1bd44143.setContent(html_adc92cef3e027f0ce022df9348d550b1);
+            
+        
+
+        circle_marker_8585f2ba2d74c911ed3df81a77168690.bindPopup(popup_d696c19f5f7ab941685685aa1bd44143)
+        ;
+
+        
+    
+    
+            var circle_marker_925118f28e6b164fbcedc8e0519bb386 = L.circleMarker(
+                [40.7139371, -73.9509125],
+                {"bubblingMouseEvents": true, "color": "#50ae00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#50ae00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_8d54bbb2cdcbdd3b235bbce53b31d48c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5c26a1956f85988b8af41c5f5739768f = $(`<div id="html_5c26a1956f85988b8af41c5f5739768f" style="width: 100.0%; height: 100.0%;">     <b>Quimby's Bookstore</b><br>     <b>Sanctuary Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_8d54bbb2cdcbdd3b235bbce53b31d48c.setContent(html_5c26a1956f85988b8af41c5f5739768f);
+            
+        
+
+        circle_marker_925118f28e6b164fbcedc8e0519bb386.bindPopup(popup_8d54bbb2cdcbdd3b235bbce53b31d48c)
+        ;
+
+        
+    
+    
+            var circle_marker_3dba99cae4ab6fd2c74315c0102dc56d = L.circleMarker(
+                [40.7297831, -73.9539506],
+                {"bubblingMouseEvents": true, "color": "#6b9300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6b9300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_34c3fcdbc6555f9ff9bb9e9f5c8f91cc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_445d57e5601b5db9ec12cd646ad2f787 = $(`<div id="html_445d57e5601b5db9ec12cd646ad2f787" style="width: 100.0%; height: 100.0%;">     <b>Polonia Ksiegarnia</b><br>     <b>Sanctuary Score: 0.32</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_34c3fcdbc6555f9ff9bb9e9f5c8f91cc.setContent(html_445d57e5601b5db9ec12cd646ad2f787);
+            
+        
+
+        circle_marker_3dba99cae4ab6fd2c74315c0102dc56d.bindPopup(popup_34c3fcdbc6555f9ff9bb9e9f5c8f91cc)
+        ;
+
+        
+    
+    
+            var circle_marker_6e53c0037b6a1b0a2ce2394dd3990558 = L.circleMarker(
+                [40.734037, -73.9506228],
+                {"bubblingMouseEvents": true, "color": "#e41a00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e41a00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_1f554c048d70f07a41914880fd9a97aa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4b29a5d6ae8f7bb0303f7d59fa6c8823 = $(`<div id="html_4b29a5d6ae8f7bb0303f7d59fa6c8823" style="width: 100.0%; height: 100.0%;">     <b>Kingsland Print Studio</b><br>     <b>Sanctuary Score: -0.04</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_1f554c048d70f07a41914880fd9a97aa.setContent(html_4b29a5d6ae8f7bb0303f7d59fa6c8823);
+            
+        
+
+        circle_marker_6e53c0037b6a1b0a2ce2394dd3990558.bindPopup(popup_1f554c048d70f07a41914880fd9a97aa)
+        ;
+
+        
+    
+    
+            var circle_marker_de2d3a6370cfd17c72ea90d21d2d8543 = L.circleMarker(
+                [40.7246623, -73.9477576],
+                {"bubblingMouseEvents": true, "color": "#35c900", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#35c900", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_9d35c6c9ff36c6e79b408cfe271dda9b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_77ba2ff66fa61f6182df483d73d59dd7 = $(`<div id="html_77ba2ff66fa61f6182df483d73d59dd7" style="width: 100.0%; height: 100.0%;">     <b>leaves</b><br>     <b>Sanctuary Score: 0.48</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_9d35c6c9ff36c6e79b408cfe271dda9b.setContent(html_77ba2ff66fa61f6182df483d73d59dd7);
+            
+        
+
+        circle_marker_de2d3a6370cfd17c72ea90d21d2d8543.bindPopup(popup_9d35c6c9ff36c6e79b408cfe271dda9b)
+        ;
+
+        
+    
+    
+            var circle_marker_4b43458fcdeeeb2fdebb5e14dcf10be5 = L.circleMarker(
+                [40.6788841, -73.968212],
+                {"bubblingMouseEvents": true, "color": "#50ae00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#50ae00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_1970013a121520572f19cfb06620e25a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_dad6d2fd42dee2cc96b9034a519a2efb = $(`<div id="html_dad6d2fd42dee2cc96b9034a519a2efb" style="width: 100.0%; height: 100.0%;">     <b>Unnameable Books</b><br>     <b>Sanctuary Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_1970013a121520572f19cfb06620e25a.setContent(html_dad6d2fd42dee2cc96b9034a519a2efb);
+            
+        
+
+        circle_marker_4b43458fcdeeeb2fdebb5e14dcf10be5.bindPopup(popup_1970013a121520572f19cfb06620e25a)
+        ;
+
+        
+    
+    
+            var circle_marker_b89c58b60cb17cf09227b54dee4ed4f8 = L.circleMarker(
+                [40.6865776, -73.9548774],
+                {"bubblingMouseEvents": true, "color": "#6b9300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6b9300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_58806f6bc4f7d8f5eec44fab7cbc8af2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7e6bf84b72ce12e2df03fc82e38794bb = $(`<div id="html_7e6bf84b72ce12e2df03fc82e38794bb" style="width: 100.0%; height: 100.0%;">     <b>Playground Annex</b><br>     <b>Sanctuary Score: 0.32</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_58806f6bc4f7d8f5eec44fab7cbc8af2.setContent(html_7e6bf84b72ce12e2df03fc82e38794bb);
+            
+        
+
+        circle_marker_b89c58b60cb17cf09227b54dee4ed4f8.bindPopup(popup_58806f6bc4f7d8f5eec44fab7cbc8af2)
+        ;
+
+        
+    
+    
+            var circle_marker_c3c4750b6431833b988d8ccc50da29f5 = L.circleMarker(
+                [40.6335592, -74.0207934],
+                {"bubblingMouseEvents": true, "color": "#c93500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c93500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_e74f2ab2063388244b1dea4f6b0dc5af = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7b4335f05f644ff153ba853045dba504 = $(`<div id="html_7b4335f05f644ff153ba853045dba504" style="width: 100.0%; height: 100.0%;">     <b>Galaxy Comics</b><br>     <b>Sanctuary Score: 0.04</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_e74f2ab2063388244b1dea4f6b0dc5af.setContent(html_7b4335f05f644ff153ba853045dba504);
+            
+        
+
+        circle_marker_c3c4750b6431833b988d8ccc50da29f5.bindPopup(popup_e74f2ab2063388244b1dea4f6b0dc5af)
+        ;
+
+        
+    
+    
+            var circle_marker_af494266eddf3efe19bae6c676a0d0aa = L.circleMarker(
+                [40.6977235, -73.9709547],
+                {"bubblingMouseEvents": true, "color": "#00ff00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_b3b2091e22eb085f88350c925561ae1d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f256c8291b41f3bb7caa602a61d8084c = $(`<div id="html_f256c8291b41f3bb7caa602a61d8084c" style="width: 100.0%; height: 100.0%;">     <b>Head Hi</b><br>     <b>Sanctuary Score: 0.64</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_b3b2091e22eb085f88350c925561ae1d.setContent(html_f256c8291b41f3bb7caa602a61d8084c);
+            
+        
+
+        circle_marker_af494266eddf3efe19bae6c676a0d0aa.bindPopup(popup_b3b2091e22eb085f88350c925561ae1d)
+        ;
+
+        
+    
+    
+            var circle_marker_8e8c9592d1f31fbb672e9c6dcc2176bc = L.circleMarker(
+                [40.7143972, -73.9594227],
+                {"bubblingMouseEvents": true, "color": "#43bb00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#43bb00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_502ea62e2511b00c625a913fb248e606 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f96fb0a161cf65b0b7ab9d1af51a695c = $(`<div id="html_f96fb0a161cf65b0b7ab9d1af51a695c" style="width: 100.0%; height: 100.0%;">     <b>Black Spring Books</b><br>     <b>Sanctuary Score: 0.44</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_502ea62e2511b00c625a913fb248e606.setContent(html_f96fb0a161cf65b0b7ab9d1af51a695c);
+            
+        
+
+        circle_marker_8e8c9592d1f31fbb672e9c6dcc2176bc.bindPopup(popup_502ea62e2511b00c625a913fb248e606)
+        ;
+
+        
+    
+    
+            var circle_marker_92dc40873852393d9dcef89b7dbe52c5 = L.circleMarker(
+                [40.6947216, -73.9945692],
+                {"bubblingMouseEvents": true, "color": "#a15d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a15d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_2cf3f0fcc3be19796e0dff926d5b851a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8c0278fbe2cc4eb8d566035e757fe867 = $(`<div id="html_8c0278fbe2cc4eb8d566035e757fe867" style="width: 100.0%; height: 100.0%;">     <b>Books Are Magic</b><br>     <b>Sanctuary Score: 0.16</b><br>     Reviews: 10<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_2cf3f0fcc3be19796e0dff926d5b851a.setContent(html_8c0278fbe2cc4eb8d566035e757fe867);
+            
+        
+
+        circle_marker_92dc40873852393d9dcef89b7dbe52c5.bindPopup(popup_2cf3f0fcc3be19796e0dff926d5b851a)
+        ;
+
+        
+    
+    
+            var circle_marker_89f778d7592c02588161e59166ecfbc1 = L.circleMarker(
+                [40.6848605, -73.944379],
+                {"bubblingMouseEvents": true, "color": "#50ae00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#50ae00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_20edfc15a1d0ad3322f031622fdcf72a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7bf00be6ab28b85a7ee4f4b1d01cd4a2 = $(`<div id="html_7bf00be6ab28b85a7ee4f4b1d01cd4a2" style="width: 100.0%; height: 100.0%;">     <b>The Word Is Change</b><br>     <b>Sanctuary Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_20edfc15a1d0ad3322f031622fdcf72a.setContent(html_7bf00be6ab28b85a7ee4f4b1d01cd4a2);
+            
+        
+
+        circle_marker_89f778d7592c02588161e59166ecfbc1.bindPopup(popup_20edfc15a1d0ad3322f031622fdcf72a)
+        ;
+
+        
+    
+    
+            var circle_marker_91bd966f7cfe209ee0eedb28c1ad0f6e = L.circleMarker(
+                [40.7176312, -73.9621108],
+                {"bubblingMouseEvents": true, "color": "#43bb00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#43bb00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_f0e0a133a5182643ee260966748a0fd7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1a3b2a1269a5b1161a477a6eb9f6c951 = $(`<div id="html_1a3b2a1269a5b1161a477a6eb9f6c951" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson Books</b><br>     <b>Sanctuary Score: 0.44</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_f0e0a133a5182643ee260966748a0fd7.setContent(html_1a3b2a1269a5b1161a477a6eb9f6c951);
+            
+        
+
+        circle_marker_91bd966f7cfe209ee0eedb28c1ad0f6e.bindPopup(popup_f0e0a133a5182643ee260966748a0fd7)
+        ;
+
+        
+    
+    
+            var circle_marker_90246b073e1d8c0ef0d959d2bc0d1f20 = L.circleMarker(
+                [40.7329095, -73.9550336],
+                {"bubblingMouseEvents": true, "color": "#ae5000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ae5000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_15b47bcac17e94dbbcbd37286798f083 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8ae3330d8b467dd1e1b9ce20ddce8c67 = $(`<div id="html_8ae3330d8b467dd1e1b9ce20ddce8c67" style="width: 100.0%; height: 100.0%;">     <b>Archestratus Books + Foods</b><br>     <b>Sanctuary Score: 0.12</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_15b47bcac17e94dbbcbd37286798f083.setContent(html_8ae3330d8b467dd1e1b9ce20ddce8c67);
+            
+        
+
+        circle_marker_90246b073e1d8c0ef0d959d2bc0d1f20.bindPopup(popup_15b47bcac17e94dbbcbd37286798f083)
+        ;
+
+        
+    
+    
+            var circle_marker_8ba8bb2b09e57d18a386991213841a2d = L.circleMarker(
+                [40.6571804, -74.0071379],
+                {"bubblingMouseEvents": true, "color": "#ae5000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ae5000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_d19466a2398b16264a000c3a87ac6b38 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d0a96dd2c43ff7e47d0eacace245935a = $(`<div id="html_d0a96dd2c43ff7e47d0eacace245935a" style="width: 100.0%; height: 100.0%;">     <b>St. Mark's Comics</b><br>     <b>Sanctuary Score: 0.12</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_d19466a2398b16264a000c3a87ac6b38.setContent(html_d0a96dd2c43ff7e47d0eacace245935a);
+            
+        
+
+        circle_marker_8ba8bb2b09e57d18a386991213841a2d.bindPopup(popup_d19466a2398b16264a000c3a87ac6b38)
+        ;
+
+        
+    
+    
+            var circle_marker_3fcbdbf22a704d45bcae58fdca69f55f = L.circleMarker(
+                [40.6860083, -73.9442888],
+                {"bubblingMouseEvents": true, "color": "#6b9300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6b9300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_6147309eb2f3168fa04e26ac0f74827f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_09f0ede2cee43f652a90011889f886b8 = $(`<div id="html_09f0ede2cee43f652a90011889f886b8" style="width: 100.0%; height: 100.0%;">     <b>Dear Friend Books</b><br>     <b>Sanctuary Score: 0.32</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_6147309eb2f3168fa04e26ac0f74827f.setContent(html_09f0ede2cee43f652a90011889f886b8);
+            
+        
+
+        circle_marker_3fcbdbf22a704d45bcae58fdca69f55f.bindPopup(popup_6147309eb2f3168fa04e26ac0f74827f)
+        ;
+
+        
+    
+    
+            var circle_marker_ebc51968ac165680fbcc455c866e8d05 = L.circleMarker(
+                [40.6812052, -73.9940616],
+                {"bubblingMouseEvents": true, "color": "#43bb00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#43bb00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_f89b34cd8c3ad5fbb7294c6e727fbbd4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_de4773b2e8598b050fa637d4b66672c4 = $(`<div id="html_de4773b2e8598b050fa637d4b66672c4" style="width: 100.0%; height: 100.0%;">     <b>Liz’s  Book Bar</b><br>     <b>Sanctuary Score: 0.44</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_f89b34cd8c3ad5fbb7294c6e727fbbd4.setContent(html_de4773b2e8598b050fa637d4b66672c4);
+            
+        
+
+        circle_marker_ebc51968ac165680fbcc455c866e8d05.bindPopup(popup_f89b34cd8c3ad5fbb7294c6e727fbbd4)
+        ;
+
+        
+    
+    
+            var circle_marker_040ebb7b50bf07e70a4dbc7b4711f20f = L.circleMarker(
+                [40.6395714, -73.9683871],
+                {"bubblingMouseEvents": true, "color": "#43bb00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#43bb00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_372139633cd59c7a7f0664b855e5229f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_678791614bc3fc62b0e4c05992cd1f5b = $(`<div id="html_678791614bc3fc62b0e4c05992cd1f5b" style="width: 100.0%; height: 100.0%;">     <b>Taylor & Co.</b><br>     <b>Sanctuary Score: 0.44</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_372139633cd59c7a7f0664b855e5229f.setContent(html_678791614bc3fc62b0e4c05992cd1f5b);
+            
+        
+
+        circle_marker_040ebb7b50bf07e70a4dbc7b4711f20f.bindPopup(popup_372139633cd59c7a7f0664b855e5229f)
+        ;
+
+        
+    
+    
+            var circle_marker_5555b6c60b6e8a7810ca107d1f7f539b = L.circleMarker(
+                [40.6907682, -73.9830383],
+                {"bubblingMouseEvents": true, "color": "#43bb00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#43bb00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_62019a322cf5171f986d539b6644514a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e96f96e01b45c17a6e968b4c1b4f3cf2 = $(`<div id="html_e96f96e01b45c17a6e968b4c1b4f3cf2" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson</b><br>     <b>Sanctuary Score: 0.44</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_62019a322cf5171f986d539b6644514a.setContent(html_e96f96e01b45c17a6e968b4c1b4f3cf2);
+            
+        
+
+        circle_marker_5555b6c60b6e8a7810ca107d1f7f539b.bindPopup(popup_62019a322cf5171f986d539b6644514a)
+        ;
+
+        
+    
+    
+            var circle_marker_9d778b8285e2a27032aec238668a5b79 = L.circleMarker(
+                [40.7035233, -73.9036072],
+                {"bubblingMouseEvents": true, "color": "#5da100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5da100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_255a974bbd571a479a4abaf206424890 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b7b11171b643a3be5c9fac2bcc0e3560 = $(`<div id="html_b7b11171b643a3be5c9fac2bcc0e3560" style="width: 100.0%; height: 100.0%;">     <b>Topos Bookstore Cafe</b><br>     <b>Sanctuary Score: 0.36</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_255a974bbd571a479a4abaf206424890.setContent(html_b7b11171b643a3be5c9fac2bcc0e3560);
+            
+        
+
+        circle_marker_9d778b8285e2a27032aec238668a5b79.bindPopup(popup_255a974bbd571a479a4abaf206424890)
+        ;
+
+        
+    
+    
+            var circle_marker_bae26805aad7847d4e8fe4d47400dc35 = L.circleMarker(
+                [40.6606255, -73.7684448],
+                {"bubblingMouseEvents": true, "color": "#867800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#867800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_2e4c46d6f9b7944eeb94d533f9e2178d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_905bb664aa08c8c837a28dae0a4533ff = $(`<div id="html_905bb664aa08c8c837a28dae0a4533ff" style="width: 100.0%; height: 100.0%;">     <b>Breaking Barriers Christian Bookstore and Coffee Shop</b><br>     <b>Sanctuary Score: 0.24</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_2e4c46d6f9b7944eeb94d533f9e2178d.setContent(html_905bb664aa08c8c837a28dae0a4533ff);
+            
+        
+
+        circle_marker_bae26805aad7847d4e8fe4d47400dc35.bindPopup(popup_2e4c46d6f9b7944eeb94d533f9e2178d)
+        ;
+
+        
+    
+    
+            var circle_marker_f65a2f6d8d2923f47894a4998690a27f = L.circleMarker(
+                [40.7078868, -73.8308112],
+                {"bubblingMouseEvents": true, "color": "#0df100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#0df100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_4df8a2fd207e259fe5af51e6245988b0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7f6e42f27a58b8ecad05ed3d1f664cb4 = $(`<div id="html_7f6e42f27a58b8ecad05ed3d1f664cb4" style="width: 100.0%; height: 100.0%;">     <b>Kew & Willow Books</b><br>     <b>Sanctuary Score: 0.60</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_4df8a2fd207e259fe5af51e6245988b0.setContent(html_7f6e42f27a58b8ecad05ed3d1f664cb4);
+            
+        
+
+        circle_marker_f65a2f6d8d2923f47894a4998690a27f.bindPopup(popup_4df8a2fd207e259fe5af51e6245988b0)
+        ;
+
+        
+    
+    
+            var circle_marker_8a7fb7f800d522502e6801b1e24feafb = L.circleMarker(
+                [40.7648491, -73.7714785],
+                {"bubblingMouseEvents": true, "color": "#43bb00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#43bb00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_151c36d8782c073c7dbabf48bb650a68 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_465372fc37fcb2c8ffaef9417ebd13d0 = $(`<div id="html_465372fc37fcb2c8ffaef9417ebd13d0" style="width: 100.0%; height: 100.0%;">     <b>Turn the Page Again</b><br>     <b>Sanctuary Score: 0.44</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_151c36d8782c073c7dbabf48bb650a68.setContent(html_465372fc37fcb2c8ffaef9417ebd13d0);
+            
+        
+
+        circle_marker_8a7fb7f800d522502e6801b1e24feafb.bindPopup(popup_151c36d8782c073c7dbabf48bb650a68)
+        ;
+
+        
+    
+    
+            var circle_marker_9eb1ec5710f9aaf5eaa09d240d806e2a = L.circleMarker(
+                [40.7474343, -73.9420028],
+                {"bubblingMouseEvents": true, "color": "#50ae00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#50ae00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_4036f8cdd79233bfd5f1f709ac58d62b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2e1927ff05a17f0d74b77f45e67c5ffd = $(`<div id="html_2e1927ff05a17f0d74b77f45e67c5ffd" style="width: 100.0%; height: 100.0%;">     <b>Book Culture</b><br>     <b>Sanctuary Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_4036f8cdd79233bfd5f1f709ac58d62b.setContent(html_2e1927ff05a17f0d74b77f45e67c5ffd);
+            
+        
+
+        circle_marker_9eb1ec5710f9aaf5eaa09d240d806e2a.bindPopup(popup_4036f8cdd79233bfd5f1f709ac58d62b)
+        ;
+
+        
+    
+    
+            var circle_marker_f5ac6f4f7cb0c5508b1bda50140c155d = L.circleMarker(
+                [40.7056164, -73.9066666],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_c686369406a3787553f5dd34000d8f8e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4e98f14c3cb08c8dbc40b49d094e2bf2 = $(`<div id="html_4e98f14c3cb08c8dbc40b49d094e2bf2" style="width: 100.0%; height: 100.0%;">     <b>Left Field | Choctaw Ridge</b><br>     <b>Sanctuary Score: -0.12</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_c686369406a3787553f5dd34000d8f8e.setContent(html_4e98f14c3cb08c8dbc40b49d094e2bf2);
+            
+        
+
+        circle_marker_f5ac6f4f7cb0c5508b1bda50140c155d.bindPopup(popup_c686369406a3787553f5dd34000d8f8e)
+        ;
+
+        
+    
+    
+            var circle_marker_fd65dcfac4e77c1ad064c7cd7f602ef9 = L.circleMarker(
+                [40.6996293, -73.8965695],
+                {"bubblingMouseEvents": true, "color": "#d62800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_07cbf77f2e9dea00179ba5dd20f487e9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_54e202c8f7b2d03400bfcfb3dd0b055b = $(`<div id="html_54e202c8f7b2d03400bfcfb3dd0b055b" style="width: 100.0%; height: 100.0%;">     <b>The Fix-It Shop</b><br>     <b>Sanctuary Score: 0.00</b><br>     Reviews: 1<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_07cbf77f2e9dea00179ba5dd20f487e9.setContent(html_54e202c8f7b2d03400bfcfb3dd0b055b);
+            
+        
+
+        circle_marker_fd65dcfac4e77c1ad064c7cd7f602ef9.bindPopup(popup_07cbf77f2e9dea00179ba5dd20f487e9)
+        ;
+
+        
+    
+    
+            var circle_marker_5cb51a0296c971e9b13ab5097d331789 = L.circleMarker(
+                [40.7611519, -73.8299939],
+                {"bubblingMouseEvents": true, "color": "#936b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#936b00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_db6fd5d20dd976f50d299c07427d4cb6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_130d4efd5f0bca2e2161dc67a674ac75 = $(`<div id="html_130d4efd5f0bca2e2161dc67a674ac75" style="width: 100.0%; height: 100.0%;">     <b>世界書局</b><br>     <b>Sanctuary Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_db6fd5d20dd976f50d299c07427d4cb6.setContent(html_130d4efd5f0bca2e2161dc67a674ac75);
+            
+        
+
+        circle_marker_5cb51a0296c971e9b13ab5097d331789.bindPopup(popup_db6fd5d20dd976f50d299c07427d4cb6)
+        ;
+
+        
+    
+    
+            var circle_marker_ea1620031288ac96ba085fd5321d5183 = L.circleMarker(
+                [40.7736729, -73.8689688],
+                {"bubblingMouseEvents": true, "color": "#d62800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_51dcf422e57f2c3cb470d5b1fd9449a6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_eba42fc41fd0e5a032d7ae6ce5d7027c = $(`<div id="html_eba42fc41fd0e5a032d7ae6ce5d7027c" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson</b><br>     <b>Sanctuary Score: 0.00</b><br>     Reviews: 1<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_51dcf422e57f2c3cb470d5b1fd9449a6.setContent(html_eba42fc41fd0e5a032d7ae6ce5d7027c);
+            
+        
+
+        circle_marker_ea1620031288ac96ba085fd5321d5183.bindPopup(popup_51dcf422e57f2c3cb470d5b1fd9449a6)
+        ;
+
+        
+    
+    
+            var circle_marker_abc8d18706f610a88cfa42635fcd0de3 = L.circleMarker(
+                [40.6393868, -73.7814608],
+                {"bubblingMouseEvents": true, "color": "#bb4300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bb4300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_98258b18e2c7c22793de2385d94a2da5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6b34b49badafe55170b47a5508373158 = $(`<div id="html_6b34b49badafe55170b47a5508373158" style="width: 100.0%; height: 100.0%;">     <b>The Stacks</b><br>     <b>Sanctuary Score: 0.08</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_98258b18e2c7c22793de2385d94a2da5.setContent(html_6b34b49badafe55170b47a5508373158);
+            
+        
+
+        circle_marker_abc8d18706f610a88cfa42635fcd0de3.bindPopup(popup_98258b18e2c7c22793de2385d94a2da5)
+        ;
+
+        
+    
+    
+            var circle_marker_919e3d3e0c2ca34527fdc62f94041009 = L.circleMarker(
+                [40.7563904, -73.9308545],
+                {"bubblingMouseEvents": true, "color": "#788600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#788600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_45fbd34e0efc2dbd44d2c44ca6ba540b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9193e0263dec2be6f13a9745220f012d = $(`<div id="html_9193e0263dec2be6f13a9745220f012d" style="width: 100.0%; height: 100.0%;">     <b>Astoria Bookshop</b><br>     <b>Sanctuary Score: 0.28</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_45fbd34e0efc2dbd44d2c44ca6ba540b.setContent(html_9193e0263dec2be6f13a9745220f012d);
+            
+        
+
+        circle_marker_919e3d3e0c2ca34527fdc62f94041009.bindPopup(popup_45fbd34e0efc2dbd44d2c44ca6ba540b)
+        ;
+
+        
+    
+    
+            var circle_marker_dbca097b30ab5e61fb0564485e20532e = L.circleMarker(
+                [40.7003917, -73.8989477],
+                {"bubblingMouseEvents": true, "color": "#788600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#788600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_cb050a8b590337fddf2514d9df2ac31f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_16e4d4e397502dfdbbc8893c4db3b10f = $(`<div id="html_16e4d4e397502dfdbbc8893c4db3b10f" style="width: 100.0%; height: 100.0%;">     <b>Topos Too</b><br>     <b>Sanctuary Score: 0.28</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_cb050a8b590337fddf2514d9df2ac31f.setContent(html_16e4d4e397502dfdbbc8893c4db3b10f);
+            
+        
+
+        circle_marker_dbca097b30ab5e61fb0564485e20532e.bindPopup(popup_cb050a8b590337fddf2514d9df2ac31f)
+        ;
+
+        
+    
+    
+            var circle_marker_bd501815bd840fe9246330a925a2f24b = L.circleMarker(
+                [40.7748442, -73.9119163],
+                {"bubblingMouseEvents": true, "color": "#a15d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a15d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_262e1d7bc1d73db042ca51f9d70cc6b2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_825935f72aa0a5c36b521db7fdc45cb0 = $(`<div id="html_825935f72aa0a5c36b521db7fdc45cb0" style="width: 100.0%; height: 100.0%;">     <b>Silver Age Comics</b><br>     <b>Sanctuary Score: 0.16</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_262e1d7bc1d73db042ca51f9d70cc6b2.setContent(html_825935f72aa0a5c36b521db7fdc45cb0);
+            
+        
+
+        circle_marker_bd501815bd840fe9246330a925a2f24b.bindPopup(popup_262e1d7bc1d73db042ca51f9d70cc6b2)
+        ;
+
+        
+    
+    
+            var circle_marker_7f1860111103e8e74ba3c71aaad964ee = L.circleMarker(
+                [40.6424463, -73.7914463],
+                {"bubblingMouseEvents": true, "color": "#d62800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_05edae9e073c48f10808d0130e72cd3c);
+        
+    
+        var popup_17f5e3b8ec8cbc652c5dded167d0de9c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_711bbe3027f45dc6f98f8659e28ccf78 = $(`<div id="html_711bbe3027f45dc6f98f8659e28ccf78" style="width: 100.0%; height: 100.0%;">     <b>Hudson news</b><br>     <b>Sanctuary Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Quiet refuge for cognitive separation</small>     </div>`)[0];
+                popup_17f5e3b8ec8cbc652c5dded167d0de9c.setContent(html_711bbe3027f45dc6f98f8659e28ccf78);
+            
+        
+
+        circle_marker_7f1860111103e8e74ba3c71aaad964ee.bindPopup(popup_17f5e3b8ec8cbc652c5dded167d0de9c)
+        ;
+
+        
+    
+</script>
+</html>

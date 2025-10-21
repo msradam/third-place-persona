@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b9e77530439136227c1226080533a07d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; 
+            top: 10px; right: 10px; width: 220px; 
+            background-color: white; border:2px solid grey; z-index:9999; 
+            font-size:14px; padding: 10px">
+<p style="margin: 0 0 5px 0;"><b>Local Living Room</b></p>
+<p style="margin: 0 0 10px 0; font-size:11px; line-height: 1.3;">Intimate space for neighborhood regulars</p>
+<p style="margin: 3px 0;"><span style="color:#FF0000">●</span> Low</p>
+<p style="margin: 3px 0;"><span style="color:#808000">●</span> Medium</p>
+<p style="margin: 3px 0;"><span style="color:#00FF00">●</span> High</p>
+</div>
+    
+            <div class="folium-map" id="map_b9e77530439136227c1226080533a07d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b9e77530439136227c1226080533a07d = L.map(
+                "map_b9e77530439136227c1226080533a07d",
+                {
+                    center: [40.69033744032258, -73.94470285322579],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_66ff244e0b6d725df04cceeb8776831a = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_66ff244e0b6d725df04cceeb8776831a.addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+            var circle_marker_8d50834939da24dd7e52e03091d14ab6 = L.circleMarker(
+                [40.6857118, -73.9821364],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_dea466b3107dd0a1bc2eab5c8e44115c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0f3cf7864b2fa8a599c4ac20aa41c4d6 = $(`<div id="html_0f3cf7864b2fa8a599c4ac20aa41c4d6" style="width: 100.0%; height: 100.0%;">     <b>Dar-Us-Salam Bookstore</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_dea466b3107dd0a1bc2eab5c8e44115c.setContent(html_0f3cf7864b2fa8a599c4ac20aa41c4d6);
+            
+        
+
+        circle_marker_8d50834939da24dd7e52e03091d14ab6.bindPopup(popup_dea466b3107dd0a1bc2eab5c8e44115c)
+        ;
+
+        
+    
+    
+            var circle_marker_77035e0996d3f6c81179b323f3c5454e = L.circleMarker(
+                [40.7290724, -73.9573175],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_5c6cd45f5335cede1034a29383e01612 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1af633206a4a69b2d7d7c8084c4158ee = $(`<div id="html_1af633206a4a69b2d7d7c8084c4158ee" style="width: 100.0%; height: 100.0%;">     <b>Word Bookstore</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_5c6cd45f5335cede1034a29383e01612.setContent(html_1af633206a4a69b2d7d7c8084c4158ee);
+            
+        
+
+        circle_marker_77035e0996d3f6c81179b323f3c5454e.bindPopup(popup_5c6cd45f5335cede1034a29383e01612)
+        ;
+
+        
+    
+    
+            var circle_marker_f701ff90ecc03881e3d805e473fa4de8 = L.circleMarker(
+                [40.6234583, -73.9647027],
+                {"bubblingMouseEvents": true, "color": "#1ce200", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1ce200", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_6a0202c27ce4b4056d1246b4c2b3cedc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7bbb542e28ef1b63d2019e81b9d2f607 = $(`<div id="html_7bbb542e28ef1b63d2019e81b9d2f607" style="width: 100.0%; height: 100.0%;">     <b>Eichler's Religious Articles</b><br>     <b>Local Living Room Score: 0.53</b><br>     Reviews: 10<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_6a0202c27ce4b4056d1246b4c2b3cedc.setContent(html_7bbb542e28ef1b63d2019e81b9d2f607);
+            
+        
+
+        circle_marker_f701ff90ecc03881e3d805e473fa4de8.bindPopup(popup_6a0202c27ce4b4056d1246b4c2b3cedc)
+        ;
+
+        
+    
+    
+            var circle_marker_eb7167ba16a0302ef742727573fe8586 = L.circleMarker(
+                [40.646059, -73.9719217],
+                {"bubblingMouseEvents": true, "color": "#718d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#718d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_f48a4fad17da936856e07ab17e26f74e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d9e72445dbc0ea1e277d6b880bdd8059 = $(`<div id="html_d9e72445dbc0ea1e277d6b880bdd8059" style="width: 100.0%; height: 100.0%;">     <b>Lofty Pigeon Books</b><br>     <b>Local Living Room Score: 0.33</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_f48a4fad17da936856e07ab17e26f74e.setContent(html_d9e72445dbc0ea1e277d6b880bdd8059);
+            
+        
+
+        circle_marker_eb7167ba16a0302ef742727573fe8586.bindPopup(popup_f48a4fad17da936856e07ab17e26f74e)
+        ;
+
+        
+    
+    
+            var circle_marker_0b77388a2558e41b41e9d64f35c683d0 = L.circleMarker(
+                [40.6588083, -73.9785723],
+                {"bubblingMouseEvents": true, "color": "#718d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#718d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_e22bff4598a867c63442842509d5c955 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0cc971fdb9b48e5ed9fb1399a4454cf7 = $(`<div id="html_0cc971fdb9b48e5ed9fb1399a4454cf7" style="width: 100.0%; height: 100.0%;">     <b>Terrace Books</b><br>     <b>Local Living Room Score: 0.33</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_e22bff4598a867c63442842509d5c955.setContent(html_0cc971fdb9b48e5ed9fb1399a4454cf7);
+            
+        
+
+        circle_marker_0b77388a2558e41b41e9d64f35c683d0.bindPopup(popup_e22bff4598a867c63442842509d5c955)
+        ;
+
+        
+    
+    
+            var circle_marker_f1010b8ae71d7c33110133390b5111e5 = L.circleMarker(
+                [40.6688713, -73.951002],
+                {"bubblingMouseEvents": true, "color": "#a95500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a95500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_73b04fccf88478de280400d89ca3d7bb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3eaad35d4f06b31d95d14794208f846a = $(`<div id="html_3eaad35d4f06b31d95d14794208f846a" style="width: 100.0%; height: 100.0%;">     <b>Anyone Comics</b><br>     <b>Local Living Room Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_73b04fccf88478de280400d89ca3d7bb.setContent(html_3eaad35d4f06b31d95d14794208f846a);
+            
+        
+
+        circle_marker_f1010b8ae71d7c33110133390b5111e5.bindPopup(popup_73b04fccf88478de280400d89ca3d7bb)
+        ;
+
+        
+    
+    
+            var circle_marker_978a6746b0424e9de6eb300f5fedd85d = L.circleMarker(
+                [40.6862362, -73.9746284],
+                {"bubblingMouseEvents": true, "color": "#aa5500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#aa5500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_88e5333e28cd7cadbed9aac31c91b8d5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c1ec4de883d9569c2cd0b82c66a9347d = $(`<div id="html_c1ec4de883d9569c2cd0b82c66a9347d" style="width: 100.0%; height: 100.0%;">     <b>Greenlight Bookstore</b><br>     <b>Local Living Room Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_88e5333e28cd7cadbed9aac31c91b8d5.setContent(html_c1ec4de883d9569c2cd0b82c66a9347d);
+            
+        
+
+        circle_marker_978a6746b0424e9de6eb300f5fedd85d.bindPopup(popup_88e5333e28cd7cadbed9aac31c91b8d5)
+        ;
+
+        
+    
+    
+            var circle_marker_02bbd4b4d9df6e90bd6b7a2fa7f8b61f = L.circleMarker(
+                [40.6856374, -74.0051542],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_9a48ea50ef9ad112fd4a434c3d12ac64 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_87b69aa913fea572cdd6a9f8a750cc63 = $(`<div id="html_87b69aa913fea572cdd6a9f8a750cc63" style="width: 100.0%; height: 100.0%;">     <b>Small Editions</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 1<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_9a48ea50ef9ad112fd4a434c3d12ac64.setContent(html_87b69aa913fea572cdd6a9f8a750cc63);
+            
+        
+
+        circle_marker_02bbd4b4d9df6e90bd6b7a2fa7f8b61f.bindPopup(popup_9a48ea50ef9ad112fd4a434c3d12ac64)
+        ;
+
+        
+    
+    
+            var circle_marker_f22bed08317a5df1cfafb7d1c1db8ff8 = L.circleMarker(
+                [40.7029769, -73.9887861],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_9539ed4e1baaa41e315d573ef1f6084c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_03cc3b1749c700ea39263feea87bfd25 = $(`<div id="html_03cc3b1749c700ea39263feea87bfd25" style="width: 100.0%; height: 100.0%;">     <b>PowerHouse Arena</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_9539ed4e1baaa41e315d573ef1f6084c.setContent(html_03cc3b1749c700ea39263feea87bfd25);
+            
+        
+
+        circle_marker_f22bed08317a5df1cfafb7d1c1db8ff8.bindPopup(popup_9539ed4e1baaa41e315d573ef1f6084c)
+        ;
+
+        
+    
+    
+            var circle_marker_dd94d5b1074361d8ba1b9d702b3794b5 = L.circleMarker(
+                [40.6091025, -73.9618417],
+                {"bubblingMouseEvents": true, "color": "#a95500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a95500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_c1d058c142a39ac2539ec24a0a130aaa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c14dedc17b694c9cb87872523860fce5 = $(`<div id="html_c14dedc17b694c9cb87872523860fce5" style="width: 100.0%; height: 100.0%;">     <b>Mekor Judaica</b><br>     <b>Local Living Room Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_c1d058c142a39ac2539ec24a0a130aaa.setContent(html_c14dedc17b694c9cb87872523860fce5);
+            
+        
+
+        circle_marker_dd94d5b1074361d8ba1b9d702b3794b5.bindPopup(popup_c1d058c142a39ac2539ec24a0a130aaa)
+        ;
+
+        
+    
+    
+            var circle_marker_161ffa004188775c64854699bc257119 = L.circleMarker(
+                [40.634475, -73.9930754],
+                {"bubblingMouseEvents": true, "color": "#1ce200", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1ce200", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_75864079f849e66c7255a35c40ce9a2f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0bfca8994e6b80b18bebcdb46f86a145 = $(`<div id="html_0bfca8994e6b80b18bebcdb46f86a145" style="width: 100.0%; height: 100.0%;">     <b>Eichler's</b><br>     <b>Local Living Room Score: 0.53</b><br>     Reviews: 10<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_75864079f849e66c7255a35c40ce9a2f.setContent(html_0bfca8994e6b80b18bebcdb46f86a145);
+            
+        
+
+        circle_marker_161ffa004188775c64854699bc257119.bindPopup(popup_75864079f849e66c7255a35c40ce9a2f)
+        ;
+
+        
+    
+    
+            var circle_marker_3b95d3225668e8e5606ff58c4254f894 = L.circleMarker(
+                [40.6187465, -73.9643925],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_ed605940bde0f996ddc535aa280c7e56 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_05e8f01fac9730fc40578fab0f0d62e5 = $(`<div id="html_05e8f01fac9730fc40578fab0f0d62e5" style="width: 100.0%; height: 100.0%;">     <b>Z Berman Books - Flatbush</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_ed605940bde0f996ddc535aa280c7e56.setContent(html_05e8f01fac9730fc40578fab0f0d62e5);
+            
+        
+
+        circle_marker_3b95d3225668e8e5606ff58c4254f894.bindPopup(popup_ed605940bde0f996ddc535aa280c7e56)
+        ;
+
+        
+    
+    
+            var circle_marker_7aa3aa7655fad2ef84e4beae7270a6a8 = L.circleMarker(
+                [40.6727022, -73.9765278],
+                {"bubblingMouseEvents": true, "color": "#54aa00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#54aa00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_33e001ba2c1a94dd918500b84706b147 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1b399c68285ab625476748af4aca82fb = $(`<div id="html_1b399c68285ab625476748af4aca82fb" style="width: 100.0%; height: 100.0%;">     <b>Community Bookstore</b><br>     <b>Local Living Room Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_33e001ba2c1a94dd918500b84706b147.setContent(html_1b399c68285ab625476748af4aca82fb);
+            
+        
+
+        circle_marker_7aa3aa7655fad2ef84e4beae7270a6a8.bindPopup(popup_33e001ba2c1a94dd918500b84706b147)
+        ;
+
+        
+    
+    
+            var circle_marker_22d2be3115ac8824d4fca7aca471c218 = L.circleMarker(
+                [40.6760326, -73.980893],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_c50f03a0a299599e14e3e1c8ab46f82f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_38c911988a66bf21de3fdbf272383bb6 = $(`<div id="html_38c911988a66bf21de3fdbf272383bb6" style="width: 100.0%; height: 100.0%;">     <b>The Ripped Bodice</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_c50f03a0a299599e14e3e1c8ab46f82f.setContent(html_38c911988a66bf21de3fdbf272383bb6);
+            
+        
+
+        circle_marker_22d2be3115ac8824d4fca7aca471c218.bindPopup(popup_c50f03a0a299599e14e3e1c8ab46f82f)
+        ;
+
+        
+    
+    
+            var circle_marker_f5ea94a46f35ed2dc03e3e156ecef721 = L.circleMarker(
+                [40.6840334, -73.9921482],
+                {"bubblingMouseEvents": true, "color": "#a95500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a95500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_945ce79a87e0b0842f2bb6f8d20a0f7e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4a7d109ed4945fb2087539061e5b82f7 = $(`<div id="html_4a7d109ed4945fb2087539061e5b82f7" style="width: 100.0%; height: 100.0%;">     <b>Books Are Magic</b><br>     <b>Local Living Room Score: 0.20</b><br>     Reviews: 10<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_945ce79a87e0b0842f2bb6f8d20a0f7e.setContent(html_4a7d109ed4945fb2087539061e5b82f7);
+            
+        
+
+        circle_marker_f5ea94a46f35ed2dc03e3e156ecef721.bindPopup(popup_945ce79a87e0b0842f2bb6f8d20a0f7e)
+        ;
+
+        
+    
+    
+            var circle_marker_b0af39be476feb4a9b40e7ba25b20286 = L.circleMarker(
+                [40.7165567, -73.9592585],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_690f9bc77da21d9f9393c6cf5ae5b158 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_54836b1aa2d0701168c064b7b0802104 = $(`<div id="html_54836b1aa2d0701168c064b7b0802104" style="width: 100.0%; height: 100.0%;">     <b>Spoonbill & Sugartown Booksellers</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_690f9bc77da21d9f9393c6cf5ae5b158.setContent(html_54836b1aa2d0701168c064b7b0802104);
+            
+        
+
+        circle_marker_b0af39be476feb4a9b40e7ba25b20286.bindPopup(popup_690f9bc77da21d9f9393c6cf5ae5b158)
+        ;
+
+        
+    
+    
+            var circle_marker_1392b53203aede2bf9dc3bae238c8116 = L.circleMarker(
+                [40.6782369, -73.9759039],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_f094562faa026ad410fe254e142e8ca7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_266de9cf4b1f50133f05d1c2d684c197 = $(`<div id="html_266de9cf4b1f50133f05d1c2d684c197" style="width: 100.0%; height: 100.0%;">     <b>Troubled Sleep</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_f094562faa026ad410fe254e142e8ca7.setContent(html_266de9cf4b1f50133f05d1c2d684c197);
+            
+        
+
+        circle_marker_1392b53203aede2bf9dc3bae238c8116.bindPopup(popup_f094562faa026ad410fe254e142e8ca7)
+        ;
+
+        
+    
+    
+            var circle_marker_9f470c0f4604c042145cff4af06994e4 = L.circleMarker(
+                [40.6743416, -73.9525653],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_09dfcb77821b19130c03db8231215b46 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_00902be0e1328c6845d2c5a0e987427d = $(`<div id="html_00902be0e1328c6845d2c5a0e987427d" style="width: 100.0%; height: 100.0%;">     <b>Cafe con Libros</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_09dfcb77821b19130c03db8231215b46.setContent(html_00902be0e1328c6845d2c5a0e987427d);
+            
+        
+
+        circle_marker_9f470c0f4604c042145cff4af06994e4.bindPopup(popup_09dfcb77821b19130c03db8231215b46)
+        ;
+
+        
+    
+    
+            var circle_marker_1235eb5d0c298b153042b97069db3e71 = L.circleMarker(
+                [40.6725245, -73.9766772],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_8991c13ee698051cfd06e96a756df4f8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c6650a6021410e50930358e9b2b6a0f0 = $(`<div id="html_c6650a6021410e50930358e9b2b6a0f0" style="width: 100.0%; height: 100.0%;">     <b>Slope Comics & Collectibles</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_8991c13ee698051cfd06e96a756df4f8.setContent(html_c6650a6021410e50930358e9b2b6a0f0);
+            
+        
+
+        circle_marker_1235eb5d0c298b153042b97069db3e71.bindPopup(popup_8991c13ee698051cfd06e96a756df4f8)
+        ;
+
+        
+    
+    
+            var circle_marker_091c4e347dde4329699c71c5fb48e001 = L.circleMarker(
+                [40.6965158, -73.9303925],
+                {"bubblingMouseEvents": true, "color": "#e21c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e21c00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_4edb5166bd8b8182b25457e1aa11f856 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5194d863a7b4c55592e70b3ba1e2a901 = $(`<div id="html_5194d863a7b4c55592e70b3ba1e2a901" style="width: 100.0%; height: 100.0%;">     <b>All Eyes on Egipt</b><br>     <b>Local Living Room Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_4edb5166bd8b8182b25457e1aa11f856.setContent(html_5194d863a7b4c55592e70b3ba1e2a901);
+            
+        
+
+        circle_marker_091c4e347dde4329699c71c5fb48e001.bindPopup(popup_4edb5166bd8b8182b25457e1aa11f856)
+        ;
+
+        
+    
+    
+            var circle_marker_04d327066ee70b139166d6c15b843f23 = L.circleMarker(
+                [40.7045125, -73.9296572],
+                {"bubblingMouseEvents": true, "color": "#e21c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e21c00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_548e967783b422c98506c43a08d89a3c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3d2850ed031853406162edb14fb0d5a4 = $(`<div id="html_3d2850ed031853406162edb14fb0d5a4" style="width: 100.0%; height: 100.0%;">     <b>Human Relations</b><br>     <b>Local Living Room Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_548e967783b422c98506c43a08d89a3c.setContent(html_3d2850ed031853406162edb14fb0d5a4);
+            
+        
+
+        circle_marker_04d327066ee70b139166d6c15b843f23.bindPopup(popup_548e967783b422c98506c43a08d89a3c)
+        ;
+
+        
+    
+    
+            var circle_marker_cfa2ff998f41a11d5cf9fa130e7f4f07 = L.circleMarker(
+                [40.6694439, -73.9858833],
+                {"bubblingMouseEvents": true, "color": "#8d7100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8d7100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_c7cef7ab82018f5f53d2b0b7b39d3ea1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8fece57429bf3f618d872afd738fd67c = $(`<div id="html_8fece57429bf3f618d872afd738fd67c" style="width: 100.0%; height: 100.0%;">     <b>Galaxy Comics</b><br>     <b>Local Living Room Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_c7cef7ab82018f5f53d2b0b7b39d3ea1.setContent(html_8fece57429bf3f618d872afd738fd67c);
+            
+        
+
+        circle_marker_cfa2ff998f41a11d5cf9fa130e7f4f07.bindPopup(popup_c7cef7ab82018f5f53d2b0b7b39d3ea1)
+        ;
+
+        
+    
+    
+            var circle_marker_c1f0d2436375994b71407798151b316a = L.circleMarker(
+                [40.664193, -73.9802996],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_5d87f738d88f613c902f996524457269 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c9704b3255130574040305507701c13b = $(`<div id="html_c9704b3255130574040305507701c13b" style="width: 100.0%; height: 100.0%;">     <b>Powerhouse on 8th</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_5d87f738d88f613c902f996524457269.setContent(html_c9704b3255130574040305507701c13b);
+            
+        
+
+        circle_marker_c1f0d2436375994b71407798151b316a.bindPopup(popup_5d87f738d88f613c902f996524457269)
+        ;
+
+        
+    
+    
+            var circle_marker_3f2874baa4978781ed0035cba8a4409c = L.circleMarker(
+                [40.6987537, -73.9143231],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_d14de9b9a19c6d4ff1d660a7237348c0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7101cc47692e1a14f65444f90a8df91d = $(`<div id="html_7101cc47692e1a14f65444f90a8df91d" style="width: 100.0%; height: 100.0%;">     <b>Mil Mundos Books</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_d14de9b9a19c6d4ff1d660a7237348c0.setContent(html_7101cc47692e1a14f65444f90a8df91d);
+            
+        
+
+        circle_marker_3f2874baa4978781ed0035cba8a4409c.bindPopup(popup_d14de9b9a19c6d4ff1d660a7237348c0)
+        ;
+
+        
+    
+    
+            var circle_marker_eedd43766ee1998db530dda38142a3c1 = L.circleMarker(
+                [40.6443705, -74.0249261],
+                {"bubblingMouseEvents": true, "color": "#718d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#718d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_391151432aedd731391f1b7034f76693 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e5693222975721d39de21d42bd714194 = $(`<div id="html_e5693222975721d39de21d42bd714194" style="width: 100.0%; height: 100.0%;">     <b>Booklyn</b><br>     <b>Local Living Room Score: 0.33</b><br>     Reviews: 1<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_391151432aedd731391f1b7034f76693.setContent(html_e5693222975721d39de21d42bd714194);
+            
+        
+
+        circle_marker_eedd43766ee1998db530dda38142a3c1.bindPopup(popup_391151432aedd731391f1b7034f76693)
+        ;
+
+        
+    
+    
+            var circle_marker_6b22907ef55906bc6d2744a7983c2535 = L.circleMarker(
+                [40.6874413, -74.0013724],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_ea22e70e3b7a8581360018cf8e11cc3b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b9cd016423e8bbd341a4a44e5a8a6c32 = $(`<div id="html_b9cd016423e8bbd341a4a44e5a8a6c32" style="width: 100.0%; height: 100.0%;">     <b>Freebird Books</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_ea22e70e3b7a8581360018cf8e11cc3b.setContent(html_b9cd016423e8bbd341a4a44e5a8a6c32);
+            
+        
+
+        circle_marker_6b22907ef55906bc6d2744a7983c2535.bindPopup(popup_ea22e70e3b7a8581360018cf8e11cc3b)
+        ;
+
+        
+    
+    
+            var circle_marker_bde1e40fe2b49f05362b5f5b6d665832 = L.circleMarker(
+                [40.6897873, -73.9933407],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_96b70730dda8443d7563c8c7aefd5d4c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_41f82e18850ab2ff3e51208499493cac = $(`<div id="html_41f82e18850ab2ff3e51208499493cac" style="width: 100.0%; height: 100.0%;">     <b>Barnes & Noble</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_96b70730dda8443d7563c8c7aefd5d4c.setContent(html_41f82e18850ab2ff3e51208499493cac);
+            
+        
+
+        circle_marker_bde1e40fe2b49f05362b5f5b6d665832.bindPopup(popup_96b70730dda8443d7563c8c7aefd5d4c)
+        ;
+
+        
+    
+    
+            var circle_marker_fed625aa28b9a5beb4d6b9e89e48e634 = L.circleMarker(
+                [40.6985976, -73.9377873],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_c2d01ae9f58e79a69cd4421826875e06 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5587240cd48408582dd08340f2509ad2 = $(`<div id="html_5587240cd48408582dd08340f2509ad2" style="width: 100.0%; height: 100.0%;">     <b>Better Read Than Dead</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 2<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_c2d01ae9f58e79a69cd4421826875e06.setContent(html_5587240cd48408582dd08340f2509ad2);
+            
+        
+
+        circle_marker_fed625aa28b9a5beb4d6b9e89e48e634.bindPopup(popup_c2d01ae9f58e79a69cd4421826875e06)
+        ;
+
+        
+    
+    
+            var circle_marker_4d0288de7196a64ab1e0b08af4265db1 = L.circleMarker(
+                [40.6869367, -73.9784927],
+                {"bubblingMouseEvents": true, "color": "#e21c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e21c00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_3986584dadaac08a7472fe159938640b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d5b7eeadb4606d97bf68af2188dd46a9 = $(`<div id="html_d5b7eeadb4606d97bf68af2188dd46a9" style="width: 100.0%; height: 100.0%;">     <b>Center for Fiction Bookstore</b><br>     <b>Local Living Room Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_3986584dadaac08a7472fe159938640b.setContent(html_d5b7eeadb4606d97bf68af2188dd46a9);
+            
+        
+
+        circle_marker_4d0288de7196a64ab1e0b08af4265db1.bindPopup(popup_3986584dadaac08a7472fe159938640b)
+        ;
+
+        
+    
+    
+            var circle_marker_8070a67983c41b21baeea0d569cb8cfb = L.circleMarker(
+                [40.7005192, -73.9239183],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_6a18e0671c815969c69e3faf4c392e6d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6c09480c70b34f37ff5f6c494dc828d1 = $(`<div id="html_6c09480c70b34f37ff5f6c494dc828d1" style="width: 100.0%; height: 100.0%;">     <b>Molasses Books</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_6a18e0671c815969c69e3faf4c392e6d.setContent(html_6c09480c70b34f37ff5f6c494dc828d1);
+            
+        
+
+        circle_marker_8070a67983c41b21baeea0d569cb8cfb.bindPopup(popup_6a18e0671c815969c69e3faf4c392e6d)
+        ;
+
+        
+    
+    
+            var circle_marker_bb5b444958aa0977625eb49f887fb684 = L.circleMarker(
+                [40.7139371, -73.9509125],
+                {"bubblingMouseEvents": true, "color": "#aa5500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#aa5500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_c3ae23f1fb67cab06cb1701e98f026a5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a8bb9e15e7e26ed3d7cee9c6c6875500 = $(`<div id="html_a8bb9e15e7e26ed3d7cee9c6c6875500" style="width: 100.0%; height: 100.0%;">     <b>Quimby's Bookstore</b><br>     <b>Local Living Room Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_c3ae23f1fb67cab06cb1701e98f026a5.setContent(html_a8bb9e15e7e26ed3d7cee9c6c6875500);
+            
+        
+
+        circle_marker_bb5b444958aa0977625eb49f887fb684.bindPopup(popup_c3ae23f1fb67cab06cb1701e98f026a5)
+        ;
+
+        
+    
+    
+            var circle_marker_54b18f524db7053b01759ead34e9d428 = L.circleMarker(
+                [40.7297831, -73.9539506],
+                {"bubblingMouseEvents": true, "color": "#e21c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e21c00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_13add9cb0e2925461b68d4a04eb3ae08 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f7bda976b56df0795acf936e521edfea = $(`<div id="html_f7bda976b56df0795acf936e521edfea" style="width: 100.0%; height: 100.0%;">     <b>Polonia Ksiegarnia</b><br>     <b>Local Living Room Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_13add9cb0e2925461b68d4a04eb3ae08.setContent(html_f7bda976b56df0795acf936e521edfea);
+            
+        
+
+        circle_marker_54b18f524db7053b01759ead34e9d428.bindPopup(popup_13add9cb0e2925461b68d4a04eb3ae08)
+        ;
+
+        
+    
+    
+            var circle_marker_db91183158f9d3475394e96af826071f = L.circleMarker(
+                [40.734037, -73.9506228],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_2e71fe50430c54e42f6aad6be09b8e94 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_00b1fbd472946e7daea852ae11d9a179 = $(`<div id="html_00b1fbd472946e7daea852ae11d9a179" style="width: 100.0%; height: 100.0%;">     <b>Kingsland Print Studio</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_2e71fe50430c54e42f6aad6be09b8e94.setContent(html_00b1fbd472946e7daea852ae11d9a179);
+            
+        
+
+        circle_marker_db91183158f9d3475394e96af826071f.bindPopup(popup_2e71fe50430c54e42f6aad6be09b8e94)
+        ;
+
+        
+    
+    
+            var circle_marker_e992ffbfd6a8a7625513ff091fe7060a = L.circleMarker(
+                [40.7246623, -73.9477576],
+                {"bubblingMouseEvents": true, "color": "#8d7100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8d7100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_ccee6e7d7a1edda47433bab8ecca3f9d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_57714429aae4290402668898fb6a829b = $(`<div id="html_57714429aae4290402668898fb6a829b" style="width: 100.0%; height: 100.0%;">     <b>leaves</b><br>     <b>Local Living Room Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_ccee6e7d7a1edda47433bab8ecca3f9d.setContent(html_57714429aae4290402668898fb6a829b);
+            
+        
+
+        circle_marker_e992ffbfd6a8a7625513ff091fe7060a.bindPopup(popup_ccee6e7d7a1edda47433bab8ecca3f9d)
+        ;
+
+        
+    
+    
+            var circle_marker_25dd3c931a00c431c43290b2a4c743aa = L.circleMarker(
+                [40.6788841, -73.968212],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_4f9acd59f0302be426218e785d6767ec = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6fb290ed3060e455e1973be3c92519a9 = $(`<div id="html_6fb290ed3060e455e1973be3c92519a9" style="width: 100.0%; height: 100.0%;">     <b>Unnameable Books</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_4f9acd59f0302be426218e785d6767ec.setContent(html_6fb290ed3060e455e1973be3c92519a9);
+            
+        
+
+        circle_marker_25dd3c931a00c431c43290b2a4c743aa.bindPopup(popup_4f9acd59f0302be426218e785d6767ec)
+        ;
+
+        
+    
+    
+            var circle_marker_e3fb084a96d78852db1425fc3c415255 = L.circleMarker(
+                [40.6865776, -73.9548774],
+                {"bubblingMouseEvents": true, "color": "#e21c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e21c00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_5c86c1364f87f342be99ff70f58863aa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ef254beb354419387e361242af17f9a4 = $(`<div id="html_ef254beb354419387e361242af17f9a4" style="width: 100.0%; height: 100.0%;">     <b>Playground Annex</b><br>     <b>Local Living Room Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_5c86c1364f87f342be99ff70f58863aa.setContent(html_ef254beb354419387e361242af17f9a4);
+            
+        
+
+        circle_marker_e3fb084a96d78852db1425fc3c415255.bindPopup(popup_5c86c1364f87f342be99ff70f58863aa)
+        ;
+
+        
+    
+    
+            var circle_marker_ebb46fd6b8a4b8a20e4b06a582ae3b90 = L.circleMarker(
+                [40.6335592, -74.0207934],
+                {"bubblingMouseEvents": true, "color": "#718d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#718d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_ac98e0869d9c86bfb4bc5aa796e648c5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cf4d841228ca09d40b2f584b8000bc70 = $(`<div id="html_cf4d841228ca09d40b2f584b8000bc70" style="width: 100.0%; height: 100.0%;">     <b>Galaxy Comics</b><br>     <b>Local Living Room Score: 0.33</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_ac98e0869d9c86bfb4bc5aa796e648c5.setContent(html_cf4d841228ca09d40b2f584b8000bc70);
+            
+        
+
+        circle_marker_ebb46fd6b8a4b8a20e4b06a582ae3b90.bindPopup(popup_ac98e0869d9c86bfb4bc5aa796e648c5)
+        ;
+
+        
+    
+    
+            var circle_marker_e3a40bfc0b39fbdb6eb2161fc30b2750 = L.circleMarker(
+                [40.6977235, -73.9709547],
+                {"bubblingMouseEvents": true, "color": "#718d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#718d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_b8d7f18cbfc6930dbfd69a328a1b4387 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f99e814fd6ceab70aa505e22c0a12a67 = $(`<div id="html_f99e814fd6ceab70aa505e22c0a12a67" style="width: 100.0%; height: 100.0%;">     <b>Head Hi</b><br>     <b>Local Living Room Score: 0.33</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_b8d7f18cbfc6930dbfd69a328a1b4387.setContent(html_f99e814fd6ceab70aa505e22c0a12a67);
+            
+        
+
+        circle_marker_e3a40bfc0b39fbdb6eb2161fc30b2750.bindPopup(popup_b8d7f18cbfc6930dbfd69a328a1b4387)
+        ;
+
+        
+    
+    
+            var circle_marker_179221461074d80fed895e21d678ab34 = L.circleMarker(
+                [40.7143972, -73.9594227],
+                {"bubblingMouseEvents": true, "color": "#8d7100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8d7100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_d4504a0b5fca7a2049c360e9ebcd603b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_374eb677648a2ae7a0cac3b8823278da = $(`<div id="html_374eb677648a2ae7a0cac3b8823278da" style="width: 100.0%; height: 100.0%;">     <b>Black Spring Books</b><br>     <b>Local Living Room Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_d4504a0b5fca7a2049c360e9ebcd603b.setContent(html_374eb677648a2ae7a0cac3b8823278da);
+            
+        
+
+        circle_marker_179221461074d80fed895e21d678ab34.bindPopup(popup_d4504a0b5fca7a2049c360e9ebcd603b)
+        ;
+
+        
+    
+    
+            var circle_marker_d0d650fff1f0096bbe98b0bb35ed6cf5 = L.circleMarker(
+                [40.6947216, -73.9945692],
+                {"bubblingMouseEvents": true, "color": "#a95500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a95500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_afc129822a1b90211812e5498f1558cc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4a2262b613be85361db6fd079fb2a02b = $(`<div id="html_4a2262b613be85361db6fd079fb2a02b" style="width: 100.0%; height: 100.0%;">     <b>Books Are Magic</b><br>     <b>Local Living Room Score: 0.20</b><br>     Reviews: 10<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_afc129822a1b90211812e5498f1558cc.setContent(html_4a2262b613be85361db6fd079fb2a02b);
+            
+        
+
+        circle_marker_d0d650fff1f0096bbe98b0bb35ed6cf5.bindPopup(popup_afc129822a1b90211812e5498f1558cc)
+        ;
+
+        
+    
+    
+            var circle_marker_db9405388c228584ce11823ecf19997c = L.circleMarker(
+                [40.6848605, -73.944379],
+                {"bubblingMouseEvents": true, "color": "#aa5500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#aa5500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_201351dedf8bbf4cefad614bf733c39c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_566ef063a250e1a2900ed554e1c8bf7c = $(`<div id="html_566ef063a250e1a2900ed554e1c8bf7c" style="width: 100.0%; height: 100.0%;">     <b>The Word Is Change</b><br>     <b>Local Living Room Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_201351dedf8bbf4cefad614bf733c39c.setContent(html_566ef063a250e1a2900ed554e1c8bf7c);
+            
+        
+
+        circle_marker_db9405388c228584ce11823ecf19997c.bindPopup(popup_201351dedf8bbf4cefad614bf733c39c)
+        ;
+
+        
+    
+    
+            var circle_marker_60dbfd411cfedee9faf33bff9df38e2c = L.circleMarker(
+                [40.7176312, -73.9621108],
+                {"bubblingMouseEvents": true, "color": "#8d7100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8d7100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_67aa51f5fc900dd24212e42a0aea3f11 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_92b299be3b013b0df6dac04bb44d6e05 = $(`<div id="html_92b299be3b013b0df6dac04bb44d6e05" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson Books</b><br>     <b>Local Living Room Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_67aa51f5fc900dd24212e42a0aea3f11.setContent(html_92b299be3b013b0df6dac04bb44d6e05);
+            
+        
+
+        circle_marker_60dbfd411cfedee9faf33bff9df38e2c.bindPopup(popup_67aa51f5fc900dd24212e42a0aea3f11)
+        ;
+
+        
+    
+    
+            var circle_marker_df7606dbbdb916c1657983c044ed7b3e = L.circleMarker(
+                [40.7329095, -73.9550336],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_0f91588fae63f06ff8e754c8df953b3f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cc0fa7f4a3ecc0c33cd16da9954b948e = $(`<div id="html_cc0fa7f4a3ecc0c33cd16da9954b948e" style="width: 100.0%; height: 100.0%;">     <b>Archestratus Books + Foods</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_0f91588fae63f06ff8e754c8df953b3f.setContent(html_cc0fa7f4a3ecc0c33cd16da9954b948e);
+            
+        
+
+        circle_marker_df7606dbbdb916c1657983c044ed7b3e.bindPopup(popup_0f91588fae63f06ff8e754c8df953b3f)
+        ;
+
+        
+    
+    
+            var circle_marker_b6a1cead9f050646e76ed4465427c910 = L.circleMarker(
+                [40.6571804, -74.0071379],
+                {"bubblingMouseEvents": true, "color": "#e21c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e21c00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_39e76f3bc0540feef97d63f3fa435adb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9f79be131ea9c3e920cad72d7cbf7f19 = $(`<div id="html_9f79be131ea9c3e920cad72d7cbf7f19" style="width: 100.0%; height: 100.0%;">     <b>St. Mark's Comics</b><br>     <b>Local Living Room Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_39e76f3bc0540feef97d63f3fa435adb.setContent(html_9f79be131ea9c3e920cad72d7cbf7f19);
+            
+        
+
+        circle_marker_b6a1cead9f050646e76ed4465427c910.bindPopup(popup_39e76f3bc0540feef97d63f3fa435adb)
+        ;
+
+        
+    
+    
+            var circle_marker_b4883d0bc003ca9e5ef9fab3c79c9404 = L.circleMarker(
+                [40.6860083, -73.9442888],
+                {"bubblingMouseEvents": true, "color": "#e21c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e21c00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_26e6b366365d3055b26ea54b3a663eb3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_066380b6bdaf87a0de99c416b81913bb = $(`<div id="html_066380b6bdaf87a0de99c416b81913bb" style="width: 100.0%; height: 100.0%;">     <b>Dear Friend Books</b><br>     <b>Local Living Room Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_26e6b366365d3055b26ea54b3a663eb3.setContent(html_066380b6bdaf87a0de99c416b81913bb);
+            
+        
+
+        circle_marker_b4883d0bc003ca9e5ef9fab3c79c9404.bindPopup(popup_26e6b366365d3055b26ea54b3a663eb3)
+        ;
+
+        
+    
+    
+            var circle_marker_9c1cb341219f1ca5560e1b5d68c246aa = L.circleMarker(
+                [40.6812052, -73.9940616],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_18cf61f3dc22bcd63c09272ae2f53e35 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9309280214db57e2a200b90aca65b3b1 = $(`<div id="html_9309280214db57e2a200b90aca65b3b1" style="width: 100.0%; height: 100.0%;">     <b>Liz’s  Book Bar</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_18cf61f3dc22bcd63c09272ae2f53e35.setContent(html_9309280214db57e2a200b90aca65b3b1);
+            
+        
+
+        circle_marker_9c1cb341219f1ca5560e1b5d68c246aa.bindPopup(popup_18cf61f3dc22bcd63c09272ae2f53e35)
+        ;
+
+        
+    
+    
+            var circle_marker_54abbe4165d0632b8998ddeabb6c25df = L.circleMarker(
+                [40.6395714, -73.9683871],
+                {"bubblingMouseEvents": true, "color": "#00ff00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_3bbf73cea2f7f55f2eeb196aec28654b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ad2b64b7574b0ee38282d6d34f8c9f48 = $(`<div id="html_ad2b64b7574b0ee38282d6d34f8c9f48" style="width: 100.0%; height: 100.0%;">     <b>Taylor & Co.</b><br>     <b>Local Living Room Score: 0.60</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_3bbf73cea2f7f55f2eeb196aec28654b.setContent(html_ad2b64b7574b0ee38282d6d34f8c9f48);
+            
+        
+
+        circle_marker_54abbe4165d0632b8998ddeabb6c25df.bindPopup(popup_3bbf73cea2f7f55f2eeb196aec28654b)
+        ;
+
+        
+    
+    
+            var circle_marker_26435741a4e92733690ab6b78a64dd93 = L.circleMarker(
+                [40.6907682, -73.9830383],
+                {"bubblingMouseEvents": true, "color": "#8d7100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8d7100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_09524fc56e94a6ff936a736c92fab1e9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cf121da12909953344c4c095326ed16a = $(`<div id="html_cf121da12909953344c4c095326ed16a" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson</b><br>     <b>Local Living Room Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_09524fc56e94a6ff936a736c92fab1e9.setContent(html_cf121da12909953344c4c095326ed16a);
+            
+        
+
+        circle_marker_26435741a4e92733690ab6b78a64dd93.bindPopup(popup_09524fc56e94a6ff936a736c92fab1e9)
+        ;
+
+        
+    
+    
+            var circle_marker_703dd928531a732c7a2d1231c28a0c80 = L.circleMarker(
+                [40.7035233, -73.9036072],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_f8d173d9c24e6016ec34b70be9756871 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1cfb8a591ab85e63d8ea866793e36ddc = $(`<div id="html_1cfb8a591ab85e63d8ea866793e36ddc" style="width: 100.0%; height: 100.0%;">     <b>Topos Bookstore Cafe</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_f8d173d9c24e6016ec34b70be9756871.setContent(html_1cfb8a591ab85e63d8ea866793e36ddc);
+            
+        
+
+        circle_marker_703dd928531a732c7a2d1231c28a0c80.bindPopup(popup_f8d173d9c24e6016ec34b70be9756871)
+        ;
+
+        
+    
+    
+            var circle_marker_02f0adae71047b069a3a7f7fc6347a79 = L.circleMarker(
+                [40.6606255, -73.7684448],
+                {"bubblingMouseEvents": true, "color": "#a95500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a95500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_5192093b80bbdeffcf17751c6e8d0a91 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8f86d6948f31a1fcded2c397982909ff = $(`<div id="html_8f86d6948f31a1fcded2c397982909ff" style="width: 100.0%; height: 100.0%;">     <b>Breaking Barriers Christian Bookstore and Coffee Shop</b><br>     <b>Local Living Room Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_5192093b80bbdeffcf17751c6e8d0a91.setContent(html_8f86d6948f31a1fcded2c397982909ff);
+            
+        
+
+        circle_marker_02f0adae71047b069a3a7f7fc6347a79.bindPopup(popup_5192093b80bbdeffcf17751c6e8d0a91)
+        ;
+
+        
+    
+    
+            var circle_marker_8d8186d8e8307bb57de6982401f35f7d = L.circleMarker(
+                [40.7078868, -73.8308112],
+                {"bubblingMouseEvents": true, "color": "#54aa00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#54aa00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_b5917324b42e7464387a45c36c1c1c7a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0fc3effa5cbaef2cc353345ed6d0f8b2 = $(`<div id="html_0fc3effa5cbaef2cc353345ed6d0f8b2" style="width: 100.0%; height: 100.0%;">     <b>Kew & Willow Books</b><br>     <b>Local Living Room Score: 0.40</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_b5917324b42e7464387a45c36c1c1c7a.setContent(html_0fc3effa5cbaef2cc353345ed6d0f8b2);
+            
+        
+
+        circle_marker_8d8186d8e8307bb57de6982401f35f7d.bindPopup(popup_b5917324b42e7464387a45c36c1c1c7a)
+        ;
+
+        
+    
+    
+            var circle_marker_525eb7d7deaa387e9509c57ae1d429be = L.circleMarker(
+                [40.7648491, -73.7714785],
+                {"bubblingMouseEvents": true, "color": "#8d7100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8d7100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_eeeaca49ea2a415e88c32ef192bc69ab = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6b3fb4d4abc3df00c88b7d5621b44644 = $(`<div id="html_6b3fb4d4abc3df00c88b7d5621b44644" style="width: 100.0%; height: 100.0%;">     <b>Turn the Page Again</b><br>     <b>Local Living Room Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_eeeaca49ea2a415e88c32ef192bc69ab.setContent(html_6b3fb4d4abc3df00c88b7d5621b44644);
+            
+        
+
+        circle_marker_525eb7d7deaa387e9509c57ae1d429be.bindPopup(popup_eeeaca49ea2a415e88c32ef192bc69ab)
+        ;
+
+        
+    
+    
+            var circle_marker_dbdaf47dd02e6afc46d78fbfd9e8bbb2 = L.circleMarker(
+                [40.7474343, -73.9420028],
+                {"bubblingMouseEvents": true, "color": "#a95500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a95500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_24f40eb9f323fa7b8ce3a6a9e7edb780 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_271b936a76043502d2dcbf2267eb6683 = $(`<div id="html_271b936a76043502d2dcbf2267eb6683" style="width: 100.0%; height: 100.0%;">     <b>Book Culture</b><br>     <b>Local Living Room Score: 0.20</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_24f40eb9f323fa7b8ce3a6a9e7edb780.setContent(html_271b936a76043502d2dcbf2267eb6683);
+            
+        
+
+        circle_marker_dbdaf47dd02e6afc46d78fbfd9e8bbb2.bindPopup(popup_24f40eb9f323fa7b8ce3a6a9e7edb780)
+        ;
+
+        
+    
+    
+            var circle_marker_7f567c2d515aa5c158ae276c39af9e7b = L.circleMarker(
+                [40.7056164, -73.9066666],
+                {"bubblingMouseEvents": true, "color": "#e21c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e21c00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_0fb8fb2a32b201329b5af01588a127df = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9ace025723e86ebee390728f57ab559e = $(`<div id="html_9ace025723e86ebee390728f57ab559e" style="width: 100.0%; height: 100.0%;">     <b>Left Field | Choctaw Ridge</b><br>     <b>Local Living Room Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_0fb8fb2a32b201329b5af01588a127df.setContent(html_9ace025723e86ebee390728f57ab559e);
+            
+        
+
+        circle_marker_7f567c2d515aa5c158ae276c39af9e7b.bindPopup(popup_0fb8fb2a32b201329b5af01588a127df)
+        ;
+
+        
+    
+    
+            var circle_marker_c1e8351a2426bea13f3d37d09fe458e9 = L.circleMarker(
+                [40.6996293, -73.8965695],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_84ac9b044bd2ab8644733023b41c6e22 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_66cda596b2864ebe380327304a8e83c9 = $(`<div id="html_66cda596b2864ebe380327304a8e83c9" style="width: 100.0%; height: 100.0%;">     <b>The Fix-It Shop</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 1<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_84ac9b044bd2ab8644733023b41c6e22.setContent(html_66cda596b2864ebe380327304a8e83c9);
+            
+        
+
+        circle_marker_c1e8351a2426bea13f3d37d09fe458e9.bindPopup(popup_84ac9b044bd2ab8644733023b41c6e22)
+        ;
+
+        
+    
+    
+            var circle_marker_807344e9081be4b28d7e4417b2e2ae7c = L.circleMarker(
+                [40.7611519, -73.8299939],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_00459732f06ab8af164552adda06a210 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_57cd161f7b47922627788b1d27d77b94 = $(`<div id="html_57cd161f7b47922627788b1d27d77b94" style="width: 100.0%; height: 100.0%;">     <b>世界書局</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_00459732f06ab8af164552adda06a210.setContent(html_57cd161f7b47922627788b1d27d77b94);
+            
+        
+
+        circle_marker_807344e9081be4b28d7e4417b2e2ae7c.bindPopup(popup_00459732f06ab8af164552adda06a210)
+        ;
+
+        
+    
+    
+            var circle_marker_fcf044194f7d5f394243c41d211ded44 = L.circleMarker(
+                [40.7736729, -73.8689688],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_3e002076fc4fe23a18788eade34d395a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e3300294f93ef2469c9b199507fc9979 = $(`<div id="html_e3300294f93ef2469c9b199507fc9979" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 1<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_3e002076fc4fe23a18788eade34d395a.setContent(html_e3300294f93ef2469c9b199507fc9979);
+            
+        
+
+        circle_marker_fcf044194f7d5f394243c41d211ded44.bindPopup(popup_3e002076fc4fe23a18788eade34d395a)
+        ;
+
+        
+    
+    
+            var circle_marker_5e21167028791cf8075628f77e0788c4 = L.circleMarker(
+                [40.6393868, -73.7814608],
+                {"bubblingMouseEvents": true, "color": "#e21c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e21c00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_4280061834493d5805a5c7009dac4944 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ff3bbc8b9ed517de704960bac1b280f2 = $(`<div id="html_ff3bbc8b9ed517de704960bac1b280f2" style="width: 100.0%; height: 100.0%;">     <b>The Stacks</b><br>     <b>Local Living Room Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_4280061834493d5805a5c7009dac4944.setContent(html_ff3bbc8b9ed517de704960bac1b280f2);
+            
+        
+
+        circle_marker_5e21167028791cf8075628f77e0788c4.bindPopup(popup_4280061834493d5805a5c7009dac4944)
+        ;
+
+        
+    
+    
+            var circle_marker_bd661a429972dd24d0abab59b9ea9453 = L.circleMarker(
+                [40.7563904, -73.9308545],
+                {"bubblingMouseEvents": true, "color": "#8d7100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8d7100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_7f1dc088f89d244ac10ddc436a64904d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c70d107918946a263119bae1e9b86531 = $(`<div id="html_c70d107918946a263119bae1e9b86531" style="width: 100.0%; height: 100.0%;">     <b>Astoria Bookshop</b><br>     <b>Local Living Room Score: 0.27</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_7f1dc088f89d244ac10ddc436a64904d.setContent(html_c70d107918946a263119bae1e9b86531);
+            
+        
+
+        circle_marker_bd661a429972dd24d0abab59b9ea9453.bindPopup(popup_7f1dc088f89d244ac10ddc436a64904d)
+        ;
+
+        
+    
+    
+            var circle_marker_30b91f479454c91adf474a4d99c98e72 = L.circleMarker(
+                [40.7003917, -73.8989477],
+                {"bubblingMouseEvents": true, "color": "#c63800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c63800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_b7a02e75a576a69d845b0314eb484272 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7ab061be0fcadecc76a48772266780ee = $(`<div id="html_7ab061be0fcadecc76a48772266780ee" style="width: 100.0%; height: 100.0%;">     <b>Topos Too</b><br>     <b>Local Living Room Score: 0.13</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_b7a02e75a576a69d845b0314eb484272.setContent(html_7ab061be0fcadecc76a48772266780ee);
+            
+        
+
+        circle_marker_30b91f479454c91adf474a4d99c98e72.bindPopup(popup_b7a02e75a576a69d845b0314eb484272)
+        ;
+
+        
+    
+    
+            var circle_marker_ac3607b426ae62bf6200be229fb3cb1e = L.circleMarker(
+                [40.7748442, -73.9119163],
+                {"bubblingMouseEvents": true, "color": "#e21c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e21c00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_70a6f89732b5b578b842c24350af5b93 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_55a6f6f867be361e8c150823663a5a80 = $(`<div id="html_55a6f6f867be361e8c150823663a5a80" style="width: 100.0%; height: 100.0%;">     <b>Silver Age Comics</b><br>     <b>Local Living Room Score: 0.07</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_70a6f89732b5b578b842c24350af5b93.setContent(html_55a6f6f867be361e8c150823663a5a80);
+            
+        
+
+        circle_marker_ac3607b426ae62bf6200be229fb3cb1e.bindPopup(popup_70a6f89732b5b578b842c24350af5b93)
+        ;
+
+        
+    
+    
+            var circle_marker_ad64438075a35dbf430ff1da9ff5b705 = L.circleMarker(
+                [40.6424463, -73.7914463],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_b9e77530439136227c1226080533a07d);
+        
+    
+        var popup_b59a6bd073658669481906231d60aedb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c457e461b32626968d4711db9780c80b = $(`<div id="html_c457e461b32626968d4711db9780c80b" style="width: 100.0%; height: 100.0%;">     <b>Hudson news</b><br>     <b>Local Living Room Score: 0.00</b><br>     Reviews: 5<br>     <hr>     <small>Intimate space for neighborhood regulars</small>     </div>`)[0];
+                popup_b59a6bd073658669481906231d60aedb.setContent(html_c457e461b32626968d4711db9780c80b);
+            
+        
+
+        circle_marker_ad64438075a35dbf430ff1da9ff5b705.bindPopup(popup_b59a6bd073658669481906231d60aedb)
+        ;
+
+        
+    
+</script>
+</html>

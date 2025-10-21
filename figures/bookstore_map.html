@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_665e6429f51062b1f3d36519165dd877 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; 
+            top: 10px; right: 10px; width: 220px; 
+            background-color: white; border:2px solid grey; z-index:9999; 
+            font-size:14px; padding: 10px">
+<p style="margin: 0 0 5px 0;"><b>Third Place Score</b></p>
+<p style="margin: 0 0 10px 0; font-size:11px; line-height: 1.3;">Aggregate measure across all dimensions</p>
+<p style="margin: 3px 0;"><span style="color:#FF0000">●</span> Low</p>
+<p style="margin: 3px 0;"><span style="color:#808000">●</span> Medium</p>
+<p style="margin: 3px 0;"><span style="color:#00FF00">●</span> High</p>
+<p style="margin: 10px 0 0 0; font-size:11px;">Size = review count</p>
+</div>
+    
+            <div class="folium-map" id="map_665e6429f51062b1f3d36519165dd877" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_665e6429f51062b1f3d36519165dd877 = L.map(
+                "map_665e6429f51062b1f3d36519165dd877",
+                {
+                    center: [40.69033744032258, -73.94470285322579],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_558a5fb794471231d2207ccc9e1f0422 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_558a5fb794471231d2207ccc9e1f0422.addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+            var circle_marker_0c8d4ae2be3d14f1cda08251fc422742 = L.circleMarker(
+                [40.6857118, -73.9821364],
+                {"bubblingMouseEvents": true, "color": "#996600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#996600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_f677c39a095233df29e134fb506558cb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_edfc10bcefd115a8a19be6069972ce09 = $(`<div id="html_edfc10bcefd115a8a19be6069972ce09" style="width: 100.0%; height: 100.0%;">     <b>Dar-Us-Salam Bookstore</b><br>     Third Place Score: 0.25<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.00<br>     Communication: 0.60<br>     Active/Passive: 0.60<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.40<br>     <hr>     Closeness: 0.0050<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_f677c39a095233df29e134fb506558cb.setContent(html_edfc10bcefd115a8a19be6069972ce09);
+            
+        
+
+        circle_marker_0c8d4ae2be3d14f1cda08251fc422742.bindPopup(popup_f677c39a095233df29e134fb506558cb)
+        ;
+
+        
+    
+    
+            var circle_marker_2e35a1eb7efbf652dd984bbecf588896 = L.circleMarker(
+                [40.7290724, -73.9573175],
+                {"bubblingMouseEvents": true, "color": "#5ba300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5ba300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_41a511926eabaccbc9149f098e67eb31 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_db911139a7fc6e5a282ed077945cb897 = $(`<div id="html_db911139a7fc6e5a282ed077945cb897" style="width: 100.0%; height: 100.0%;">     <b>Word Bookstore</b><br>     Third Place Score: 0.40<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.60<br>     Equalizer: 0.20<br>     Communication: 0.60<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.40<br>     <hr>     Closeness: 0.0042<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_41a511926eabaccbc9149f098e67eb31.setContent(html_db911139a7fc6e5a282ed077945cb897);
+            
+        
+
+        circle_marker_2e35a1eb7efbf652dd984bbecf588896.bindPopup(popup_41a511926eabaccbc9149f098e67eb31)
+        ;
+
+        
+    
+    
+            var circle_marker_cba06c5c66cf3732db75422db2312d78 = L.circleMarker(
+                [40.6234583, -73.9647027],
+                {"bubblingMouseEvents": true, "color": "#669900", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#669900", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_f36597784919c2039aaa75cecfba165d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7582546e85073ba96ae7ebd653d021eb = $(`<div id="html_7582546e85073ba96ae7ebd653d021eb" style="width: 100.0%; height: 100.0%;">     <b>Eichler's Religious Articles</b><br>     Third Place Score: 0.38<br>     Reviews: 10<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.80<br>     Communication: 0.40<br>     Active/Passive: 0.40<br>     Reciprocity: 0.40<br>     People over Place: 0.40<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0044<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_f36597784919c2039aaa75cecfba165d.setContent(html_7582546e85073ba96ae7ebd653d021eb);
+            
+        
+
+        circle_marker_cba06c5c66cf3732db75422db2312d78.bindPopup(popup_f36597784919c2039aaa75cecfba165d)
+        ;
+
+        
+    
+    
+            var circle_marker_86954e6a89a14faf7f6f6baa2526f1ce = L.circleMarker(
+                [40.646059, -73.9719217],
+                {"bubblingMouseEvents": true, "color": "#3dc100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3dc100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_b07024211309a1f7679eea911c2ac35e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_55430443801f296ccdd798863e99e590 = $(`<div id="html_55430443801f296ccdd798863e99e590" style="width: 100.0%; height: 100.0%;">     <b>Lofty Pigeon Books</b><br>     Third Place Score: 0.47<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.60<br>     Equalizer: 0.40<br>     Communication: 0.80<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.40<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.40<br>     <hr>     Closeness: 0.0063<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_b07024211309a1f7679eea911c2ac35e.setContent(html_55430443801f296ccdd798863e99e590);
+            
+        
+
+        circle_marker_86954e6a89a14faf7f6f6baa2526f1ce.bindPopup(popup_b07024211309a1f7679eea911c2ac35e)
+        ;
+
+        
+    
+    
+            var circle_marker_edd9f002fa524ba4bb1387f79a043542 = L.circleMarker(
+                [40.6588083, -73.9785723],
+                {"bubblingMouseEvents": true, "color": "#669900", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#669900", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_d09077249dad9eb8033e465923ab09d5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_538b44a2a33545a6e94c48504b1fd704 = $(`<div id="html_538b44a2a33545a6e94c48504b1fd704" style="width: 100.0%; height: 100.0%;">     <b>Terrace Books</b><br>     Third Place Score: 0.38<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.60<br>     Communication: 0.20<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.20<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0059<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_d09077249dad9eb8033e465923ab09d5.setContent(html_538b44a2a33545a6e94c48504b1fd704);
+            
+        
+
+        circle_marker_edd9f002fa524ba4bb1387f79a043542.bindPopup(popup_d09077249dad9eb8033e465923ab09d5)
+        ;
+
+        
+    
+    
+            var circle_marker_b022a1bd916adfce6324bf9404a6bdbc = L.circleMarker(
+                [40.6688713, -73.951002],
+                {"bubblingMouseEvents": true, "color": "#5ba300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5ba300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_ea8abf73bb2360d51832f2d323ef0d5b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5702ddbddc4f0679c2375a3c6d6d59db = $(`<div id="html_5702ddbddc4f0679c2375a3c6d6d59db" style="width: 100.0%; height: 100.0%;">     <b>Anyone Comics</b><br>     Third Place Score: 0.40<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.60<br>     Equalizer: 0.40<br>     Communication: 0.60<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.20<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.20<br>     <hr>     Closeness: 0.0045<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_ea8abf73bb2360d51832f2d323ef0d5b.setContent(html_5702ddbddc4f0679c2375a3c6d6d59db);
+            
+        
+
+        circle_marker_b022a1bd916adfce6324bf9404a6bdbc.bindPopup(popup_ea8abf73bb2360d51832f2d323ef0d5b)
+        ;
+
+        
+    
+    
+            var circle_marker_79cf7cd400e852ed92d3674f1da61c5d = L.circleMarker(
+                [40.6862362, -73.9746284],
+                {"bubblingMouseEvents": true, "color": "#708e00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#708e00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_d7665815a60cafef8d27fe47bae5e66f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_96cbaf85ca8ccb2de92d03e8a5387dc2 = $(`<div id="html_96cbaf85ca8ccb2de92d03e8a5387dc2" style="width: 100.0%; height: 100.0%;">     <b>Greenlight Bookstore</b><br>     Third Place Score: 0.35<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.60<br>     Communication: 0.20<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.80<br>     <hr>     Closeness: 0.0049<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_d7665815a60cafef8d27fe47bae5e66f.setContent(html_96cbaf85ca8ccb2de92d03e8a5387dc2);
+            
+        
+
+        circle_marker_79cf7cd400e852ed92d3674f1da61c5d.bindPopup(popup_d7665815a60cafef8d27fe47bae5e66f)
+        ;
+
+        
+    
+    
+            var circle_marker_0ca7b43cb38fe5371f702a178333fc51 = L.circleMarker(
+                [40.6856374, -74.0051542],
+                {"bubblingMouseEvents": true, "color": "#cc3300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#cc3300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_d788abb124f8bd59d16e1070b99e8d92 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bd2ccab917bc96b3a48e84664dc15b24 = $(`<div id="html_bd2ccab917bc96b3a48e84664dc15b24" style="width: 100.0%; height: 100.0%;">     <b>Small Editions</b><br>     Third Place Score: 0.12<br>     Reviews: 1<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.00<br>     Communication: 0.00<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.00<br>     <hr>     Closeness: 0.0058<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_d788abb124f8bd59d16e1070b99e8d92.setContent(html_bd2ccab917bc96b3a48e84664dc15b24);
+            
+        
+
+        circle_marker_0ca7b43cb38fe5371f702a178333fc51.bindPopup(popup_d788abb124f8bd59d16e1070b99e8d92)
+        ;
+
+        
+    
+    
+            var circle_marker_a29cb14c57f9ebc846a0a53e48064c9a = L.circleMarker(
+                [40.7029769, -73.9887861],
+                {"bubblingMouseEvents": true, "color": "#a35b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a35b00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_df5dc435b955d26be4daf27a9936c68a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2e7f2b612db9042ef6f1868d2831730a = $(`<div id="html_2e7f2b612db9042ef6f1868d2831730a" style="width: 100.0%; height: 100.0%;">     <b>PowerHouse Arena</b><br>     Third Place Score: 0.23<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.00<br>     Communication: 0.40<br>     Active/Passive: 0.80<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.20<br>     <hr>     Closeness: 0.0057<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_df5dc435b955d26be4daf27a9936c68a.setContent(html_2e7f2b612db9042ef6f1868d2831730a);
+            
+        
+
+        circle_marker_a29cb14c57f9ebc846a0a53e48064c9a.bindPopup(popup_df5dc435b955d26be4daf27a9936c68a)
+        ;
+
+        
+    
+    
+            var circle_marker_cf28dad66347f442ce5cf092f2d7dfae = L.circleMarker(
+                [40.6091025, -73.9618417],
+                {"bubblingMouseEvents": true, "color": "#a35b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a35b00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_5a0b5dea81bec46deabcc0efbd06708a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9210dd1547c60ae8bf062a793ad0e3d9 = $(`<div id="html_9210dd1547c60ae8bf062a793ad0e3d9" style="width: 100.0%; height: 100.0%;">     <b>Mekor Judaica</b><br>     Third Place Score: 0.22<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.20<br>     Communication: 0.40<br>     Active/Passive: 0.60<br>     Reciprocity: 0.40<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.00<br>     <hr>     Closeness: 0.0044<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_5a0b5dea81bec46deabcc0efbd06708a.setContent(html_9210dd1547c60ae8bf062a793ad0e3d9);
+            
+        
+
+        circle_marker_cf28dad66347f442ce5cf092f2d7dfae.bindPopup(popup_5a0b5dea81bec46deabcc0efbd06708a)
+        ;
+
+        
+    
+    
+            var circle_marker_cd50483131dbdb753d7b09925d3dc405 = L.circleMarker(
+                [40.634475, -73.9930754],
+                {"bubblingMouseEvents": true, "color": "#669900", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#669900", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_dcc849b0c0e5eab30510562b268c0944 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cc347dde6b576542c66c535d7bde4591 = $(`<div id="html_cc347dde6b576542c66c535d7bde4591" style="width: 100.0%; height: 100.0%;">     <b>Eichler's</b><br>     Third Place Score: 0.38<br>     Reviews: 10<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.80<br>     Communication: 0.40<br>     Active/Passive: 0.40<br>     Reciprocity: 0.40<br>     People over Place: 0.40<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0039<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_dcc849b0c0e5eab30510562b268c0944.setContent(html_cc347dde6b576542c66c535d7bde4591);
+            
+        
+
+        circle_marker_cd50483131dbdb753d7b09925d3dc405.bindPopup(popup_dcc849b0c0e5eab30510562b268c0944)
+        ;
+
+        
+    
+    
+            var circle_marker_81efced334074fb5915200ecfd8eff86 = L.circleMarker(
+                [40.6187465, -73.9643925],
+                {"bubblingMouseEvents": true, "color": "#847a00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#847a00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_f7d5a7edf565fc2ba2335564370af4fb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b29db654ae30ef876ef918fa548e3908 = $(`<div id="html_b29db654ae30ef876ef918fa548e3908" style="width: 100.0%; height: 100.0%;">     <b>Z Berman Books - Flatbush</b><br>     Third Place Score: 0.30<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.00<br>     Communication: 0.60<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.20<br>     <hr>     Closeness: 0.0043<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_f7d5a7edf565fc2ba2335564370af4fb.setContent(html_b29db654ae30ef876ef918fa548e3908);
+            
+        
+
+        circle_marker_81efced334074fb5915200ecfd8eff86.bindPopup(popup_f7d5a7edf565fc2ba2335564370af4fb)
+        ;
+
+        
+    
+    
+            var circle_marker_4a909109080fb376bdfb53f4d7e7f0a9 = L.circleMarker(
+                [40.6727022, -73.9765278],
+                {"bubblingMouseEvents": true, "color": "#28d600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#28d600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_e6d81f8e01bd1647eb9cfd35b5c6c741 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d03cd82a149a11f023c806041713a905 = $(`<div id="html_d03cd82a149a11f023c806041713a905" style="width: 100.0%; height: 100.0%;">     <b>Community Bookstore</b><br>     Third Place Score: 0.53<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.80<br>     Equalizer: 0.60<br>     Communication: 0.60<br>     Active/Passive: 0.80<br>     Reciprocity: 0.40<br>     People over Place: 0.20<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.80<br>     <hr>     Closeness: 0.0046<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_e6d81f8e01bd1647eb9cfd35b5c6c741.setContent(html_d03cd82a149a11f023c806041713a905);
+            
+        
+
+        circle_marker_4a909109080fb376bdfb53f4d7e7f0a9.bindPopup(popup_e6d81f8e01bd1647eb9cfd35b5c6c741)
+        ;
+
+        
+    
+    
+            var circle_marker_45b0b1807e202ab3ab1cd82445e242c8 = L.circleMarker(
+                [40.6760326, -73.980893],
+                {"bubblingMouseEvents": true, "color": "#51ad00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#51ad00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_0a7ac5b98d160e6a7b750b09b7c40c1c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_14b2430cb2dd11c3177506bcdb68cf0c = $(`<div id="html_14b2430cb2dd11c3177506bcdb68cf0c" style="width: 100.0%; height: 100.0%;">     <b>The Ripped Bodice</b><br>     Third Place Score: 0.42<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.20<br>     Communication: 0.60<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 1.00<br>     <hr>     Closeness: 0.0048<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_0a7ac5b98d160e6a7b750b09b7c40c1c.setContent(html_14b2430cb2dd11c3177506bcdb68cf0c);
+            
+        
+
+        circle_marker_45b0b1807e202ab3ab1cd82445e242c8.bindPopup(popup_0a7ac5b98d160e6a7b750b09b7c40c1c)
+        ;
+
+        
+    
+    
+            var circle_marker_6c9658cc3083ac6a25839bd1d64f9e3c = L.circleMarker(
+                [40.6840334, -73.9921482],
+                {"bubblingMouseEvents": true, "color": "#3dc100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3dc100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_3e6cf286b6aae47be817bc9b1c316d86 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f867bdd9d90125435b9f0aeb1d55d8da = $(`<div id="html_f867bdd9d90125435b9f0aeb1d55d8da" style="width: 100.0%; height: 100.0%;">     <b>Books Are Magic</b><br>     Third Place Score: 0.48<br>     Reviews: 10<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.60<br>     Equalizer: 0.20<br>     Communication: 0.80<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.20<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0052<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_3e6cf286b6aae47be817bc9b1c316d86.setContent(html_f867bdd9d90125435b9f0aeb1d55d8da);
+            
+        
+
+        circle_marker_6c9658cc3083ac6a25839bd1d64f9e3c.bindPopup(popup_3e6cf286b6aae47be817bc9b1c316d86)
+        ;
+
+        
+    
+    
+            var circle_marker_e939ea9c19719d1bc996318cd961a33b = L.circleMarker(
+                [40.7165567, -73.9592585],
+                {"bubblingMouseEvents": true, "color": "#996600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#996600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_704cd5d9176911950597fbefe3072232 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d8b402fe8f56b662d465de529176c12e = $(`<div id="html_d8b402fe8f56b662d465de529176c12e" style="width: 100.0%; height: 100.0%;">     <b>Spoonbill & Sugartown Booksellers</b><br>     Third Place Score: 0.25<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.40<br>     Communication: 0.00<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0052<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_704cd5d9176911950597fbefe3072232.setContent(html_d8b402fe8f56b662d465de529176c12e);
+            
+        
+
+        circle_marker_e939ea9c19719d1bc996318cd961a33b.bindPopup(popup_704cd5d9176911950597fbefe3072232)
+        ;
+
+        
+    
+    
+            var circle_marker_4a26d1cb14339a4799358e311f874f5a = L.circleMarker(
+                [40.6782369, -73.9759039],
+                {"bubblingMouseEvents": true, "color": "#847a00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#847a00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_c493f94bc3a633baadb8acd315f3642f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4e4cda48d8fae0b242a3dda9b9418a22 = $(`<div id="html_4e4cda48d8fae0b242a3dda9b9418a22" style="width: 100.0%; height: 100.0%;">     <b>Troubled Sleep</b><br>     Third Place Score: 0.30<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.20<br>     Communication: 0.40<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.40<br>     <hr>     Closeness: 0.0047<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_c493f94bc3a633baadb8acd315f3642f.setContent(html_4e4cda48d8fae0b242a3dda9b9418a22);
+            
+        
+
+        circle_marker_4a26d1cb14339a4799358e311f874f5a.bindPopup(popup_c493f94bc3a633baadb8acd315f3642f)
+        ;
+
+        
+    
+    
+            var circle_marker_ed256274ff8ff39dcdfc6c8db0e0d489 = L.circleMarker(
+                [40.6743416, -73.9525653],
+                {"bubblingMouseEvents": true, "color": "#669900", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#669900", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_c821bbeae3b6f07eb62482a09a4cde7a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b0bc51e5bd3ca181f1a393f68d11a7ce = $(`<div id="html_b0bc51e5bd3ca181f1a393f68d11a7ce" style="width: 100.0%; height: 100.0%;">     <b>Cafe con Libros</b><br>     Third Place Score: 0.38<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.40<br>     Communication: 0.60<br>     Active/Passive: 0.80<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0043<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_c821bbeae3b6f07eb62482a09a4cde7a.setContent(html_b0bc51e5bd3ca181f1a393f68d11a7ce);
+            
+        
+
+        circle_marker_ed256274ff8ff39dcdfc6c8db0e0d489.bindPopup(popup_c821bbeae3b6f07eb62482a09a4cde7a)
+        ;
+
+        
+    
+    
+            var circle_marker_bf0b206bb48f76b1feaff2f883e02ec6 = L.circleMarker(
+                [40.6725245, -73.9766772],
+                {"bubblingMouseEvents": true, "color": "#c13d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c13d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_9c676939a0f0f4b3293e9871404c0c98 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a32b0b1ef582ff9eaa47631c4100c860 = $(`<div id="html_a32b0b1ef582ff9eaa47631c4100c860" style="width: 100.0%; height: 100.0%;">     <b>Slope Comics & Collectibles</b><br>     Third Place Score: 0.15<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.00<br>     Communication: 0.20<br>     Active/Passive: 0.80<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.00<br>     <hr>     Closeness: 0.0046<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_9c676939a0f0f4b3293e9871404c0c98.setContent(html_a32b0b1ef582ff9eaa47631c4100c860);
+            
+        
+
+        circle_marker_bf0b206bb48f76b1feaff2f883e02ec6.bindPopup(popup_9c676939a0f0f4b3293e9871404c0c98)
+        ;
+
+        
+    
+    
+            var circle_marker_4153a26a7d426a678a5bee2bb21bc2d3 = L.circleMarker(
+                [40.6965158, -73.9303925],
+                {"bubblingMouseEvents": true, "color": "#847a00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#847a00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_868de851778558132be5bbdc713cf3d3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e4fe18e11771236dd2efb4757a24e181 = $(`<div id="html_e4fe18e11771236dd2efb4757a24e181" style="width: 100.0%; height: 100.0%;">     <b>All Eyes on Egipt</b><br>     Third Place Score: 0.30<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.00<br>     Communication: 0.40<br>     Active/Passive: 0.80<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0039<br>     Betweenness: 0.0002     </div>`)[0];
+                popup_868de851778558132be5bbdc713cf3d3.setContent(html_e4fe18e11771236dd2efb4757a24e181);
+            
+        
+
+        circle_marker_4153a26a7d426a678a5bee2bb21bc2d3.bindPopup(popup_868de851778558132be5bbdc713cf3d3)
+        ;
+
+        
+    
+    
+            var circle_marker_4e47e476fcce0235d3e1f3fba0baab3d = L.circleMarker(
+                [40.7045125, -73.9296572],
+                {"bubblingMouseEvents": true, "color": "#996600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#996600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_10e51dba584a8da151fd878e527b5143 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6794287d44e34f0ba360287ea98f16b0 = $(`<div id="html_6794287d44e34f0ba360287ea98f16b0" style="width: 100.0%; height: 100.0%;">     <b>Human Relations</b><br>     Third Place Score: 0.25<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.20<br>     Communication: 0.00<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.80<br>     <hr>     Closeness: 0.0038<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_10e51dba584a8da151fd878e527b5143.setContent(html_6794287d44e34f0ba360287ea98f16b0);
+            
+        
+
+        circle_marker_4e47e476fcce0235d3e1f3fba0baab3d.bindPopup(popup_10e51dba584a8da151fd878e527b5143)
+        ;
+
+        
+    
+    
+            var circle_marker_a3163173b1305c2425ac81dd713db16f = L.circleMarker(
+                [40.6694439, -73.9858833],
+                {"bubblingMouseEvents": true, "color": "#5ba300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5ba300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_95351df7e0efb5ad680986c295280042 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5a6b572ebad23deb8366100164e55586 = $(`<div id="html_5a6b572ebad23deb8366100164e55586" style="width: 100.0%; height: 100.0%;">     <b>Galaxy Comics</b><br>     Third Place Score: 0.40<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.20<br>     Communication: 0.60<br>     Active/Passive: 1.00<br>     Reciprocity: 0.60<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.40<br>     <hr>     Closeness: 0.0052<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_95351df7e0efb5ad680986c295280042.setContent(html_5a6b572ebad23deb8366100164e55586);
+            
+        
+
+        circle_marker_a3163173b1305c2425ac81dd713db16f.bindPopup(popup_95351df7e0efb5ad680986c295280042)
+        ;
+
+        
+    
+    
+            var circle_marker_73e054ace28ac3874ea878b2f94d96a7 = L.circleMarker(
+                [40.664193, -73.9802996],
+                {"bubblingMouseEvents": true, "color": "#b74700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b74700", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_deb2612ace8ca04be59ab52a3bb94c6c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_faa8fde4d3883cb7f693f05eb36f0b6f = $(`<div id="html_faa8fde4d3883cb7f693f05eb36f0b6f" style="width: 100.0%; height: 100.0%;">     <b>Powerhouse on 8th</b><br>     Third Place Score: 0.17<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.40<br>     Communication: 0.00<br>     Active/Passive: 0.60<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.40<br>     <hr>     Closeness: 0.0052<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_deb2612ace8ca04be59ab52a3bb94c6c.setContent(html_faa8fde4d3883cb7f693f05eb36f0b6f);
+            
+        
+
+        circle_marker_73e054ace28ac3874ea878b2f94d96a7.bindPopup(popup_deb2612ace8ca04be59ab52a3bb94c6c)
+        ;
+
+        
+    
+    
+            var circle_marker_8dc270a65033c30dc4746c017b210b6d = L.circleMarker(
+                [40.6987537, -73.9143231],
+                {"bubblingMouseEvents": true, "color": "#51ad00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#51ad00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_ac787a33884ea64e4768306625f479fd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_84ddcd53ebc573902252730ba6787ebd = $(`<div id="html_84ddcd53ebc573902252730ba6787ebd" style="width: 100.0%; height: 100.0%;">     <b>Mil Mundos Books</b><br>     Third Place Score: 0.42<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.40<br>     Communication: 0.60<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.40<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0033<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_ac787a33884ea64e4768306625f479fd.setContent(html_84ddcd53ebc573902252730ba6787ebd);
+            
+        
+
+        circle_marker_8dc270a65033c30dc4746c017b210b6d.bindPopup(popup_ac787a33884ea64e4768306625f479fd)
+        ;
+
+        
+    
+    
+            var circle_marker_126e06c3804712fb689f224d1878eee0 = L.circleMarker(
+                [40.6443705, -74.0249261],
+                {"bubblingMouseEvents": true, "color": "#996600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#996600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_fd8d587167776ffa473938fe7018e391 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9fd7d0946aaaa9a76733d75a7e541182 = $(`<div id="html_9fd7d0946aaaa9a76733d75a7e541182" style="width: 100.0%; height: 100.0%;">     <b>Booklyn</b><br>     Third Place Score: 0.25<br>     Reviews: 1<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 1.00<br>     Communication: 0.00<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.00<br>     <hr>     Closeness: 0.0060<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_fd8d587167776ffa473938fe7018e391.setContent(html_9fd7d0946aaaa9a76733d75a7e541182);
+            
+        
+
+        circle_marker_126e06c3804712fb689f224d1878eee0.bindPopup(popup_fd8d587167776ffa473938fe7018e391)
+        ;
+
+        
+    
+    
+            var circle_marker_d055fefd70e0eb10404807b6ac73d078 = L.circleMarker(
+                [40.6874413, -74.0013724],
+                {"bubblingMouseEvents": true, "color": "#669900", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#669900", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_be6df8bde819e8148675fec7bca91798 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_330013b8cb92bfcd84e3ba52797b0b16 = $(`<div id="html_330013b8cb92bfcd84e3ba52797b0b16" style="width: 100.0%; height: 100.0%;">     <b>Freebird Books</b><br>     Third Place Score: 0.38<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.20<br>     Communication: 0.40<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.80<br>     <hr>     Closeness: 0.0060<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_be6df8bde819e8148675fec7bca91798.setContent(html_330013b8cb92bfcd84e3ba52797b0b16);
+            
+        
+
+        circle_marker_d055fefd70e0eb10404807b6ac73d078.bindPopup(popup_be6df8bde819e8148675fec7bca91798)
+        ;
+
+        
+    
+    
+            var circle_marker_4ea897db3d4ad9ffccfe9bb9069f11a2 = L.circleMarker(
+                [40.6897873, -73.9933407],
+                {"bubblingMouseEvents": true, "color": "#b74700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b74700", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_c004f4e9ae6f572dc68ed7127029ace6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3e08ff8f3c527e6e67333b55ea19d576 = $(`<div id="html_3e08ff8f3c527e6e67333b55ea19d576" style="width: 100.0%; height: 100.0%;">     <b>Barnes & Noble</b><br>     Third Place Score: 0.17<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.40<br>     Communication: 0.00<br>     Active/Passive: 0.60<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.40<br>     <hr>     Closeness: 0.0060<br>     Betweenness: 0.0002     </div>`)[0];
+                popup_c004f4e9ae6f572dc68ed7127029ace6.setContent(html_3e08ff8f3c527e6e67333b55ea19d576);
+            
+        
+
+        circle_marker_4ea897db3d4ad9ffccfe9bb9069f11a2.bindPopup(popup_c004f4e9ae6f572dc68ed7127029ace6)
+        ;
+
+        
+    
+    
+            var circle_marker_144d0417c749ec5a7b4ff0d58f89f0ca = L.circleMarker(
+                [40.6985976, -73.9377873],
+                {"bubblingMouseEvents": true, "color": "#b24c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b24c00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.0, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_e2511a2591b5b2c3ee69c27f062b6533 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b39af20ce27020790aaacf25d7ac494e = $(`<div id="html_b39af20ce27020790aaacf25d7ac494e" style="width: 100.0%; height: 100.0%;">     <b>Better Read Than Dead</b><br>     Third Place Score: 0.19<br>     Reviews: 2<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.00<br>     Communication: 0.00<br>     Active/Passive: 0.50<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.50<br>     Cognitive Separation: 0.50<br>     <hr>     Closeness: 0.0041<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_e2511a2591b5b2c3ee69c27f062b6533.setContent(html_b39af20ce27020790aaacf25d7ac494e);
+            
+        
+
+        circle_marker_144d0417c749ec5a7b4ff0d58f89f0ca.bindPopup(popup_e2511a2591b5b2c3ee69c27f062b6533)
+        ;
+
+        
+    
+    
+            var circle_marker_93ee2b758f0812cde83d22d97ab90719 = L.circleMarker(
+                [40.6869367, -73.9784927],
+                {"bubblingMouseEvents": true, "color": "#708e00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#708e00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_dd244f5788c535a12fb3fb29e9809e45 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c340dbdcb61bc67f402b13d6b789db8f = $(`<div id="html_c340dbdcb61bc67f402b13d6b789db8f" style="width: 100.0%; height: 100.0%;">     <b>Center for Fiction Bookstore</b><br>     Third Place Score: 0.35<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.80<br>     Equalizer: 0.20<br>     Communication: 0.80<br>     Active/Passive: 0.80<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.20<br>     <hr>     Closeness: 0.0052<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_dd244f5788c535a12fb3fb29e9809e45.setContent(html_c340dbdcb61bc67f402b13d6b789db8f);
+            
+        
+
+        circle_marker_93ee2b758f0812cde83d22d97ab90719.bindPopup(popup_dd244f5788c535a12fb3fb29e9809e45)
+        ;
+
+        
+    
+    
+            var circle_marker_b4a66bcd109909f0d80d3b9f0647f3f5 = L.circleMarker(
+                [40.7005192, -73.9239183],
+                {"bubblingMouseEvents": true, "color": "#8e7000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8e7000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_0313be4d1fd83dac98289544f6d483f4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_492b1668d7d68e7463eb9c2af2b69b29 = $(`<div id="html_492b1668d7d68e7463eb9c2af2b69b29" style="width: 100.0%; height: 100.0%;">     <b>Molasses Books</b><br>     Third Place Score: 0.28<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.00<br>     Communication: 0.40<br>     Active/Passive: 0.80<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0035<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_0313be4d1fd83dac98289544f6d483f4.setContent(html_492b1668d7d68e7463eb9c2af2b69b29);
+            
+        
+
+        circle_marker_b4a66bcd109909f0d80d3b9f0647f3f5.bindPopup(popup_0313be4d1fd83dac98289544f6d483f4)
+        ;
+
+        
+    
+    
+            var circle_marker_bd9244f11b464137070ecc5f110f691e = L.circleMarker(
+                [40.7139371, -73.9509125],
+                {"bubblingMouseEvents": true, "color": "#51ad00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#51ad00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_3822c69d3d281e1ea043c2e29ad84dac = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0da022a00cbcdfd601b07258bf58d7d1 = $(`<div id="html_0da022a00cbcdfd601b07258bf58d7d1" style="width: 100.0%; height: 100.0%;">     <b>Quimby's Bookstore</b><br>     Third Place Score: 0.42<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.60<br>     Communication: 0.40<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.40<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0058<br>     Betweenness: 0.0002     </div>`)[0];
+                popup_3822c69d3d281e1ea043c2e29ad84dac.setContent(html_0da022a00cbcdfd601b07258bf58d7d1);
+            
+        
+
+        circle_marker_bd9244f11b464137070ecc5f110f691e.bindPopup(popup_3822c69d3d281e1ea043c2e29ad84dac)
+        ;
+
+        
+    
+    
+            var circle_marker_36a40f32ff511ade8072fc5673731bbc = L.circleMarker(
+                [40.7297831, -73.9539506],
+                {"bubblingMouseEvents": true, "color": "#a35b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a35b00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_0f25bcf79cbe683794bd9fc6823fa498 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_45856e22b3f89db112f40a13a5c9937a = $(`<div id="html_45856e22b3f89db112f40a13a5c9937a" style="width: 100.0%; height: 100.0%;">     <b>Polonia Ksiegarnia</b><br>     Third Place Score: 0.22<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.20<br>     Communication: 0.00<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0042<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_0f25bcf79cbe683794bd9fc6823fa498.setContent(html_45856e22b3f89db112f40a13a5c9937a);
+            
+        
+
+        circle_marker_36a40f32ff511ade8072fc5673731bbc.bindPopup(popup_0f25bcf79cbe683794bd9fc6823fa498)
+        ;
+
+        
+    
+    
+            var circle_marker_0e3c276b14fe452291eb01e804a0c4be = L.circleMarker(
+                [40.734037, -73.9506228],
+                {"bubblingMouseEvents": true, "color": "#f40a00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f40a00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_f7ad8efa0c2522010fa77a88a9b611dc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d8159128073152a1010a624ad0686c27 = $(`<div id="html_d8159128073152a1010a624ad0686c27" style="width: 100.0%; height: 100.0%;">     <b>Kingsland Print Studio</b><br>     Third Place Score: 0.03<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.00<br>     Communication: 0.20<br>     Active/Passive: 0.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.00<br>     <hr>     Closeness: 0.0041<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_f7ad8efa0c2522010fa77a88a9b611dc.setContent(html_d8159128073152a1010a624ad0686c27);
+            
+        
+
+        circle_marker_0e3c276b14fe452291eb01e804a0c4be.bindPopup(popup_f7ad8efa0c2522010fa77a88a9b611dc)
+        ;
+
+        
+    
+    
+            var circle_marker_007c84d591148b884845537016a66b08 = L.circleMarker(
+                [40.7246623, -73.9477576],
+                {"bubblingMouseEvents": true, "color": "#51ad00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#51ad00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_bac21b3c2c899232e3eccbad68b1db1e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4ed9dcc1adbef40557e56508cc752c85 = $(`<div id="html_4ed9dcc1adbef40557e56508cc752c85" style="width: 100.0%; height: 100.0%;">     <b>leaves</b><br>     Third Place Score: 0.42<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.60<br>     Communication: 0.40<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.80<br>     <hr>     Closeness: 0.0051<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_bac21b3c2c899232e3eccbad68b1db1e.setContent(html_4ed9dcc1adbef40557e56508cc752c85);
+            
+        
+
+        circle_marker_007c84d591148b884845537016a66b08.bindPopup(popup_bac21b3c2c899232e3eccbad68b1db1e)
+        ;
+
+        
+    
+    
+            var circle_marker_f0b342116b465366b8d919bb4f6cfdd2 = L.circleMarker(
+                [40.6788841, -73.968212],
+                {"bubblingMouseEvents": true, "color": "#996600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#996600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_91b6aa27d6288806d06cf440ee1f1714 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0f17dc2043ddf3735a06d81410b706c1 = $(`<div id="html_0f17dc2043ddf3735a06d81410b706c1" style="width: 100.0%; height: 100.0%;">     <b>Unnameable Books</b><br>     Third Place Score: 0.25<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.20<br>     Communication: 0.00<br>     Active/Passive: 0.80<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.80<br>     <hr>     Closeness: 0.0048<br>     Betweenness: 0.0002     </div>`)[0];
+                popup_91b6aa27d6288806d06cf440ee1f1714.setContent(html_0f17dc2043ddf3735a06d81410b706c1);
+            
+        
+
+        circle_marker_f0b342116b465366b8d919bb4f6cfdd2.bindPopup(popup_91b6aa27d6288806d06cf440ee1f1714)
+        ;
+
+        
+    
+    
+            var circle_marker_1f19600f3e6d83cfcc683d0418077403 = L.circleMarker(
+                [40.6865776, -73.9548774],
+                {"bubblingMouseEvents": true, "color": "#ad5100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ad5100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_95adac32143846008f8c2b99a859e4a2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9767535a27298968171330376286a705 = $(`<div id="html_9767535a27298968171330376286a705" style="width: 100.0%; height: 100.0%;">     <b>Playground Annex</b><br>     Third Place Score: 0.20<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.20<br>     Communication: 0.00<br>     Active/Passive: 0.80<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0048<br>     Betweenness: 0.0009     </div>`)[0];
+                popup_95adac32143846008f8c2b99a859e4a2.setContent(html_9767535a27298968171330376286a705);
+            
+        
+
+        circle_marker_1f19600f3e6d83cfcc683d0418077403.bindPopup(popup_95adac32143846008f8c2b99a859e4a2)
+        ;
+
+        
+    
+    
+            var circle_marker_5eb23dc0be7d731a28e245982e365db2 = L.circleMarker(
+                [40.6335592, -74.0207934],
+                {"bubblingMouseEvents": true, "color": "#708e00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#708e00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_f0d2305c64fae721af610c1ae5900c18 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9f7d74922de982bede2111f6e65c4bc4 = $(`<div id="html_9f7d74922de982bede2111f6e65c4bc4" style="width: 100.0%; height: 100.0%;">     <b>Galaxy Comics</b><br>     Third Place Score: 0.35<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.40<br>     Communication: 0.60<br>     Active/Passive: 0.80<br>     Reciprocity: 0.60<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.00<br>     <hr>     Closeness: 0.0060<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_f0d2305c64fae721af610c1ae5900c18.setContent(html_9f7d74922de982bede2111f6e65c4bc4);
+            
+        
+
+        circle_marker_5eb23dc0be7d731a28e245982e365db2.bindPopup(popup_f0d2305c64fae721af610c1ae5900c18)
+        ;
+
+        
+    
+    
+            var circle_marker_7e46030a7482c0968b2fb38eea315114 = L.circleMarker(
+                [40.6977235, -73.9709547],
+                {"bubblingMouseEvents": true, "color": "#708e00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#708e00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_8a4232bf7bc5c2499b2b55b24ddce70e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5f3d19aa6b2c5bca68b9a44c164bd780 = $(`<div id="html_5f3d19aa6b2c5bca68b9a44c164bd780" style="width: 100.0%; height: 100.0%;">     <b>Head Hi</b><br>     Third Place Score: 0.35<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.80<br>     Communication: 0.00<br>     Active/Passive: 0.80<br>     Reciprocity: 0.00<br>     People over Place: 0.20<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.80<br>     <hr>     Closeness: 0.0056<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_8a4232bf7bc5c2499b2b55b24ddce70e.setContent(html_5f3d19aa6b2c5bca68b9a44c164bd780);
+            
+        
+
+        circle_marker_7e46030a7482c0968b2fb38eea315114.bindPopup(popup_8a4232bf7bc5c2499b2b55b24ddce70e)
+        ;
+
+        
+    
+    
+            var circle_marker_fcecff5b27cf394011599234ffeca695 = L.circleMarker(
+                [40.7143972, -73.9594227],
+                {"bubblingMouseEvents": true, "color": "#47b700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#47b700", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_fc3e524fb7ceca61ee8ea179b299fba4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5075f486cfd0f6286a13a5c4f8d0abdb = $(`<div id="html_5075f486cfd0f6286a13a5c4f8d0abdb" style="width: 100.0%; height: 100.0%;">     <b>Black Spring Books</b><br>     Third Place Score: 0.45<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.20<br>     Communication: 0.20<br>     Active/Passive: 1.00<br>     Reciprocity: 0.40<br>     People over Place: 0.20<br>     Playful Mood: 0.20<br>     Cognitive Separation: 1.00<br>     <hr>     Closeness: 0.0057<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_fc3e524fb7ceca61ee8ea179b299fba4.setContent(html_5075f486cfd0f6286a13a5c4f8d0abdb);
+            
+        
+
+        circle_marker_fcecff5b27cf394011599234ffeca695.bindPopup(popup_fc3e524fb7ceca61ee8ea179b299fba4)
+        ;
+
+        
+    
+    
+            var circle_marker_7afc0a1cac712b115613e019797a0e64 = L.circleMarker(
+                [40.6947216, -73.9945692],
+                {"bubblingMouseEvents": true, "color": "#3dc100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3dc100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_c998b9c48e7b6f60b086497f5fba13d6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_637ef38ee5bef3bcb54d36faaab6d0e6 = $(`<div id="html_637ef38ee5bef3bcb54d36faaab6d0e6" style="width: 100.0%; height: 100.0%;">     <b>Books Are Magic</b><br>     Third Place Score: 0.48<br>     Reviews: 10<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.60<br>     Equalizer: 0.20<br>     Communication: 0.80<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.20<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0056<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_c998b9c48e7b6f60b086497f5fba13d6.setContent(html_637ef38ee5bef3bcb54d36faaab6d0e6);
+            
+        
+
+        circle_marker_7afc0a1cac712b115613e019797a0e64.bindPopup(popup_c998b9c48e7b6f60b086497f5fba13d6)
+        ;
+
+        
+    
+    
+            var circle_marker_52bc8df1503b2e90b1e615076bf3580f = L.circleMarker(
+                [40.6848605, -73.944379],
+                {"bubblingMouseEvents": true, "color": "#996600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#996600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_db5bd3a0c97e11939eeb8e99113abb72 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2dc446188bc9395e122444f523d2d507 = $(`<div id="html_2dc446188bc9395e122444f523d2d507" style="width: 100.0%; height: 100.0%;">     <b>The Word Is Change</b><br>     Third Place Score: 0.25<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.60<br>     Communication: 0.00<br>     Active/Passive: 0.60<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.40<br>     <hr>     Closeness: 0.0043<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_db5bd3a0c97e11939eeb8e99113abb72.setContent(html_2dc446188bc9395e122444f523d2d507);
+            
+        
+
+        circle_marker_52bc8df1503b2e90b1e615076bf3580f.bindPopup(popup_db5bd3a0c97e11939eeb8e99113abb72)
+        ;
+
+        
+    
+    
+            var circle_marker_ac2111a594cf278aed5c5dab822dbbfe = L.circleMarker(
+                [40.7176312, -73.9621108],
+                {"bubblingMouseEvents": true, "color": "#669900", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#669900", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_3f660f1d86d3973789fff9bf5833572f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bd057b7c79e77d8d84d0e487ddd29359 = $(`<div id="html_bd057b7c79e77d8d84d0e487ddd29359" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson Books</b><br>     Third Place Score: 0.38<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.60<br>     Communication: 0.20<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0050<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_3f660f1d86d3973789fff9bf5833572f.setContent(html_bd057b7c79e77d8d84d0e487ddd29359);
+            
+        
+
+        circle_marker_ac2111a594cf278aed5c5dab822dbbfe.bindPopup(popup_3f660f1d86d3973789fff9bf5833572f)
+        ;
+
+        
+    
+    
+            var circle_marker_c4e895097973a44cb6e4505863a8b485 = L.circleMarker(
+                [40.7329095, -73.9550336],
+                {"bubblingMouseEvents": true, "color": "#a35b00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a35b00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_eb5944e1976a4822ef8c7b5e99bb9a3c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b69f9e21b216450c10d779bccda67a70 = $(`<div id="html_b69f9e21b216450c10d779bccda67a70" style="width: 100.0%; height: 100.0%;">     <b>Archestratus Books + Foods</b><br>     Third Place Score: 0.22<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.00<br>     Communication: 0.20<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.40<br>     <hr>     Closeness: 0.0039<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_eb5944e1976a4822ef8c7b5e99bb9a3c.setContent(html_b69f9e21b216450c10d779bccda67a70);
+            
+        
+
+        circle_marker_c4e895097973a44cb6e4505863a8b485.bindPopup(popup_eb5944e1976a4822ef8c7b5e99bb9a3c)
+        ;
+
+        
+    
+    
+            var circle_marker_97472a6500dcb212edf8ddf82977093b = L.circleMarker(
+                [40.6571804, -74.0071379],
+                {"bubblingMouseEvents": true, "color": "#cc3300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#cc3300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_08f0d828fc5ba525a9fcfdb8a9d26f9d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3e0e44fbd9010b205bf436e18a30072d = $(`<div id="html_3e0e44fbd9010b205bf436e18a30072d" style="width: 100.0%; height: 100.0%;">     <b>St. Mark's Comics</b><br>     Third Place Score: 0.12<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.20<br>     Communication: 0.20<br>     Active/Passive: 0.40<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.20<br>     <hr>     Closeness: 0.0062<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_08f0d828fc5ba525a9fcfdb8a9d26f9d.setContent(html_3e0e44fbd9010b205bf436e18a30072d);
+            
+        
+
+        circle_marker_97472a6500dcb212edf8ddf82977093b.bindPopup(popup_08f0d828fc5ba525a9fcfdb8a9d26f9d)
+        ;
+
+        
+    
+    
+            var circle_marker_41caf08407bb709fdc59d6f3ec804d11 = L.circleMarker(
+                [40.6860083, -73.9442888],
+                {"bubblingMouseEvents": true, "color": "#5ba300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5ba300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_aa939104ab3a475eff3fa3e7db26082d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_334188c56a0b5d52e5f447f9510a729d = $(`<div id="html_334188c56a0b5d52e5f447f9510a729d" style="width: 100.0%; height: 100.0%;">     <b>Dear Friend Books</b><br>     Third Place Score: 0.40<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.60<br>     Equalizer: 0.20<br>     Communication: 0.40<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.80<br>     <hr>     Closeness: 0.0041<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_aa939104ab3a475eff3fa3e7db26082d.setContent(html_334188c56a0b5d52e5f447f9510a729d);
+            
+        
+
+        circle_marker_41caf08407bb709fdc59d6f3ec804d11.bindPopup(popup_aa939104ab3a475eff3fa3e7db26082d)
+        ;
+
+        
+    
+    
+            var circle_marker_23871509e37ce1f84d354ff074e120ba = L.circleMarker(
+                [40.6812052, -73.9940616],
+                {"bubblingMouseEvents": true, "color": "#3dc100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3dc100", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_d03f5d68deaf0cdbad6b0542836ef951 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5189d692b1337a9bd61bee932ed39ae2 = $(`<div id="html_5189d692b1337a9bd61bee932ed39ae2" style="width: 100.0%; height: 100.0%;">     <b>Liz’s  Book Bar</b><br>     Third Place Score: 0.47<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.60<br>     Equalizer: 0.40<br>     Communication: 0.60<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 1.00<br>     <hr>     Closeness: 0.0055<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_d03f5d68deaf0cdbad6b0542836ef951.setContent(html_5189d692b1337a9bd61bee932ed39ae2);
+            
+        
+
+        circle_marker_23871509e37ce1f84d354ff074e120ba.bindPopup(popup_d03f5d68deaf0cdbad6b0542836ef951)
+        ;
+
+        
+    
+    
+            var circle_marker_0a45ebd50c107f7f7828f032ada45b6a = L.circleMarker(
+                [40.6395714, -73.9683871],
+                {"bubblingMouseEvents": true, "color": "#00ff00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_fa74fa234541ca50e112601fe6ba30b5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_af86100c3333233c6c560ead08407972 = $(`<div id="html_af86100c3333233c6c560ead08407972" style="width: 100.0%; height: 100.0%;">     <b>Taylor & Co.</b><br>     Third Place Score: 0.62<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.60<br>     Equalizer: 0.40<br>     Communication: 0.60<br>     Active/Passive: 1.00<br>     Reciprocity: 0.60<br>     People over Place: 0.80<br>     Playful Mood: 0.00<br>     Cognitive Separation: 1.00<br>     <hr>     Closeness: 0.0053<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_fa74fa234541ca50e112601fe6ba30b5.setContent(html_af86100c3333233c6c560ead08407972);
+            
+        
+
+        circle_marker_0a45ebd50c107f7f7828f032ada45b6a.bindPopup(popup_fa74fa234541ca50e112601fe6ba30b5)
+        ;
+
+        
+    
+    
+            var circle_marker_fea1e1d9b59a382e9f7854c8b7e979e4 = L.circleMarker(
+                [40.6907682, -73.9830383],
+                {"bubblingMouseEvents": true, "color": "#51ad00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#51ad00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_93b9c672553b67ec5cc48696097a4afc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e6b39b1151f221c10b1da9b403b8d8c4 = $(`<div id="html_e6b39b1151f221c10b1da9b403b8d8c4" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson</b><br>     Third Place Score: 0.42<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.20<br>     Communication: 0.20<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.40<br>     Playful Mood: 0.20<br>     Cognitive Separation: 1.00<br>     <hr>     Closeness: 0.0052<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_93b9c672553b67ec5cc48696097a4afc.setContent(html_e6b39b1151f221c10b1da9b403b8d8c4);
+            
+        
+
+        circle_marker_fea1e1d9b59a382e9f7854c8b7e979e4.bindPopup(popup_93b9c672553b67ec5cc48696097a4afc)
+        ;
+
+        
+    
+    
+            var circle_marker_89b7250379a586b96ec9b67a8ea427ca = L.circleMarker(
+                [40.7035233, -73.9036072],
+                {"bubblingMouseEvents": true, "color": "#847a00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#847a00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_3b7bbc05b991390d3f09bcc3d3d6dc21 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_939cab84caf58a0ad4f5f9cb064f81d2 = $(`<div id="html_939cab84caf58a0ad4f5f9cb064f81d2" style="width: 100.0%; height: 100.0%;">     <b>Topos Bookstore Cafe</b><br>     Third Place Score: 0.30<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.40<br>     Communication: 0.20<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0059<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_3b7bbc05b991390d3f09bcc3d3d6dc21.setContent(html_939cab84caf58a0ad4f5f9cb064f81d2);
+            
+        
+
+        circle_marker_89b7250379a586b96ec9b67a8ea427ca.bindPopup(popup_3b7bbc05b991390d3f09bcc3d3d6dc21)
+        ;
+
+        
+    
+    
+            var circle_marker_1df221f891849df8060e184a137146e4 = L.circleMarker(
+                [40.6606255, -73.7684448],
+                {"bubblingMouseEvents": true, "color": "#51ad00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#51ad00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_152fffe98899ace052f0c9be70425a8b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_27192cf522a3dfe93f0a63542eaf20d5 = $(`<div id="html_27192cf522a3dfe93f0a63542eaf20d5" style="width: 100.0%; height: 100.0%;">     <b>Breaking Barriers Christian Bookstore and Coffee Shop</b><br>     Third Place Score: 0.42<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.40<br>     Communication: 0.80<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0089<br>     Betweenness: 0.0002     </div>`)[0];
+                popup_152fffe98899ace052f0c9be70425a8b.setContent(html_27192cf522a3dfe93f0a63542eaf20d5);
+            
+        
+
+        circle_marker_1df221f891849df8060e184a137146e4.bindPopup(popup_152fffe98899ace052f0c9be70425a8b)
+        ;
+
+        
+    
+    
+            var circle_marker_cff7c5b4d36172f67a417cbe679a5bcb = L.circleMarker(
+                [40.7078868, -73.8308112],
+                {"bubblingMouseEvents": true, "color": "#47b700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#47b700", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_e7c433bffa6528c0874d3ee25a695cff = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_81a49517385c3c3855b4a95d007f6a63 = $(`<div id="html_81a49517385c3c3855b4a95d007f6a63" style="width: 100.0%; height: 100.0%;">     <b>Kew & Willow Books</b><br>     Third Place Score: 0.45<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.80<br>     Communication: 0.20<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.20<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.80<br>     <hr>     Closeness: 0.0092<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_e7c433bffa6528c0874d3ee25a695cff.setContent(html_81a49517385c3c3855b4a95d007f6a63);
+            
+        
+
+        circle_marker_cff7c5b4d36172f67a417cbe679a5bcb.bindPopup(popup_e7c433bffa6528c0874d3ee25a695cff)
+        ;
+
+        
+    
+    
+            var circle_marker_3f9bead9d1f1d50d618ca311bbba6342 = L.circleMarker(
+                [40.7648491, -73.7714785],
+                {"bubblingMouseEvents": true, "color": "#708e00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#708e00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_78da31f5de8e4c28e38a8803eec7fe02 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dda08854c476e9302555c1f914499582 = $(`<div id="html_dda08854c476e9302555c1f914499582" style="width: 100.0%; height: 100.0%;">     <b>Turn the Page Again</b><br>     Third Place Score: 0.35<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.60<br>     Communication: 0.20<br>     Active/Passive: 0.80<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0075<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_78da31f5de8e4c28e38a8803eec7fe02.setContent(html_dda08854c476e9302555c1f914499582);
+            
+        
+
+        circle_marker_3f9bead9d1f1d50d618ca311bbba6342.bindPopup(popup_78da31f5de8e4c28e38a8803eec7fe02)
+        ;
+
+        
+    
+    
+            var circle_marker_3ee0852d1af94ac46344dadd9612a2a3 = L.circleMarker(
+                [40.7474343, -73.9420028],
+                {"bubblingMouseEvents": true, "color": "#47b700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#47b700", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_9f84289561b43d8cb18e11d040c51348 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bf8e88bc0fcff3dbd94a23fc68ee3958 = $(`<div id="html_bf8e88bc0fcff3dbd94a23fc68ee3958" style="width: 100.0%; height: 100.0%;">     <b>Book Culture</b><br>     Third Place Score: 0.45<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.40<br>     Equalizer: 0.40<br>     Communication: 0.40<br>     Active/Passive: 1.00<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.40<br>     Cognitive Separation: 0.80<br>     <hr>     Closeness: 0.0081<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_9f84289561b43d8cb18e11d040c51348.setContent(html_bf8e88bc0fcff3dbd94a23fc68ee3958);
+            
+        
+
+        circle_marker_3ee0852d1af94ac46344dadd9612a2a3.bindPopup(popup_9f84289561b43d8cb18e11d040c51348)
+        ;
+
+        
+    
+    
+            var circle_marker_6f51ab553f3715c410bc143dcabd2ad1 = L.circleMarker(
+                [40.7056164, -73.9066666],
+                {"bubblingMouseEvents": true, "color": "#b74700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b74700", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_59bd51bb62591dd3a13ae8e2de5ff282 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f3ee29d20210959c87a24ac1c72b0df6 = $(`<div id="html_f3ee29d20210959c87a24ac1c72b0df6" style="width: 100.0%; height: 100.0%;">     <b>Left Field | Choctaw Ridge</b><br>     Third Place Score: 0.17<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.00<br>     Communication: 0.60<br>     Active/Passive: 0.40<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.00<br>     <hr>     Closeness: 0.0056<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_59bd51bb62591dd3a13ae8e2de5ff282.setContent(html_f3ee29d20210959c87a24ac1c72b0df6);
+            
+        
+
+        circle_marker_6f51ab553f3715c410bc143dcabd2ad1.bindPopup(popup_59bd51bb62591dd3a13ae8e2de5ff282)
+        ;
+
+        
+    
+    
+            var circle_marker_34b1b5ff58a6889cd9fb4514cfca94b8 = L.circleMarker(
+                [40.6996293, -73.8965695],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_17c0b3dea4a18e8feacf960162f6d0b2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c2b5c4eb46b0ac9968b2d871133af0e1 = $(`<div id="html_c2b5c4eb46b0ac9968b2d871133af0e1" style="width: 100.0%; height: 100.0%;">     <b>The Fix-It Shop</b><br>     Third Place Score: 0.00<br>     Reviews: 1<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.00<br>     Communication: 0.00<br>     Active/Passive: 0.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.00<br>     <hr>     Closeness: 0.0075<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_17c0b3dea4a18e8feacf960162f6d0b2.setContent(html_c2b5c4eb46b0ac9968b2d871133af0e1);
+            
+        
+
+        circle_marker_34b1b5ff58a6889cd9fb4514cfca94b8.bindPopup(popup_17c0b3dea4a18e8feacf960162f6d0b2)
+        ;
+
+        
+    
+    
+            var circle_marker_d8a9bb365e937ae7caf55f9d4fb6e96e = L.circleMarker(
+                [40.7611519, -73.8299939],
+                {"bubblingMouseEvents": true, "color": "#c13d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c13d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_01925821a3c6fe452fd842ea8bfbf47e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5849a30f9a443b544e9d236d531818da = $(`<div id="html_5849a30f9a443b544e9d236d531818da" style="width: 100.0%; height: 100.0%;">     <b>世界書局</b><br>     Third Place Score: 0.15<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.40<br>     Communication: 0.20<br>     Active/Passive: 0.40<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.20<br>     <hr>     Closeness: 0.0100<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_01925821a3c6fe452fd842ea8bfbf47e.setContent(html_5849a30f9a443b544e9d236d531818da);
+            
+        
+
+        circle_marker_d8a9bb365e937ae7caf55f9d4fb6e96e.bindPopup(popup_01925821a3c6fe452fd842ea8bfbf47e)
+        ;
+
+        
+    
+    
+            var circle_marker_1a0739df5c8fde89bad43cfebf88b43d = L.circleMarker(
+                [40.7736729, -73.8689688],
+                {"bubblingMouseEvents": true, "color": "#cc3300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#cc3300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_0c96d143a117bacbd2b0743441235167 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_62e9ac620563770840353f8c40ab35b0 = $(`<div id="html_62e9ac620563770840353f8c40ab35b0" style="width: 100.0%; height: 100.0%;">     <b>McNally Jackson</b><br>     Third Place Score: 0.12<br>     Reviews: 1<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.00<br>     Communication: 0.00<br>     Active/Passive: 1.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.00<br>     <hr>     Closeness: 0.0093<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_0c96d143a117bacbd2b0743441235167.setContent(html_62e9ac620563770840353f8c40ab35b0);
+            
+        
+
+        circle_marker_1a0739df5c8fde89bad43cfebf88b43d.bindPopup(popup_0c96d143a117bacbd2b0743441235167)
+        ;
+
+        
+    
+    
+            var circle_marker_f643b0cef33be0481bdc3801af79ac52 = L.circleMarker(
+                [40.6393868, -73.7814608],
+                {"bubblingMouseEvents": true, "color": "#c13d00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c13d00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_d24d89ecbfaef2ab08270a965f7998e4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_25aa73eb06bee74eced43d608f0d0763 = $(`<div id="html_25aa73eb06bee74eced43d608f0d0763" style="width: 100.0%; height: 100.0%;">     <b>The Stacks</b><br>     Third Place Score: 0.15<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.20<br>     Communication: 0.40<br>     Active/Passive: 0.20<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.20<br>     <hr>     Closeness: 0.0078<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_d24d89ecbfaef2ab08270a965f7998e4.setContent(html_25aa73eb06bee74eced43d608f0d0763);
+            
+        
+
+        circle_marker_f643b0cef33be0481bdc3801af79ac52.bindPopup(popup_d24d89ecbfaef2ab08270a965f7998e4)
+        ;
+
+        
+    
+    
+            var circle_marker_7ff9e406aff27f15dc8b8f1feb38e73f = L.circleMarker(
+                [40.7563904, -73.9308545],
+                {"bubblingMouseEvents": true, "color": "#47b700", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#47b700", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_fd50eaa534b828b18afd0ada6f8f9a86 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3e83e73924e73d4830b79ccc08c81588 = $(`<div id="html_3e83e73924e73d4830b79ccc08c81588" style="width: 100.0%; height: 100.0%;">     <b>Astoria Bookshop</b><br>     Third Place Score: 0.45<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.20<br>     Communication: 0.60<br>     Active/Passive: 1.00<br>     Reciprocity: 0.40<br>     People over Place: 0.20<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.80<br>     <hr>     Closeness: 0.0069<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_fd50eaa534b828b18afd0ada6f8f9a86.setContent(html_3e83e73924e73d4830b79ccc08c81588);
+            
+        
+
+        circle_marker_7ff9e406aff27f15dc8b8f1feb38e73f.bindPopup(popup_fd50eaa534b828b18afd0ada6f8f9a86)
+        ;
+
+        
+    
+    
+            var circle_marker_ab0c83a0659127e8edb203fd00b03f53 = L.circleMarker(
+                [40.7003917, -73.8989477],
+                {"bubblingMouseEvents": true, "color": "#996600", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#996600", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_ba27cd7e503fb50ba5ec80d94097a21c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_af748eeb3f4f44f8f90644fd341deb65 = $(`<div id="html_af748eeb3f4f44f8f90644fd341deb65" style="width: 100.0%; height: 100.0%;">     <b>Topos Too</b><br>     Third Place Score: 0.25<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.40<br>     Communication: 0.20<br>     Active/Passive: 0.80<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.40<br>     <hr>     Closeness: 0.0070<br>     Betweenness: 0.0000     </div>`)[0];
+                popup_ba27cd7e503fb50ba5ec80d94097a21c.setContent(html_af748eeb3f4f44f8f90644fd341deb65);
+            
+        
+
+        circle_marker_ab0c83a0659127e8edb203fd00b03f53.bindPopup(popup_ba27cd7e503fb50ba5ec80d94097a21c)
+        ;
+
+        
+    
+    
+            var circle_marker_e4c97206994d1ac1775067ae35b775b1 = L.circleMarker(
+                [40.7748442, -73.9119163],
+                {"bubblingMouseEvents": true, "color": "#8e7000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8e7000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_8e3fe93941c4ce41b06e9da63e492446 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fe0b2dbfbb3ce9a451d33bc2f59ce31d = $(`<div id="html_fe0b2dbfbb3ce9a451d33bc2f59ce31d" style="width: 100.0%; height: 100.0%;">     <b>Silver Age Comics</b><br>     Third Place Score: 0.28<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.20<br>     Equalizer: 0.00<br>     Communication: 0.40<br>     Active/Passive: 0.60<br>     Reciprocity: 0.20<br>     People over Place: 0.00<br>     Playful Mood: 0.20<br>     Cognitive Separation: 0.60<br>     <hr>     Closeness: 0.0086<br>     Betweenness: 0.0010     </div>`)[0];
+                popup_8e3fe93941c4ce41b06e9da63e492446.setContent(html_fe0b2dbfbb3ce9a451d33bc2f59ce31d);
+            
+        
+
+        circle_marker_e4c97206994d1ac1775067ae35b775b1.bindPopup(popup_8e3fe93941c4ce41b06e9da63e492446)
+        ;
+
+        
+    
+    
+            var circle_marker_9e1f12dc317114660f6b1fe82280fa42 = L.circleMarker(
+                [40.6424463, -73.7914463],
+                {"bubblingMouseEvents": true, "color": "#ff0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff0000", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.5, "stroke": true, "weight": 2}
+            ).addTo(map_665e6429f51062b1f3d36519165dd877);
+        
+    
+        var popup_81ab7d863bba786ca1a886bfe1d0fbd6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_daf8e52c390c904befc78fe5ff40e076 = $(`<div id="html_daf8e52c390c904befc78fe5ff40e076" style="width: 100.0%; height: 100.0%;">     <b>Hudson news</b><br>     Third Place Score: 0.00<br>     Reviews: 5<br>     <hr>     <b>Dimensions:</b><br>     Relationship Init: 0.00<br>     Equalizer: 0.00<br>     Communication: 0.00<br>     Active/Passive: 0.00<br>     Reciprocity: 0.00<br>     People over Place: 0.00<br>     Playful Mood: 0.00<br>     Cognitive Separation: 0.00<br>     <hr>     Closeness: 0.0086<br>     Betweenness: 0.0001     </div>`)[0];
+                popup_81ab7d863bba786ca1a886bfe1d0fbd6.setContent(html_daf8e52c390c904befc78fe5ff40e076);
+            
+        
+
+        circle_marker_9e1f12dc317114660f6b1fe82280fa42.bindPopup(popup_81ab7d863bba786ca1a886bfe1d0fbd6)
+        ;
+
+        
+    
+</script>
+</html>
