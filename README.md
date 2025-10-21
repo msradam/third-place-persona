@@ -93,11 +93,11 @@ pip install -r requirements.txt
 
 Run in order:
 
-1. `01_data_prep.ipynb` - Download networks and bookstore locations
-2. `02_centrality_metrics.ipynb` - Calculate network centrality
-3. `03_collect_reviews.ipynb` - Fetch Google Places reviews
-4. `04_classify_reviews.ipynb` - LLM classification of reviews
-5. `05_analysis.ipynb` - Correlation analysis and visualization
+1. `01-data-prep.ipynb` - Download networks and bookstore locations
+2. `02-centrality-metrics.ipynb` - Calculate network centrality
+3. `03-collect-reviews.ipynb` - Fetch Google Places reviews
+4. `04-classify-bookstores.ipynb` - LLM classification of bookstores based on reviews
+5. `05-analysis.ipynb` - Correlation analysis and visualization
 
 ## Visualizations
 
